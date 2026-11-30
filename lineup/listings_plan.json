@@ -85,16 +85,6 @@
 }
 ]
 },
-"aagaaztimes.in~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "tataplay.com",
-"site_id": "1795",
-"site_name": "Aagaaz Times"
-}
-]
-},
 "aakaashaath.in~sd": {
 "sites": [
 {
@@ -211,16 +201,6 @@
 }
 ]
 },
-"abc.us~koattv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KOAT-DT.us_locals1",
-"site_name": "KOAT-DT.us_locals1"
-}
-]
-},
 "abc.us~krgvtv": {
 "sites": [
 {
@@ -241,6 +221,16 @@
 }
 ]
 },
+"abc.us~ktrktv": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "US_LOCALS1#KTRK-DT.us_locals1",
+"site_name": "KTRK-DT.us_locals1"
+}
+]
+},
 "abc.us~kxxv": {
 "sites": [
 {
@@ -248,16 +238,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#KXXV-DT.us_locals1",
 "site_name": "KXXV-DT.us_locals1"
-}
-]
-},
-"abc.us~wbbjtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WBBJ-DT.us_locals1",
-"site_name": "WBBJ-DT.us_locals1"
 }
 ]
 },
@@ -301,46 +281,6 @@
 }
 ]
 },
-"abc.us~wftv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WFTV-DT.us_locals1",
-"site_name": "WFTV-DT.us_locals1"
-}
-]
-},
-"abc.us~wisntv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WISN-DT.us_locals1",
-"site_name": "WISN-DT.us_locals1"
-}
-]
-},
-"abc.us~wjlatv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WJLA-DT.us_locals1",
-"site_name": "WJLA-DT.us_locals1"
-}
-]
-},
-"abc.us~wlos": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WLOS-DT.us_locals1",
-"site_name": "WLOS-DT.us_locals1"
-}
-]
-},
 "abc.us~wmartv": {
 "sites": [
 {
@@ -351,26 +291,6 @@
 }
 ]
 },
-"abc.us~wmurtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WMUR-DT.us_locals1",
-"site_name": "WMUR-DT.us_locals1"
-}
-]
-},
-"abc.us~wpdetv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WPDE-DT.us_locals1",
-"site_name": "WPDE-DT.us_locals1"
-}
-]
-},
 "abc.us~wsoctv": {
 "sites": [
 {
@@ -378,26 +298,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#WSOC-DT.us_locals1",
 "site_name": "WSOC-DT.us_locals1"
-}
-]
-},
-"abc.us~wsyx": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WSYX-DT.us_locals1",
-"site_name": "WSYX-DT.us_locals1"
-}
-]
-},
-"abc.us~wtnh": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WTNH-DT.us_locals1",
-"site_name": "WTNH-DT.us_locals1"
 }
 ]
 },
@@ -837,18 +737,6 @@
 }
 ]
 },
-"batv.us~sd": {
-"cablecast": [
-"reflect-batv.cablecast.tv",
-1
-]
-},
-"batvgovernmenttv.us~sd": {
-"cablecast": [
-"reflect-batv.cablecast.tv",
-3
-]
-},
 "beachtvpanamacity.us~sd": {
 "sites": [
 {
@@ -905,6 +793,16 @@
 "cablecast": [
 "reflect-brookline-interactive-group.cablecast.tv",
 1
+]
+},
+"bikanal.tr~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "TR3#Bi.Kanal.tr",
+"site_name": "Bi.Kanal.tr"
+}
 ]
 },
 "biztv.us~sd": {
@@ -1121,16 +1019,6 @@
 }
 ]
 },
-"cbs.us~kcci": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KCCI-DT.us_locals1",
-"site_name": "KCCI-DT.us_locals1"
-}
-]
-},
 "cbs.us~kirotv": {
 "sites": [
 {
@@ -1178,16 +1066,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#KTVQ-DT.us_locals1",
 "site_name": "KTVQ-DT.us_locals1"
-}
-]
-},
-"cbs.us~kutv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KUTV-DT.us_locals1",
-"site_name": "KUTV-DT.us_locals1"
 }
 ]
 },
@@ -1251,26 +1129,6 @@
 }
 ]
 },
-"cbs.us~wkrctv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WKRC-DT.us_locals1",
-"site_name": "WKRC-DT.us_locals1"
-}
-]
-},
-"cbs.us~wpec": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WPEC-DT.us_locals1",
-"site_name": "WPEC-DT.us_locals1"
-}
-]
-},
 "cbs.us~wtkr": {
 "sites": [
 {
@@ -1288,16 +1146,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#WTVR-DT.us_locals1",
 "site_name": "WTVR-DT.us_locals1"
-}
-]
-},
-"cbs.us~wwmt": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WWMT-DT.us_locals1",
-"site_name": "WWMT-DT.us_locals1"
 }
 ]
 },
@@ -1444,6 +1292,22 @@
 "site": "ontvtonight.com",
 "site_id": "us#69022555/cornerstone-tv",
 "site_name": "Cornerstone TV"
+}
+]
+},
+"crazyexgirlfriend.se~se": {
+"sites": [
+{
+"lang": "da",
+"site": "i.mjh.nz",
+"site_id": "PlutoTV/dk#693ae5660eedebc8d5db6579",
+"site_name": "Crazy Ex-Girlfriend"
+},
+{
+"lang": "da",
+"site": "pluto.tv",
+"site_id": "693ae5660eedebc8d5db6579",
+"site_name": "Crazy Ex-Girlfriend"
 }
 ]
 },
@@ -2215,26 +2079,6 @@
 }
 ]
 },
-"fox.us~kmphtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KMPH-DT.us_locals1",
-"site_name": "KMPH-DT.us_locals1"
-}
-]
-},
-"fox.us~kokhtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KOKH-DT.us_locals1",
-"site_name": "KOKH-DT.us_locals1"
-}
-]
-},
 "fox.us~kriv": {
 "sites": [
 {
@@ -2295,13 +2139,13 @@
 }
 ]
 },
-"fox.us~wbff": {
+"fox.us~wdrb": {
 "sites": [
 {
 "lang": "en",
 "site": "epgshare01.online",
-"site_id": "US_LOCALS1#WBFF-DT.us_locals1",
-"site_name": "WBFF-DT.us_locals1"
+"site_id": "US_LOCALS1#WDRB-DT.us_locals1",
+"site_name": "WDRB-DT.us_locals1"
 }
 ]
 },
@@ -3153,26 +2997,6 @@
 }
 ]
 },
-"la1canarias.es~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "ES1#La.1.Canarias.es",
-"site_name": "La.1.Canarias.es"
-}
-]
-},
-"la1catalunya.es~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "ES1#La.1.Catalunya.es",
-"site_name": "La.1.Catalunya.es"
-}
-]
-},
 "la2canarias.es~sd": {
 "sites": [
 {
@@ -3473,16 +3297,6 @@
 }
 ]
 },
-"mnt.us~wciv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WCIV-DT.us_locals1",
-"site_name": "WCIV-DT.us_locals1"
-}
-]
-},
 "mnt.us~wfld": {
 "sites": [
 {
@@ -3665,16 +3479,6 @@
 }
 ]
 },
-"nbc.us~ksbw": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KSBW-DT.us_locals1",
-"site_name": "KSBW-DT.us_locals1"
-}
-]
-},
 "nbc.us~ksby": {
 "sites": [
 {
@@ -3692,16 +3496,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#KSHB-DT.us_locals1",
 "site_name": "KSHB-DT.us_locals1"
-}
-]
-},
-"nbc.us~ksnv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KSNV-DT.us_locals1",
-"site_name": "KSNV-DT.us_locals1"
 }
 ]
 },
@@ -3725,26 +3519,6 @@
 }
 ]
 },
-"nbc.us~wbaltv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WBAL-DT.us_locals1",
-"site_name": "WBAL-DT.us_locals1"
-}
-]
-},
-"nbc.us~wgal": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WGAL-DT.us_locals1",
-"site_name": "WGAL-DT.us_locals1"
-}
-]
-},
 "nbc.us~wgbatv": {
 "sites": [
 {
@@ -3765,16 +3539,6 @@
 }
 ]
 },
-"nbc.us~wjactv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WJAC-DT.us_locals1",
-"site_name": "WJAC-DT.us_locals1"
-}
-]
-},
 "nbc.us~wjar": {
 "sites": [
 {
@@ -3792,16 +3556,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#WKYC-DT.us_locals1",
 "site_name": "WKYC-DT.us_locals1"
-}
-]
-},
-"nbc.us~wlio": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WLIO-DT.us_locals1",
-"site_name": "WLIO-DT.us_locals1"
 }
 ]
 },
@@ -3835,16 +3589,6 @@
 }
 ]
 },
-"nbc.us~woaitv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WOAI-DT.us_locals1",
-"site_name": "WOAI-DT.us_locals1"
-}
-]
-},
 "nbc.us~wptvtv": {
 "sites": [
 {
@@ -3872,16 +3616,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#WTMJ-DT.us_locals1",
 "site_name": "WTMJ-DT.us_locals1"
-}
-]
-},
-"nbc.us~wtovtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WTOV-DT.us_locals1",
-"site_name": "WTOV-DT.us_locals1"
 }
 ]
 },
@@ -3921,6 +3655,16 @@
 "cablecast": [
 "reflect-npa.cablecast.tv",
 1
+]
+},
+"nebharat24.in~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "tataplay.com",
+"site_id": "1822",
+"site_name": "NE Bharat 24"
+}
 ]
 },
 "news18assamnortheast.in~sd": {
@@ -4280,6 +4024,16 @@
 "site": "dna.fi",
 "site_id": "ch-8761536",
 "site_name": "onniTV"
+}
+]
+},
+"onpatrollive.us~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "PLEX1#plex.tv.On.Patrol:.Live.plex",
+"site_name": "plex.tv.On.Patrol:.Live.plex"
 }
 ]
 },
@@ -5285,6 +5039,16 @@
 }
 ]
 },
+"sparktv.ug~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "i.mjh.nz",
+"site_id": "Roku/all#eb1dbd690001553eacdf32d7b155b933",
+"site_name": "SPARK TV"
+}
+]
+},
 "sportytv.cz~sd": {
 "sites": [
 {
@@ -5298,6 +5062,16 @@
 "site": "m.tv.sms.cz",
 "site_id": "Sporty+TV",
 "site_name": "Sporty TV"
+}
+]
+},
+"squirrel2.es~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "ES1#Squirrel.2.es",
+"site_name": "Squirrel.2.es"
 }
 ]
 },
@@ -5457,52 +5231,6 @@
 }
 ]
 },
-"telemundo.us~easthd": {
-"sites": [
-{
-"lang": "en",
-"site": "directv.com",
-"site_id": "81eb963b-d26c-4a45-a525-1bdcd7655dda",
-"site_name": "Telemundo East"
-},
-{
-"lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "DTV:TELe:406",
-"site_name": "Telemundo East (103A)"
-}
-]
-},
-"telemundo.us~knsd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KNSD-DT.us_locals1",
-"site_name": "KNSD-DT.us_locals1"
-}
-]
-},
-"telemundo.us~wcau": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WCAU-DT.us_locals1",
-"site_name": "WCAU-DT.us_locals1"
-}
-]
-},
-"telemundo.us~wkaqtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WKAQ-DT.us_locals1",
-"site_name": "WKAQ-DT.us_locals1"
-}
-]
-},
 "telemusiksenegal.sn~sd": {
 "sites": [
 {
@@ -5591,16 +5319,6 @@
 }
 ]
 },
-"thecw.us~ktnvtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#KTNV-DT.us_locals1",
-"site_name": "KTNV-DT.us_locals1"
-}
-]
-},
 "theexplorers.ru~sd": {
 "sites": [
 {
@@ -5618,16 +5336,6 @@
 "site": "streamingtvguides.com",
 "site_id": "TIKI:THE-NOW-NETWORK",
 "site_name": "The Now Network"
-}
-]
-},
-"theqindia.us~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "dishtv.in",
-"site_id": "144002",
-"site_name": "TheQ"
 }
 ]
 },
@@ -5800,16 +5508,6 @@
 "site": "dsmart.com.tr",
 "site_id": "58d29bb0eefad3db9c606274",
 "site_name": "TRT 1"
-}
-]
-},
-"truecrimenetwork.us~wcvbtv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WCVB-DT.us_locals1",
-"site_name": "WCVB-DT.us_locals1"
 }
 ]
 },
@@ -6324,6 +6022,22 @@
 ]
 },
 "vtv3.vn~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "VN1#VTV3.HD.vn",
+"site_name": "VTV3.HD.vn"
+},
+{
+"lang": "vi",
+"site": "xem.kplus.vn",
+"site_id": "dDmD0toCd6WBZ9_JIh--ksBTHtpKRN7lVfb-3eHw",
+"site_name": "VTV3"
+}
+]
+},
+"vtv3.vn~sd": {
 "sites": [
 {
 "lang": "en",
