@@ -423,6 +423,16 @@
 }
 ]
 },
+"ahoratv.es~sd": {
+"sites": [
+{
+"lang": "es",
+"site": "orangetv.orange.es",
+"site_id": "11249",
+"site_name": "AhoraTV"
+}
+]
+},
 "ajmantv.ae~sd": {
 "sites": [
 {
@@ -607,22 +617,6 @@
 }
 ]
 },
-"arttv.gr~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "GR1#ART.TV.gr",
-"site_name": "ART.TV.gr"
-},
-{
-"lang": "el",
-"site": "digea.gr",
-"site_id": "5450",
-"site_name": "ART TV"
-}
-]
-},
 "aspiretvlife.us~sd": {
 "sites": [
 {
@@ -646,16 +640,6 @@
 "site": "digea.gr",
 "site_id": "4680",
 "site_name": "ASTRA TV"
-}
-]
-},
-"atnsamachar.in~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "IN1#ATN.Samachar.in",
-"site_name": "ATN.Samachar.in"
 }
 ]
 },
@@ -821,22 +805,6 @@
 }
 ]
 },
-"breinholts.se~dk": {
-"sites": [
-{
-"lang": "da",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/dk#660d6c0094db140008fe2f74",
-"site_name": "Breinholts"
-},
-{
-"lang": "da",
-"site": "pluto.tv",
-"site_id": "660d6c0094db140008fe2f74",
-"site_name": "Breinholts"
-}
-]
-},
 "brionnaistv.fr~sd": {
 "sites": [
 {
@@ -854,6 +822,16 @@
 "site": "canalplus.com",
 "site_id": "rw#180753",
 "site_name": "BTN TV"
+}
+]
+},
+"bujatv.bi~sd": {
+"sites": [
+{
+"lang": "fr",
+"site": "canalplus.com",
+"site_id": "bi#180296",
+"site_name": "BUJA TV"
 }
 ]
 },
@@ -907,6 +885,22 @@
 }
 ]
 },
+"canal4tenerife.es~main": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "ES1#Canal.4.Tenerife.es",
+"site_name": "Canal.4.Tenerife.es"
+},
+{
+"lang": "es",
+"site": "orangetv.orange.es",
+"site_id": "11244",
+"site_name": "Canal 4 Tenerife"
+}
+]
+},
 "canal7televalencia.es~sd": {
 "sites": [
 {
@@ -934,6 +928,16 @@
 "site": "vivoplay.com.br",
 "site_id": "lch6285",
 "site_name": "Canal do Criador"
+}
+]
+},
+"canalextremadura.es~sd": {
+"sites": [
+{
+"lang": "es",
+"site": "orangetv.orange.es",
+"site_id": "11211",
+"site_name": "Canal Extremadura"
 }
 ]
 },
@@ -1213,6 +1217,16 @@
 }
 ]
 },
+"chinemerveille.cn~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "WHALETVPLUS1#Chine.Merveille.us",
+"site_name": "Chine.Merveille.us"
+}
+]
+},
 "chithiram.in~sd": {
 "sites": [
 {
@@ -1232,16 +1246,32 @@
 "cindietv.br~hd": {
 "sites": [
 {
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "PLEX1#plex.tv.Cindie.TV.plex",
+"site_name": "plex.tv.Cindie.TV.plex"
+},
+{
 "lang": "pt",
 "site": "plex.tv",
 "site_id": "6685ad945ffde3f71a3977d5",
 "site_name": "Cindie TV"
+}
+]
+},
+"cinemaraton.ro~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "RO1#Cinemaraton.ro",
+"site_name": "Cinemaraton.ro"
 },
 {
-"lang": "es",
-"site": "i.mjh.nz",
-"site_id": "Plex/mx#608049aefa2b8ae93c2c3a63-6685abbe59703916799193a7",
-"site_name": "Cindie TV"
+"lang": "ro",
+"site": "programetv.ro",
+"site_id": "cinemaraton",
+"site_name": "Cinemaraton"
 }
 ]
 },
@@ -1292,22 +1322,6 @@
 "site": "ontvtonight.com",
 "site_id": "us#69022555/cornerstone-tv",
 "site_name": "Cornerstone TV"
-}
-]
-},
-"crazyexgirlfriend.se~se": {
-"sites": [
-{
-"lang": "da",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/dk#693ae5660eedebc8d5db6579",
-"site_name": "Crazy Ex-Girlfriend"
-},
-{
-"lang": "da",
-"site": "pluto.tv",
-"site_id": "693ae5660eedebc8d5db6579",
-"site_name": "Crazy Ex-Girlfriend"
 }
 ]
 },
@@ -1665,22 +1679,6 @@
 4
 ]
 },
-"detseneshowmedchristianfuhlendorff.se~dk": {
-"sites": [
-{
-"lang": "da",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/dk#660d6bc10cd4630008f4a25a",
-"site_name": "Det sene show med Christian Fuhlendorff"
-},
-{
-"lang": "da",
-"site": "pluto.tv",
-"site_id": "660d6bc10cd4630008f4a25a",
-"site_name": "Det sene show med Christian Fuhlendorff"
-}
-]
-},
 "dharmsandesh.in~sd": {
 "sites": [
 {
@@ -1981,6 +1979,22 @@
 }
 ]
 },
+"eurotv.gr~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "GR1#EURO.TV.gr",
+"site_name": "EURO.TV.gr"
+},
+{
+"lang": "el",
+"site": "digea.gr",
+"site_id": "4270",
+"site_name": "EURO TV"
+}
+]
+},
 "evasiontv.gn~sd": {
 "sites": [
 {
@@ -2014,6 +2028,16 @@
 "site": "tv24.co.uk",
 "site_id": "faith-uk",
 "site_name": "Faith UK"
+}
+]
+},
+"fashiontv.in~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "tataplay.com",
+"site_id": "227",
+"site_name": "Fashion TV"
 }
 ]
 },
@@ -2352,6 +2376,54 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#KPCB-DT.us_locals1",
 "site_name": "KPCB-DT.us_locals1"
+}
+]
+},
+"goldmines.in~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "airtelxstream.in",
+"site_id": "LIVETV_LIVETVCHANNEL_GOLDMINES",
+"site_name": "Goldmines"
+},
+{
+"lang": "en",
+"site": "dishtv.in",
+"site_id": "143087",
+"site_name": "Goldmines"
+}
+]
+},
+"goldminesbollywood.in~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "dishtv.in",
+"site_id": "143089",
+"site_name": "Goldmines Bollywood"
+},
+{
+"lang": "en",
+"site": "tataplay.com",
+"site_id": "1050",
+"site_name": "Goldmines Bollywood"
+}
+]
+},
+"goldminesmovies.in~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "dishtv.in",
+"site_id": "142881",
+"site_name": "Goldmines Movies"
+},
+{
+"lang": "en",
+"site": "tataplay.com",
+"site_id": "1499",
+"site_name": "Goldmines Movies"
 }
 ]
 },
@@ -2765,6 +2837,16 @@
 }
 ]
 },
+"kabacktv.gn~sd": {
+"sites": [
+{
+"lang": "fr",
+"site": "canalplus.com",
+"site_id": "gn#180019",
+"site_name": "KABACK TV"
+}
+]
+},
 "kalactv.gn~sd": {
 "sites": [
 {
@@ -3141,6 +3223,22 @@
 }
 ]
 },
+"manoranjanmovies.in~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "IN2#Manoranjan.Movies.in2",
+"site_name": "Manoranjan.Movies.in2"
+},
+{
+"lang": "en",
+"site": "dishtv.in",
+"site_id": "143303",
+"site_name": "Manoranjan Movies"
+}
+]
+},
 "manoranjanprime.in~sd": {
 "sites": [
 {
@@ -3180,6 +3278,22 @@
 "site": "streamingtvguides.com",
 "site_id": "MBCKOR",
 "site_name": "MBC America"
+}
+]
+},
+"meganews.gr~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "GR1#MEGA.NEWS.HD.gr",
+"site_name": "MEGA.NEWS.HD.gr"
+},
+{
+"lang": "el",
+"site": "cosmotetv.gr",
+"site_id": "meganews",
+"site_name": "MEGA News"
 }
 ]
 },
@@ -3345,19 +3459,19 @@
 2
 ]
 },
-"moretvscifi.de~gb": {
+"moviemusicbystingray.ca~hd": {
 "sites": [
 {
 "lang": "en",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/gb#645e00d5d3fdde000829463a",
-"site_name": "More TV Sci-fi"
+"site": "epgshare01.online",
+"site_id": "PLEX1#plex.tv.Movie.Music.by.Stingray.plex",
+"site_name": "plex.tv.Movie.Music.by.Stingray.plex"
 },
 {
 "lang": "en",
-"site": "pluto.tv",
-"site_id": "645e00d5d3fdde000829463a",
-"site_name": "More TV Sci-fi"
+"site": "plex.tv",
+"site_id": "62fbf197c67d52bddf74cc87",
+"site_name": "Movie Music by Stingray"
 }
 ]
 },
@@ -3384,22 +3498,6 @@
 "site": "sky.com",
 "site_id": "GB#3202",
 "site_name": "MTA1 World HD"
-}
-]
-},
-"mtvgeordies.de~es": {
-"sites": [
-{
-"lang": "es",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/es#627d3176d7dfa500077042f1",
-"site_name": "MTV Geordies"
-},
-{
-"lang": "es",
-"site": "pluto.tv",
-"site_id": "627d3176d7dfa500077042f1",
-"site_name": "MTV Geordies"
 }
 ]
 },
@@ -4027,16 +4125,6 @@
 }
 ]
 },
-"onpatrollive.us~hd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "PLEX1#plex.tv.On.Patrol:.Live.plex",
-"site_name": "plex.tv.On.Patrol:.Live.plex"
-}
-]
-},
 "oscarmoviesbhojpuri.in~sd": {
 "sites": [
 {
@@ -4131,38 +4219,6 @@
 }
 ]
 },
-"plutotvlaughsinspanish.de~dach": {
-"sites": [
-{
-"lang": "de",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/de#69a554179a3f3bb488c7d2be",
-"site_name": "Pluto TV Laughs in Spanish"
-},
-{
-"lang": "de",
-"site": "pluto.tv",
-"site_id": "69a554179a3f3bb488c7d2be",
-"site_name": "Pluto TV Laughs in Spanish"
-}
-]
-},
-"plutotvweihnachtenimsommer.de~dach": {
-"sites": [
-{
-"lang": "de",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/de#642ad072283aa4000806148c",
-"site_name": "Pluto TV Weihnachten im Sommer"
-},
-{
-"lang": "de",
-"site": "pluto.tv",
-"site_id": "642ad072283aa4000806148c",
-"site_name": "Pluto TV Weihnachten im Sommer"
-}
-]
-},
 "pocketwatch.us~sd": {
 "sites": [
 {
@@ -4186,6 +4242,16 @@
 "site": "epgshare01.online",
 "site_id": "LT1#Power.Hit.Radio.lt",
 "site_name": "Power.Hit.Radio.lt"
+}
+]
+},
+"primacomedy.ro~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "RO1#Prima.Comedy.ro",
+"site_name": "Prima.Comedy.ro"
 }
 ]
 },
@@ -4491,26 +4557,6 @@
 }
 ]
 },
-"roar.us~wkef": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WKEF-DT.us_locals1",
-"site_name": "WKEF-DT.us_locals1"
-}
-]
-},
-"roar.us~wsbttv": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "US_LOCALS1#WSBT-DT.us_locals1",
-"site_name": "WSBT-DT.us_locals1"
-}
-]
-},
 "roar.us~wtvf": {
 "sites": [
 {
@@ -4730,22 +4776,6 @@
 "site": "epgshare01.online",
 "site_id": "US_LOCALS1#WFTT-DT.us_locals1",
 "site_name": "WFTT-DT.us_locals1"
-}
-]
-},
-"scorpion.de~gb": {
-"sites": [
-{
-"lang": "da",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/dk#63a1caefc8d285000799e8af",
-"site_name": "Scorpion"
-},
-{
-"lang": "da",
-"site": "pluto.tv",
-"site_id": "63a1caefc8d285000799e8af",
-"site_name": "Scorpion"
 }
 ]
 },
@@ -5075,6 +5105,22 @@
 }
 ]
 },
+"startrektheoriginalseries.de~dach": {
+"sites": [
+{
+"lang": "da",
+"site": "i.mjh.nz",
+"site_id": "PlutoTV/dk#693add137e308621c051e733",
+"site_name": "Star Trek: The Original Series"
+},
+{
+"lang": "da",
+"site": "pluto.tv",
+"site_id": "693add137e308621c051e733",
+"site_name": "Star Trek: The Original Series"
+}
+]
+},
 "stingraycityscapes.ca~hd": {
 "sites": [
 {
@@ -5140,22 +5186,6 @@
 "site": "dishtv.in",
 "site_id": "143869",
 "site_name": "Subhavaartha"
-}
-]
-},
-"summerofmovies.us~ca": {
-"sites": [
-{
-"lang": "en",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/ca#6654adb1f99922000854388c",
-"site_name": "Summer of Movies"
-},
-{
-"lang": "en",
-"site": "pluto.tv",
-"site_id": "6654adb1f99922000854388c",
-"site_name": "Summer of Movies"
 }
 ]
 },
@@ -5369,22 +5399,6 @@
 }
 ]
 },
-"theyellowcouchwithjeremylynch.de~gb": {
-"sites": [
-{
-"lang": "en",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/gb#68e8ffee9d1d49e672fe790f",
-"site_name": "The Yellow Couch with Jeremy Lynch"
-},
-{
-"lang": "en",
-"site": "pluto.tv",
-"site_id": "68e8ffee9d1d49e672fe790f",
-"site_name": "The Yellow Couch with Jeremy Lynch"
-}
-]
-},
 "thornton8.us~sd": {
 "cablecast": [
 "reflect-thornton.cablecast.tv",
@@ -5443,22 +5457,6 @@
 }
 ]
 },
-"transformerstv.us~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "nzxmltv.com",
-"site_id": "iptv/plutotv#3130",
-"site_name": "Transformers TV"
-},
-{
-"lang": "en",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/us#60fb053712f22a0007ff14d2",
-"site_name": "Transformers TV"
-}
-]
-},
 "transtv.id~hd": {
 "sites": [
 {
@@ -5508,6 +5506,22 @@
 "site": "dsmart.com.tr",
 "site_id": "58d29bb0eefad3db9c606274",
 "site_name": "TRT 1"
+}
+]
+},
+"turbo.de~fr": {
+"sites": [
+{
+"lang": "fr",
+"site": "i.mjh.nz",
+"site_id": "PlutoTV/fr#66f55c3955567d0008ef9b68",
+"site_name": "Turbo"
+},
+{
+"lang": "fr",
+"site": "pluto.tv",
+"site_id": "66f55c3955567d0008ef9b68",
+"site_name": "Turbo"
 }
 ]
 },
@@ -6201,13 +6215,29 @@
 }
 ]
 },
-"wedotvamor.ch~sd": {
+"wedotvamor.ch~int": {
 "sites": [
 {
 "lang": "es",
 "site": "watch.whaletvplus.com",
 "site_id": "878875545159867257",
 "site_name": "wedotv Amor"
+}
+]
+},
+"wedotvbigstories.ch~int": {
+"sites": [
+{
+"lang": "en",
+"site": "watch.whaletvplus.com",
+"site_id": "878879391420518436",
+"site_name": "wedotv Big Stories (DACH)"
+},
+{
+"lang": "de",
+"site": "i.mjh.nz",
+"site_id": "SamsungTVPlus/ch#CHBC40000040J",
+"site_name": "wedotv Big Stories [IT]"
 }
 ]
 },
