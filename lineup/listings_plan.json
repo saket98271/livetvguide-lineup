@@ -423,16 +423,6 @@
 }
 ]
 },
-"ahoratv.es~sd": {
-"sites": [
-{
-"lang": "es",
-"site": "orangetv.orange.es",
-"site_id": "11249",
-"site_name": "AhoraTV"
-}
-]
-},
 "ajmantv.ae~sd": {
 "sites": [
 {
@@ -682,6 +672,16 @@
 "site": "mi.tv",
 "site_id": "hn#azteca-honduras",
 "site_name": "Azteca Honduras"
+}
+]
+},
+"baby.il~sd": {
+"sites": [
+{
+"lang": "he",
+"site": "yes.co.il",
+"site_id": "CH14",
+"site_name": "Baby (RUS)"
 }
 ]
 },
@@ -2047,10 +2047,14 @@
 1
 ]
 },
-"fctv.us~sd": {
-"cablecast": [
-"reflect-vod-fcgov.cablecast.tv",
-1
+"fomo.il~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "IL1#FOMO.il",
+"site_name": "FOMO.il"
+}
 ]
 },
 "foody.il~sd": {
@@ -2621,6 +2625,16 @@
 }
 ]
 },
+"huelvatv.es~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "ES1#Huelva.TV.es",
+"site_name": "Huelva.TV.es"
+}
+]
+},
 "idjtv.rs~sd": {
 "sites": [
 {
@@ -2870,6 +2884,16 @@
 "site": "tataplay.com",
 "site_id": "411",
 "site_name": "Murasu TV"
+}
+]
+},
+"kamemetv.ke~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "KE1#[276].Kameme.TV.ke",
+"site_name": "[276].Kameme.TV.ke"
 }
 ]
 },
@@ -4281,6 +4305,22 @@
 }
 ]
 },
+"qazaqstan.kz~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "KZ1#Qazaqstan.kz",
+"site_name": "Qazaqstan.kz"
+},
+{
+"lang": "kk",
+"site": "galamtv.kz",
+"site_id": "636e54cf8a8f73bae8244f41",
+"site_name": "Qazaqstan"
+}
+]
+},
 "qpvn.vn~hd": {
 "sites": [
 {
@@ -4356,16 +4396,6 @@
 "site": "epgshare01.online",
 "site_id": "LV1#Radio.SWH.TV.lv",
 "site_name": "Radio.SWH.TV.lv"
-}
-]
-},
-"radiotvseriea.it~sd": {
-"sites": [
-{
-"lang": "it",
-"site": "dazn.com",
-"site_id": "it#1daica1elq2701s7zajjchy47s",
-"site_name": "Radio TV Serie A"
 }
 ]
 },
@@ -5030,6 +5060,22 @@
 "site": "tvpassport.com",
 "site_id": "smart-lifestyle-tv/33137",
 "site_name": "Smart Lifestyle TV"
+}
+]
+},
+"smarttv.ro~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "RO1#Smart.TV.HD.ro",
+"site_name": "Smart.TV.HD.ro"
+},
+{
+"lang": "ro",
+"site": "programetv.ro",
+"site_id": "smart-tv-hd",
+"site_name": "Smart TV HD"
 }
 ]
 },
@@ -6283,6 +6329,16 @@
 "cablecast": [
 "reflect-communitytv.cablecast.tv",
 1
+]
+},
+"yoyo.il~sd": {
+"sites": [
+{
+"lang": "he",
+"site": "yes.co.il",
+"site_id": "CN24",
+"site_name": "Yoyo"
+}
 ]
 },
 "yugioh.us~sd": {
