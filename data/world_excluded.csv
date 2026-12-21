@@ -1,7 +1,7 @@
 channel,country,stream site,reason
 Antena Monden,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
 AntenaSport,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
-B1,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
+B1 HD,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
 Bollywood Classic Romania,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
 Cinemaraton Plus,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
 CineWow,Romania,antenaplay.ro,a Romanian site carrying 57 channels; no licence found
@@ -129,6 +129,7 @@ Vevo '90s,United States,jmp2.uk,another stream of the same channel
 Vevo 2K,United States,jmp2.uk,another stream of the same channel
 Vevo Pop,United States,jmp2.uk,another stream of the same channel
 Vevo R&B,United States,jmp2.uk,another stream of the same channel
+Weeds & Nurse Jackie,United States,jmp2.uk,another stream of the same channel
 Women's Sports Network,United States,jmp2.uk,another stream of the same channel
 World Poker Tour,United States,jmp2.uk,another stream of the same channel
 RTSH 1,Albania,178.33.11.6,bare-IP server re-sending many channels
@@ -137,64 +138,50 @@ RTSH 24,Albania,178.33.11.6,bare-IP server re-sending many channels
 RTSH Shqip,Albania,178.33.11.6,bare-IP server re-sending many channels
 RTSH Sport,Albania,178.33.11.6,bare-IP server re-sending many channels
 TV2 (Algeria),Algeria,185.9.2.18,bare-IP server re-sending many channels
-A24,Argentina,138.59.227.20,bare-IP server re-sending many channels
-Allegro HD,Argentina,158.172.155.130,bare-IP server re-sending many channels
-DeporTV,Argentina,158.172.155.130,bare-IP server re-sending many channels
-Disney Channel Latin America,Argentina,15.204.246.24,bare-IP server re-sending many channels
+America Sports,Argentina,200.50.155.180,bare-IP server re-sending many channels
+C5N,Argentina,200.50.155.180,bare-IP server re-sending many channels
+Cine.Ar,Argentina,200.50.155.180,bare-IP server re-sending many channels
 Disney Channel Latin America Center,Argentina,181.78.8.199,bare-IP server re-sending many channels
 Disney Channel Latin America Mexico,Argentina,45.166.93.156,bare-IP server re-sending many channels
 Disney Channel Latin America North,Argentina,138.121.15.230,bare-IP server re-sending many channels
-Disney Channel Latin America Panregional HD,Argentina,45.134.141.161,bare-IP server re-sending many channels
 Disney Jr. Latin America North HD,Argentina,181.78.14.26,bare-IP server re-sending many channels
 El Gourmet,Argentina,15.204.246.24,bare-IP server re-sending many channels
 El Nueve,Argentina,15.204.246.24,bare-IP server re-sending many channels
-Encuentro,Argentina,138.59.227.20,bare-IP server re-sending many channels
-ESPN Premium,Argentina,45.134.141.161,bare-IP server re-sending many channels
-ESPN Premium HD,Argentina,158.172.155.130,bare-IP server re-sending many channels
-Film & Arts,Argentina,15.204.246.24,bare-IP server re-sending many channels
-Fox Sports,Argentina,138.59.227.20,bare-IP server re-sending many channels
+ESPN Premium HD,Argentina,45.184.109.10,bare-IP server re-sending many channels
+Film & Arts,Argentina,200.115.120.1,bare-IP server re-sending many channels
 Fox Sports HD,Argentina,45.184.109.10,bare-IP server re-sending many channels
 NET TV,Argentina,45.226.205.96,bare-IP server re-sending many channels
-Pakapaka,Argentina,138.59.227.20,bare-IP server re-sending many channels
-Quiero Musica en mi Idioma,Argentina,158.172.155.130,bare-IP server re-sending many channels
 Sony Channel (Argentina),Argentina,138.121.15.230,bare-IP server re-sending many channels
 Space,Argentina,45.171.64.30,bare-IP server re-sending many channels
-Telefe Buenos Aires,Argentina,45.134.141.161,bare-IP server re-sending many channels
 Telefe Internacional,Argentina,200.115.120.1,bare-IP server re-sending many channels
-TN,Argentina,158.172.155.130,bare-IP server re-sending many channels
-TNT Sports (Argentina),Argentina,45.184.109.10,bare-IP server re-sending many channels
-TNT Sports (Argentina) SD,Argentina,181.78.79.131,bare-IP server re-sending many channels
 TyC Sports USA,Argentina,45.170.130.224,bare-IP server re-sending many channels
+Volver,Argentina,200.50.155.180,bare-IP server re-sending many channels
 ORF 2,Austria,88.212.7.14,bare-IP server re-sending many channels
 Belarus-5 HD,Belarus,178.124.179.122,bare-IP server re-sending many channels
 Sport TV,Belarus,178.124.179.122,bare-IP server re-sending many channels
-Abya Yala TV,Bolivia,15.204.246.24,bare-IP server re-sending many channels
+Abya Yala TV,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Asi es mi Pueblo TV,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 ATB,Bolivia,186.33.57.100,bare-IP server re-sending many channels
-AYNI TV,Bolivia,15.204.246.24,bare-IP server re-sending many channels
 Bolivia TV,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Bolivision,Bolivia,190.181.61.93,bare-IP server re-sending many channels
+Bolivision Santa Cruz,Bolivia,200.50.155.180,bare-IP server re-sending many channels
 Cadena A,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Canal 56 Quiero TV,Bolivia,45.5.118.152,bare-IP server re-sending many channels
 Canal Guia ABE,Bolivia,190.181.61.93,bare-IP server re-sending many channels
-CTV (Bolivia),Bolivia,15.204.246.24,bare-IP server re-sending many channels
-CVC,Bolivia,15.204.246.24,bare-IP server re-sending many channels
+CTV (Bolivia),Bolivia,190.181.61.93,bare-IP server re-sending many channels
+CVC,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 En Vivo TV,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Entel Gol+,Bolivia,186.33.57.100,bare-IP server re-sending many channels
-F10 HD,Bolivia,15.204.246.24,bare-IP server re-sending many channels
-Gigavision,Bolivia,158.172.155.130,bare-IP server re-sending many channels
 Gigavision La Paz,Bolivia,190.181.61.93,bare-IP server re-sending many channels
-Palenque TV,Bolivia,15.204.246.24,bare-IP server re-sending many channels
-PAT,Bolivia,158.172.155.130,bare-IP server re-sending many channels
+Palenque TV,Bolivia,190.181.61.93,bare-IP server re-sending many channels
+PAT,Bolivia,186.33.57.100,bare-IP server re-sending many channels
 Plus TLT,Bolivia,190.181.61.93,bare-IP server re-sending many channels
-Poder de Dios TV,Bolivia,15.204.246.24,bare-IP server re-sending many channels
-Red DTV,Bolivia,15.204.246.24,bare-IP server re-sending many channels
+Poder de Dios TV,Bolivia,186.33.57.100,bare-IP server re-sending many channels
 Red Uno,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Red Uno La Paz,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 RedADvenir TV,Bolivia,186.33.57.100,bare-IP server re-sending many channels
 RTP (Bolivia),Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Tigo Sports (Bolivia),Bolivia,186.33.57.100,bare-IP server re-sending many channels
-TV Culturas,Bolivia,15.204.246.24,bare-IP server re-sending many channels
 TV Universitaria,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 TVU Sucre,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 Unitel (Bolivia),Bolivia,190.181.61.93,bare-IP server re-sending many channels
@@ -202,30 +189,27 @@ Unitel (Bolivia) Cochabamba,Bolivia,190.181.61.93,bare-IP server re-sending many
 Unitel (Bolivia) La Paz,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 UPEA TV,Bolivia,190.181.61.93,bare-IP server re-sending many channels
 VTV Canal 17,Bolivia,190.181.61.93,bare-IP server re-sending many channels
-AgroCanal,Brazil,170.83.49.66,bare-IP server re-sending many channels
+AgroCanal,Brazil,186.219.52.187,bare-IP server re-sending many channels
 AgroMais,Brazil,45.177.114.115,bare-IP server re-sending many channels
 Arte 1,Brazil,45.177.114.115,bare-IP server re-sending many channels
 AXN (Brazil),Brazil,170.83.16.50,bare-IP server re-sending many channels
 Band,Brazil,170.84.165.204,bare-IP server re-sending many channels
-Box Kids TV,Brazil,170.83.49.66,bare-IP server re-sending many channels
 Canal do Boi,Brazil,170.83.16.50,bare-IP server re-sending many channels
 Canal Educacao,Brazil,45.177.114.115,bare-IP server re-sending many channels
 Canal Futura,Brazil,170.83.16.50,bare-IP server re-sending many channels
 Canal Gov,Brazil,45.177.114.115,bare-IP server re-sending many channels
-Canal Rural,Brazil,170.83.49.66,bare-IP server re-sending many channels
+Canal Rural,Brazil,186.219.52.187,bare-IP server re-sending many channels
 Cultura Para,Brazil,170.84.165.204,bare-IP server re-sending many channels
 DumDum,Brazil,186.219.52.187,bare-IP server re-sending many channels
 Fish TV,Brazil,170.83.16.50,bare-IP server re-sending many channels
-Futura,Brazil,170.83.49.66,bare-IP server re-sending many channels
 GloboNews,Brazil,79.127.238.228,bare-IP server re-sending many channels
 Globoplay Novelas,Brazil,79.127.238.228,bare-IP server re-sending many channels
-Jovem Pan News,Brazil,170.83.49.66,bare-IP server re-sending many channels
-Music Box Brazil,Brazil,170.83.49.66,bare-IP server re-sending many channels
+Jovem Pan News,Brazil,186.219.52.187,bare-IP server re-sending many channels
 Novo Tempo,Brazil,186.219.52.187,bare-IP server re-sending many channels
 Play TV (Brazil),Brazil,45.177.114.115,bare-IP server re-sending many channels
 Record,Brazil,170.84.165.204,bare-IP server re-sending many channels
 Record News,Brazil,45.177.114.115,bare-IP server re-sending many channels
-Rede CNT Rio de Janeiro,Brazil,170.83.49.66,bare-IP server re-sending many channels
+Rede CNT Rio de Janeiro,Brazil,170.84.165.204,bare-IP server re-sending many channels
 Rede Familia,Brazil,186.219.52.187,bare-IP server re-sending many channels
 Rede Seculo 21,Brazil,186.219.52.187,bare-IP server re-sending many channels
 Rede TV! SD,Brazil,170.83.16.50,bare-IP server re-sending many channels
@@ -238,7 +222,6 @@ Telecine Fun,Brazil,45.185.15.154,bare-IP server re-sending many channels
 Telecine Premium,Brazil,45.185.15.154,bare-IP server re-sending many channels
 Telecine Touch,Brazil,45.185.15.154,bare-IP server re-sending many channels
 Terra Viva,Brazil,45.177.114.115,bare-IP server re-sending many channels
-Travel Box Brazil,Brazil,170.83.49.66,bare-IP server re-sending many channels
 TV Aparecida,Brazil,45.177.114.115,bare-IP server re-sending many channels
 TV Brasil,Brazil,45.177.114.115,bare-IP server re-sending many channels
 TV Cancao Nova,Brazil,170.83.16.50,bare-IP server re-sending many channels
@@ -290,21 +273,18 @@ Vivacom Arena,Bulgaria,213.91.179.28,bare-IP server re-sending many channels
 CTV 9,Cambodia,43.252.18.195,bare-IP server re-sending many channels
 D Music,Cambodia,43.252.18.195,bare-IP server re-sending many channels
 NTV (Cambodia),Cambodia,43.252.18.195,bare-IP server re-sending many channels
-Cottage Life,Canada,185.246.209.113,bare-IP server re-sending many channels
-CTV Life Channel,Canada,185.246.209.113,bare-IP server re-sending many channels
 Love Nature 4K Czechia,Canada,88.212.15.50,bare-IP server re-sending many channels
 Love Nature Czechia,Canada,88.212.15.50,bare-IP server re-sending many channels
-T+E,Canada,185.246.209.113,bare-IP server re-sending many channels
 24 Horas (Chile),Chile,186.33.57.100,bare-IP server re-sending many channels
 Canal 13 (Chile),Chile,15.204.246.24,bare-IP server re-sending many channels
 ChileVision,Chile,15.204.246.24,bare-IP server re-sending many channels
+FunBox,Chile,186.148.196.100,bare-IP server re-sending many channels
 La Red,Chile,186.33.57.100,bare-IP server re-sending many channels
 Mega 2,Chile,15.204.196.147,bare-IP server re-sending many channels
 Mega Ficcion,Chile,15.204.196.147,bare-IP server re-sending many channels
 Meganoticias Ahora,Chile,15.204.196.147,bare-IP server re-sending many channels
 Nuevo Tiempo TV,Chile,190.181.61.93,bare-IP server re-sending many channels
 Star Channel (Chile),Chile,138.121.15.230,bare-IP server re-sending many channels
-TNT Sports Premium ArgentinaHD,Chile,181.78.79.131,bare-IP server re-sending many channels
 TVN (Chile),Chile,15.204.246.24,bare-IP server re-sending many channels
 V Classic TV,Chile,186.148.196.100,bare-IP server re-sending many channels
 Via X,Chile,45.170.130.224,bare-IP server re-sending many channels
@@ -338,7 +318,6 @@ CCTV-World Geography SD,China,38.75.136.137,bare-IP server re-sending many chann
 CETV-3,China,38.75.136.137,bare-IP server re-sending many channels
 Dunhuang TV,China,117.156.28.119,bare-IP server re-sending many channels
 Fengshang Shopping Channel,China,183.207.248.71,bare-IP server re-sending many channels
-Guizhou TV,China,183.207.248.71,bare-IP server re-sending many channels
 Hezheng TV,China,117.156.28.119,bare-IP server re-sending many channels
 High Channel TV,China,117.156.28.119,bare-IP server re-sending many channels
 Jiangsu City Channel,China,183.207.248.71,bare-IP server re-sending many channels
@@ -362,9 +341,9 @@ Cablenoticias,Colombia,181.78.211.244,bare-IP server re-sending many channels
 Canal 12 Valledupar,Colombia,181.78.8.199,bare-IP server re-sending many channels
 Canal Capital,Colombia,138.121.15.230,bare-IP server re-sending many channels
 Canal Congreso,Colombia,138.121.15.230,bare-IP server re-sending many channels
-Canal Institucional,Colombia,190.61.47.54,bare-IP server re-sending many channels
 Canal RCN,Colombia,38.134.250.110,bare-IP server re-sending many channels
 Caracol HD2,Colombia,181.78.14.26,bare-IP server re-sending many channels
+Caracol Internacional,Colombia,45.5.117.57,bare-IP server re-sending many channels
 Citytv Bogota,Colombia,138.121.15.230,bare-IP server re-sending many channels
 Claro Musica TV,Colombia,45.171.64.30,bare-IP server re-sending many channels
 Enlace Television,Colombia,181.78.12.119,bare-IP server re-sending many channels
@@ -375,27 +354,23 @@ Memorias TV Film,Colombia,190.60.41.52,bare-IP server re-sending many channels
 Memorias TV Series,Colombia,190.60.41.52,bare-IP server re-sending many channels
 Memorias TV Toons,Colombia,190.60.41.52,bare-IP server re-sending many channels
 Memorias TV Tropical,Colombia,190.60.41.52,bare-IP server re-sending many channels
-Radio La Kalle 96.9 FM Bogota,Colombia,200.122.223.13,bare-IP server re-sending many channels
 Radiola TV,Colombia,158.172.217.18,bare-IP server re-sending many channels
 Raizal TV,Colombia,190.60.41.52,bare-IP server re-sending many channels
 Ranchenato TV,Colombia,181.78.12.119,bare-IP server re-sending many channels
 RCN HD2,Colombia,181.78.14.26,bare-IP server re-sending many channels
 Rumba TV,Colombia,38.134.250.110,bare-IP server re-sending many channels
 Senal Colombia,Colombia,138.121.15.230,bare-IP server re-sending many channels
-Star Channel (Colombia),Colombia,190.61.47.54,bare-IP server re-sending many channels
-Tele Amiga,Colombia,200.122.223.13,bare-IP server re-sending many channels
-Tele Vid,Colombia,200.122.223.13,bare-IP server re-sending many channels
 Teleantioquia,Colombia,138.121.15.230,bare-IP server re-sending many channels
-Teleantioquia Plus,Colombia,200.122.223.13,bare-IP server re-sending many channels
 Telecafe (Colombia),Colombia,138.121.15.230,bare-IP server re-sending many channels
 Telecaribe,Colombia,138.121.15.230,bare-IP server re-sending many channels
-Teleislas,Colombia,190.61.47.54,bare-IP server re-sending many channels
+Teleislas,Colombia,181.78.211.244,bare-IP server re-sending many channels
 TeleNostalgia,Colombia,38.134.250.110,bare-IP server re-sending many channels
 Telepacifico,Colombia,138.121.15.230,bare-IP server re-sending many channels
-TVAgro,Colombia,190.61.47.54,bare-IP server re-sending many channels
+TVAgro,Colombia,186.33.57.100,bare-IP server re-sending many channels
 Win Sports,Colombia,138.121.15.230,bare-IP server re-sending many channels
 Zoom (Colombia),Colombia,138.121.15.230,bare-IP server re-sending many channels
-FUTV,Costa Rica,45.228.234.9,bare-IP server re-sending many channels
+Enlace,Costa Rica,45.5.117.57,bare-IP server re-sending many channels
+FUTV,Costa Rica,186.33.57.100,bare-IP server re-sending many channels
 National Geographic (Croatia),Croatia,176.61.157.250,bare-IP server re-sending many channels
 Nick Jr. (Croatia),Croatia,5.175.174.49,bare-IP server re-sending many channels
 Nickelodeon (Croatia),Croatia,5.175.174.49,bare-IP server re-sending many channels
@@ -480,33 +455,29 @@ Al Masriyah,Egypt,185.9.2.18,bare-IP server re-sending many channels
 Canal 10 (El Salvador),El Salvador,186.33.57.100,bare-IP server re-sending many channels
 Canal 2 (El Salvador),El Salvador,186.33.57.100,bare-IP server re-sending many channels
 Canal 6 (El Salvador),El Salvador,186.33.57.100,bare-IP server re-sending many channels
-Canal 63 TV Catolico Corinto,El Salvador,167.249.23.102,bare-IP server re-sending many channels
 Megavision Canal 19,El Salvador,45.167.1.138,bare-IP server re-sending many channels
 CTV Dla Ciebie TV,Estonia,90.183.52.46,bare-IP server re-sending many channels
 OTV (Estonia),Estonia,88.212.7.14,bare-IP server re-sending many channels
 arte (France),France,5.180.164.197,bare-IP server re-sending many channels
 Boomerang (France) HD,France,41.205.93.154,bare-IP server re-sending many channels
 Disney Jr. (France),France,151.80.18.177,bare-IP server re-sending many channels
-Eurosport (France),France,103.253.74.210,bare-IP server re-sending many channels
 Eurosport 1 Bulgaria,France,213.91.179.28,bare-IP server re-sending many channels
 Eurosport 1 Czechia,France,88.212.7.14,bare-IP server re-sending many channels
 Eurosport 1 Germany,France,90.183.52.46,bare-IP server re-sending many channels
 Eurosport 1 Hungary,France,88.212.7.14,bare-IP server re-sending many channels
 Eurosport 1 Portugal,France,185.228.163.146,bare-IP server re-sending many channels
 Eurosport 1 Romania,France,89.44.231.73,bare-IP server re-sending many channels
-Eurosport 1 Spain,France,45.134.141.161,bare-IP server re-sending many channels
 Eurosport 2 Bulgaria,France,213.91.179.28,bare-IP server re-sending many channels
 Eurosport 2 Czechia,France,88.212.7.14,bare-IP server re-sending many channels
 Eurosport 2 Germany,France,46.244.99.71,bare-IP server re-sending many channels
 Eurosport 2 Hungary,France,88.212.7.14,bare-IP server re-sending many channels
 Eurosport 2 Portugal,France,185.228.163.146,bare-IP server re-sending many channels
 Eurosport 2 Romania,France,89.44.231.73,bare-IP server re-sending many channels
-Eurosport 2 Spain,France,45.134.141.161,bare-IP server re-sending many channels
 France 3 Lorraine,France,5.180.164.197,bare-IP server re-sending many channels
 Gulli,France,99.27.51.147,bare-IP server re-sending many channels
 LCI HD,France,151.80.18.177,bare-IP server re-sending many channels
 M6 HD,France,99.27.51.147,bare-IP server re-sending many channels
-Syfy,France,99.27.51.147,bare-IP server re-sending many channels
+Syfy (France),France,99.27.51.147,bare-IP server re-sending many channels
 TV5Monde Europe,France,5.180.164.197,bare-IP server re-sending many channels
 Setanta Sports 3,Georgia,85.117.61.84,bare-IP server re-sending many channels
 Setanta Sports+ Georgia,Georgia,85.117.61.84,bare-IP server re-sending many channels
@@ -517,11 +488,11 @@ Nick Jr. (Germany),Germany,94.130.48.67,bare-IP server re-sending many channels
 Nick/Comedy Central +1,Germany,90.183.52.46,bare-IP server re-sending many channels
 Nicktoons (Germany),Germany,94.130.48.67,bare-IP server re-sending many channels
 RiC.today,Germany,88.212.7.14,bare-IP server re-sending many channels
-Sky Sport F1 (Germany),Germany,94.130.48.67,bare-IP server re-sending many channels
+Sky Sport F1,Germany,94.130.48.67,bare-IP server re-sending many channels
 Sky Sport Golf,Germany,94.130.48.67,bare-IP server re-sending many channels
 Sky Sport Mix,Germany,94.130.48.67,bare-IP server re-sending many channels
 Sky Sport News,Germany,94.130.48.67,bare-IP server re-sending many channels
-Sky Sport Tennis,Germany,94.130.48.67,bare-IP server re-sending many channels
+Sky Sport Tennis (Germany),Germany,94.130.48.67,bare-IP server re-sending many channels
 Sky Sport Top Event,Germany,94.130.48.67,bare-IP server re-sending many channels
 TVRUS,Germany,213.91.179.28,bare-IP server re-sending many channels
 Amigos TV Chiquimula,Guatemala,45.166.93.156,bare-IP server re-sending many channels
@@ -570,6 +541,7 @@ Minimax (Hungary),Hungary,88.212.7.14,bare-IP server re-sending many channels
 Mozi+,Hungary,88.212.7.14,bare-IP server re-sending many channels
 Moziklub,Hungary,88.212.7.14,bare-IP server re-sending many channels
 Moziverzum,Hungary,88.212.7.14,bare-IP server re-sending many channels
+MusicPlus TV,Hungary,88.212.7.14,bare-IP server re-sending many channels
 Muzsika TV,Hungary,88.212.7.14,bare-IP server re-sending many channels
 National Geographic (Hungary),Hungary,88.212.7.14,bare-IP server re-sending many channels
 National Geographic Wild (Hungary),Hungary,88.212.7.14,bare-IP server re-sending many channels
@@ -639,22 +611,16 @@ TVRI Sport,Indonesia,202.150.172.59,bare-IP server re-sending many channels
 VTV (Indonesia) HD,Indonesia,202.150.172.59,bare-IP server re-sending many channels
 Al Sharqiya,Iraq,185.9.2.18,bare-IP server re-sending many channels
 Alma TV,Italy,151.0.207.99,bare-IP server re-sending many channels
-Boing Plus,Italy,95.141.36.9,bare-IP server re-sending many channels
 Caccia e Pesca,Italy,102.129.186.182,bare-IP server re-sending many channels
-Cartoon Network (Italy),Italy,185.227.34.104,bare-IP server re-sending many channels
-DeA Kids,Italy,185.227.34.104,bare-IP server re-sending many channels
 Discovery Channel (Italy) HD,Italy,102.129.186.182,bare-IP server re-sending many channels
 DMAX (Italy) HD,Italy,102.129.186.182,bare-IP server re-sending many channels
 Italia 7,Italy,151.0.207.99,bare-IP server re-sending many channels
 La7 Cinema,Italy,102.129.186.182,bare-IP server re-sending many channels
 Lazio TV,Italy,151.0.207.99,bare-IP server re-sending many channels
 Nick Jr. (Italy),Italy,102.129.186.182,bare-IP server re-sending many channels
-Nickelodeon (Italy),Italy,185.227.34.104,bare-IP server re-sending many channels
 Pesca e Caccia,Italy,102.129.186.182,bare-IP server re-sending many channels
-Radio Monte Carlo TV,Italy,95.141.36.9,bare-IP server re-sending many channels
 Rai Gulp,Italy,5.180.164.197,bare-IP server re-sending many channels
 Rai Italia North Americas,Italy,138.59.177.78,bare-IP server re-sending many channels
-Rai Premium,Italy,95.141.36.9,bare-IP server re-sending many channels
 Real Time HD,Italy,102.129.186.182,bare-IP server re-sending many channels
 Sky Cinema Action,Italy,109.169.87.42,bare-IP server re-sending many channels
 Sky Cinema Collection,Italy,109.169.87.42,bare-IP server re-sending many channels
@@ -663,7 +629,6 @@ Sky Cinema Family,Italy,109.169.87.42,bare-IP server re-sending many channels
 Sky Cinema Suspense,Italy,109.169.87.42,bare-IP server re-sending many channels
 Sky Cinema Uno,Italy,109.169.87.42,bare-IP server re-sending many channels
 TV8 (Italy),Italy,102.129.186.182,bare-IP server re-sending many channels
-Cartoon Network (Japan) HD,Japan,103.255.250.188,bare-IP server re-sending many channels
 CNNj,Japan,103.255.250.188,bare-IP server re-sending many channels
 Disney Channel (Japan),Japan,103.255.250.188,bare-IP server re-sending many channels
 MTV (Japan),Japan,103.255.250.188,bare-IP server re-sending many channels
@@ -677,7 +642,6 @@ Luxe TV,Luxembourg,103.154.3.101,bare-IP server re-sending many channels
 AyM Sports,Mexico,168.196.127.137,bare-IP server re-sending many channels
 Az Cinema,Mexico,15.204.196.147,bare-IP server re-sending many channels
 Az Corazon,Mexico,200.115.120.1,bare-IP server re-sending many channels
-Azteca Internacional,Mexico,167.249.23.102,bare-IP server re-sending many channels
 Bandamax,Mexico,181.78.106.127,bare-IP server re-sending many channels
 Canal 5 (Mexico) XET-TDT,Mexico,45.5.118.152,bare-IP server re-sending many channels
 CineLatino,Mexico,168.196.127.137,bare-IP server re-sending many channels
@@ -696,16 +660,13 @@ Golden,Mexico,15.204.196.147,bare-IP server re-sending many channels
 Golden Edge,Mexico,15.204.196.147,bare-IP server re-sending many channels
 Golden Plus,Mexico,45.5.118.152,bare-IP server re-sending many channels
 Las Estrellas Latin America,Mexico,15.204.246.24,bare-IP server re-sending many channels
-Maria Vision,Mexico,200.122.223.13,bare-IP server re-sending many channels
 MC,Mexico,168.196.127.137,bare-IP server re-sending many channels
 MultiPremier,Mexico,168.196.127.137,bare-IP server re-sending many channels
 National Geographic (Mexico),Mexico,138.121.15.230,bare-IP server re-sending many channels
 Panico,Mexico,181.78.8.199,bare-IP server re-sending many channels
-Sky Sports 1,Mexico,45.228.234.9,bare-IP server re-sending many channels
 Sky Sports 2,Mexico,200.115.120.1,bare-IP server re-sending many channels
 TeleHit,Mexico,186.148.196.100,bare-IP server re-sending many channels
 Tlnovelas Latin America,Mexico,138.121.15.230,bare-IP server re-sending many channels
-Tlnovelas Mexico,Mexico,167.249.23.102,bare-IP server re-sending many channels
 Univision Latin America,Mexico,138.121.15.230,bare-IP server re-sending many channels
 2M,Morocco,185.9.2.18,bare-IP server re-sending many channels
 Al Maghribia,Morocco,185.9.2.18,bare-IP server re-sending many channels
@@ -713,10 +674,8 @@ MWD,Myanmar,203.81.84.130,bare-IP server re-sending many channels
 MWD Movies,Myanmar,203.81.84.130,bare-IP server re-sending many channels
 MWD Variety,Myanmar,203.81.84.130,bare-IP server re-sending many channels
 Canal+ Action Europe Slovakia,Netherlands,151.80.18.177,bare-IP server re-sending many channels
-FightBox Poland,Netherlands,92.114.85.87,bare-IP server re-sending many channels
 FightBox Rossiya,Netherlands,194.213.121.1,bare-IP server re-sending many channels
 National Geographic (Netherlands) HD,Netherlands,46.32.176.50,bare-IP server re-sending many channels
-Canal 12,Nicaragua,45.228.234.9,bare-IP server re-sending many channels
 A-Plus TV,Pakistan,115.42.65.142,bare-IP server re-sending many channels
 Aaj News,Pakistan,115.42.65.142,bare-IP server re-sending many channels
 Abb Takk,Pakistan,115.42.65.142,bare-IP server re-sending many channels
@@ -767,7 +726,7 @@ Unicanal,Paraguay,45.184.109.10,bare-IP server re-sending many channels
 America Television,Peru,190.93.224.42,bare-IP server re-sending many channels
 ATV (Peru),Peru,190.93.224.42,bare-IP server re-sending many channels
 ATV Sur,Peru,190.93.224.42,bare-IP server re-sending many channels
-ATV+,Peru,45.171.108.253,bare-IP server re-sending many channels
+ATV+,Peru,190.93.224.42,bare-IP server re-sending many channels
 Canal IPe,Peru,187.102.210.46,bare-IP server re-sending many channels
 Canal N,Peru,38.250.174.39,bare-IP server re-sending many channels
 Chikitoonz,Peru,45.70.201.81,bare-IP server re-sending many channels
@@ -779,10 +738,9 @@ Karibena,Peru,187.102.210.46,bare-IP server re-sending many channels
 L1 Max,Peru,190.93.224.42,bare-IP server re-sending many channels
 La Tele,Peru,190.93.224.42,bare-IP server re-sending many channels
 Latina,Peru,190.93.224.42,bare-IP server re-sending many channels
-Latina Clasicos,Peru,45.171.108.253,bare-IP server re-sending many channels
 Movistar Deportes,Peru,195.178.110.110,bare-IP server re-sending many channels
 Nativa,Peru,187.102.210.46,bare-IP server re-sending many channels
-Panamericana TV,Peru,45.171.108.253,bare-IP server re-sending many channels
+Panamericana TV,Peru,181.224.200.5,bare-IP server re-sending many channels
 PBO,Peru,190.93.224.42,bare-IP server re-sending many channels
 RPP TV,Peru,190.93.224.42,bare-IP server re-sending many channels
 Rumbo Minero TV,Peru,38.87.224.19,bare-IP server re-sending many channels
@@ -791,40 +749,22 @@ TV Peru,Peru,181.224.200.5,bare-IP server re-sending many channels
 TV Peru Noticias,Peru,190.93.224.42,bare-IP server re-sending many channels
 USMPTV,Peru,187.102.210.46,bare-IP server re-sending many channels
 Willax TV,Peru,190.93.224.42,bare-IP server re-sending many channels
-4 Fun Dance,Poland,92.114.85.87,bare-IP server re-sending many channels
-Active Family HD,Poland,92.114.85.87,bare-IP server re-sending many channels
-Antena HD,Poland,92.114.85.87,bare-IP server re-sending many channels
-AXN Black (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-AXN Poland,Poland,92.114.85.87,bare-IP server re-sending many channels
-AXN White (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
 Belsat TV,Poland,138.201.201.47,bare-IP server re-sending many channels
-CANAL+ 360,Poland,92.114.85.87,bare-IP server re-sending many channels
-Canal+ Domo,Poland,92.114.85.87,bare-IP server re-sending many channels
-Canal+ Kuchnia,Poland,92.114.85.87,bare-IP server re-sending many channels
-CBeebies (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
 Crime + Investigation Polsat,Poland,185.227.34.179,bare-IP server re-sending many channels
-Disco Polo Music,Poland,92.114.85.87,bare-IP server re-sending many channels
+Disco Polo Music,Poland,185.227.34.179,bare-IP server re-sending many channels
 Discovery Channel (Poland),Poland,46.149.222.219,bare-IP server re-sending many channels
 Disney Channel (Poland) HD,Poland,185.227.34.179,bare-IP server re-sending many channels
 Disney XD (Poland),Poland,185.227.34.179,bare-IP server re-sending many channels
-Eleven Sports 1,Poland,92.114.85.87,bare-IP server re-sending many channels
-Eleven Sports 2,Poland,92.114.85.87,bare-IP server re-sending many channels
-Eleven Sports 3,Poland,92.114.85.87,bare-IP server re-sending many channels
-Eleven Sports 4,Poland,92.114.85.87,bare-IP server re-sending many channels
-Eska Rock TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Eska TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Eska TV Extra,Poland,92.114.85.87,bare-IP server re-sending many channels
+Eska Rock TV,Poland,46.149.222.219,bare-IP server re-sending many channels
+Eska TV,Poland,46.149.222.219,bare-IP server re-sending many channels
+Eska TV Extra,Poland,46.149.222.219,bare-IP server re-sending many channels
 Eurosport 1 Polska,Poland,57.128.210.196,bare-IP server re-sending many channels
 Eurosport 2 Polska,Poland,57.128.210.196,bare-IP server re-sending many channels
-FILMBOX+ Action,Poland,92.114.85.87,bare-IP server re-sending many channels
-FILMBOX+ Comedy,Poland,92.114.85.87,bare-IP server re-sending many channels
 FILMBOX+ Comedy Czechia,Poland,88.212.15.50,bare-IP server re-sending many channels
 FILMBOX+ Comedy Magyar,Poland,88.212.15.50,bare-IP server re-sending many channels
-FILMBOX+ Emotion,Poland,92.114.85.87,bare-IP server re-sending many channels
 FILMBOX+ Emotion Bulgaria,Poland,213.91.179.28,bare-IP server re-sending many channels
 FILMBOX+ Emotion Czechia,Poland,88.212.15.50,bare-IP server re-sending many channels
 FILMBOX+ Emotion Hungary,Poland,88.212.15.50,bare-IP server re-sending many channels
-FILMBOX+ Festival Poland,Poland,92.114.85.87,bare-IP server re-sending many channels
 FILMBOX+ Hits Czechia,Poland,88.212.15.50,bare-IP server re-sending many channels
 FILMBOX+ Hits Hungary,Poland,88.212.7.14,bare-IP server re-sending many channels
 FILMBOX+ Love & Crime,Poland,88.212.15.50,bare-IP server re-sending many channels
@@ -833,57 +773,23 @@ FILMBOX+ Love & Crime Magyar,Poland,88.212.7.14,bare-IP server re-sending many c
 FILMBOX+ One Bulgaria,Poland,213.91.179.28,bare-IP server re-sending many channels
 FILMBOX+ One Czechia,Poland,88.212.15.50,bare-IP server re-sending many channels
 FILMBOX+ One Magyar,Poland,88.212.7.14,bare-IP server re-sending many channels
-Fokus TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Fox (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
 HBO 2 (Poland),Poland,185.227.34.179,bare-IP server re-sending many channels
 HBO 3 (Poland),Poland,185.227.34.179,bare-IP server re-sending many channels
-History (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Home TV,Poland,92.114.85.87,bare-IP server re-sending many channels
 MTV (Poland),Poland,46.149.222.219,bare-IP server re-sending many channels
-Nat Geo People,Poland,92.114.85.87,bare-IP server re-sending many channels
-National Geographic (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-National Geographic Wild (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Newsmax Polska,Poland,92.114.85.87,bare-IP server re-sending many channels
-Nick Jr. (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Nicktoons (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Nowa TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Polonia 1,Poland,92.114.85.87,bare-IP server re-sending many channels
 Polsat,Poland,46.149.222.219,bare-IP server re-sending many channels
 Polsat 2,Poland,57.128.210.196,bare-IP server re-sending many channels
-Polsat JimJam,Poland,92.114.85.87,bare-IP server re-sending many channels
-Polsat Music,Poland,92.114.85.87,bare-IP server re-sending many channels
+Polsat JimJam,Poland,185.227.34.179,bare-IP server re-sending many channels
 Polsat Rodzina,Poland,57.128.210.196,bare-IP server re-sending many channels
-Polsat Rodzina HD,Poland,92.114.85.87,bare-IP server re-sending many channels
 Polsat Seriale,Poland,57.128.210.196,bare-IP server re-sending many channels
-Polsat Seriale HD,Poland,92.114.85.87,bare-IP server re-sending many channels
 Polsat Sport 1,Poland,57.128.210.196,bare-IP server re-sending many channels
 Polsat Sport 2,Poland,57.128.210.196,bare-IP server re-sending many channels
 Polsat Sport 3,Poland,57.128.210.196,bare-IP server re-sending many channels
-Polsat Sport Fight,Poland,92.114.85.87,bare-IP server re-sending many channels
 Polsat Sport Premium 1,Poland,46.149.222.219,bare-IP server re-sending many channels
 Polsat Sport Premium 2,Poland,46.149.222.219,bare-IP server re-sending many channels
-Polsat Viasat Explore,Poland,92.114.85.87,bare-IP server re-sending many channels
 Polsat Viasat History,Poland,185.227.34.179,bare-IP server re-sending many channels
-Polsat Viasat Nature,Poland,92.114.85.87,bare-IP server re-sending many channels
-Power TV (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Romance TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Sci Fi (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Stars TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Stopklatka TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Sundance TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-Super Polsat,Poland,92.114.85.87,bare-IP server re-sending many channels
-Szlagier TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-TeenNick (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Tele5,Poland,92.114.85.87,bare-IP server re-sending many channels
-Teletoon+ HD,Poland,92.114.85.87,bare-IP server re-sending many channels
-Travel Channel (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
 TTV (Poland),Poland,91.226.96.110,bare-IP server re-sending many channels
-TV Okazje,Poland,92.114.85.87,bare-IP server re-sending many channels
-TV Republika,Poland,92.114.85.87,bare-IP server re-sending many channels
 TV4 (Poland),Poland,46.149.222.219,bare-IP server re-sending many channels
 TV6,Poland,57.128.210.196,bare-IP server re-sending many channels
-TVC (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-TVC Super,Poland,92.114.85.87,bare-IP server re-sending many channels
 TVN (Poland),Poland,91.226.96.110,bare-IP server re-sending many channels
 TVN 7,Poland,91.226.96.110,bare-IP server re-sending many channels
 TVN Fabula,Poland,91.226.96.110,bare-IP server re-sending many channels
@@ -894,10 +800,6 @@ TVP Rozrywka,Poland,185.227.34.179,bare-IP server re-sending many channels
 TVP Sport,Poland,91.226.96.110,bare-IP server re-sending many channels
 TVP1,Poland,91.226.96.110,bare-IP server re-sending many channels
 TVP2,Poland,46.149.222.219,bare-IP server re-sending many channels
-TVS (Poland),Poland,92.114.85.87,bare-IP server re-sending many channels
-Viasat True Crime,Poland,92.114.85.87,bare-IP server re-sending many channels
-VOX Music TV,Poland,92.114.85.87,bare-IP server re-sending many channels
-WP TV,Poland,92.114.85.87,bare-IP server re-sending many channels
 Disney Channel (Portugal),Portugal,151.80.18.177,bare-IP server re-sending many channels
 Tele Congo,Republic of the Congo,51.254.199.122,bare-IP server re-sending many channels
 Acasa,Romania,91.235.165.117,bare-IP server re-sending many channels
@@ -942,6 +844,8 @@ Warner TV (Romania),Romania,91.235.165.117,bare-IP server re-sending many channe
 .sci-fi,Russia,31.148.48.15,bare-IP server re-sending many channels
 1HD Music Television,Russia,176.118.197.101,bare-IP server re-sending many channels
 2x2,Russia,176.118.197.101,bare-IP server re-sending many channels
+A1,Russia,58.147.140.106,bare-IP server re-sending many channels
+A2,Russia,58.147.140.106,bare-IP server re-sending many channels
 Amedia Hit,Russia,31.148.48.15,bare-IP server re-sending many channels
 Amedia Premium,Russia,31.148.48.15,bare-IP server re-sending many channels
 Ani,Russia,46.32.176.50,bare-IP server re-sending many channels
@@ -1014,7 +918,7 @@ REN TV,Russia,31.148.5.241,bare-IP server re-sending many channels
 Retro,Russia,176.118.197.101,bare-IP server re-sending many channels
 Rodnoe Kino,Russia,31.148.48.15,bare-IP server re-sending many channels
 RT,Russia,212.5.144.156,bare-IP server re-sending many channels
-RT en Espanol,Russia,15.204.246.24,bare-IP server re-sending many channels
+RT en Espanol,Russia,168.196.127.137,bare-IP server re-sending many channels
 RT HD,Russia,31.148.48.15,bare-IP server re-sending many channels
 RTG int.,Russia,213.91.179.28,bare-IP server re-sending many channels
 RTG TV,Russia,31.148.48.15,bare-IP server re-sending many channels
@@ -1093,6 +997,8 @@ VIA TV,Slovakia,88.212.15.50,bare-IP server re-sending many channels
 W-Sport,South Africa,88.212.7.14,bare-IP server re-sending many channels
 KBS World,South Korea,31.148.48.15,bare-IP server re-sending many channels
 Antena 3 Internacional,Spain,138.59.177.78,bare-IP server re-sending many channels
+Atrescine,Spain,138.59.177.78,bare-IP server re-sending many channels
+Atreseries Internacional,Spain,45.5.117.57,bare-IP server re-sending many channels
 AXN CEE,Spain,88.212.15.50,bare-IP server re-sending many channels
 AXN CEE Czech Republic,Spain,88.212.15.50,bare-IP server re-sending many channels
 AXN CEE Romania HD,Spain,92.83.151.161,bare-IP server re-sending many channels
@@ -1128,37 +1034,46 @@ Viasat Kino Action,Ukraine,138.201.201.47,bare-IP server re-sending many channel
 Viasat Kino Comedy,Ukraine,138.201.201.47,bare-IP server re-sending many channels
 Viasat Kino World,Ukraine,138.201.201.47,bare-IP server re-sending many channels
 Dubai TV International,United Arab Emirates,185.9.2.18,bare-IP server re-sending many channels
+MBC 2,United Arab Emirates,185.9.2.18,bare-IP server re-sending many channels
+MBC Action,United Arab Emirates,185.9.2.18,bare-IP server re-sending many channels
 Nick Jr. Arabia,United Arab Emirates,85.237.89.159,bare-IP server re-sending many channels
 Nickelodeon Arabia,United Arab Emirates,85.237.89.159,bare-IP server re-sending many channels
 Nicktoons Arabia,United Arab Emirates,85.237.89.159,bare-IP server re-sending many channels
 Star World Middle East,United Arab Emirates,85.237.89.159,bare-IP server re-sending many channels
 AMC Europe Czech Republic,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
 AMC Europe Hungary,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
+Animal Planet (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
 BBC Earth Czechia,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
 BBC Earth Hungary,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
 BBC First Turkiye,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
-BBC News Europe,United Kingdom,46.32.176.50,bare-IP server re-sending many channels
 BBC News North America,United Kingdom,23.237.104.106,bare-IP server re-sending many channels
+Boomerang (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+Cartoon Network (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
 Cartoon Network CEE Bulgary,United Kingdom,213.91.179.28,bare-IP server re-sending many channels
 Cartoon Network CEE Czech Republic,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
 Cartoon Network CEE Germany,United Kingdom,94.130.48.67,bare-IP server re-sending many channels
-Cartoon Network CEE Poland,United Kingdom,92.114.85.87,bare-IP server re-sending many channels
+Cartoonito (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
 Cartoonito CEE Bulgary,United Kingdom,213.91.179.28,bare-IP server re-sending many channels
 Cartoonito CEE Czechia,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
-Cartoonito CEE Poland,United Kingdom,92.114.85.87,bare-IP server re-sending many channels
+Comedy Central (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
 Crime + Investigation CEE,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
-DAZN F1,United Kingdom,45.134.141.161,bare-IP server re-sending many channels
+Discovery Channel (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+DMAX (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+ITV1,United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+ITV2,United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+ITV3,United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+ITV4,United Kingdom,85.237.89.70,bare-IP server re-sending many channels
 JimJam Europe,United Kingdom,212.5.144.156,bare-IP server re-sending many channels
-MTV Global,United Kingdom,85.14.32.26,bare-IP server re-sending many channels
+MTV (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+Nickelodeon (United Kingdom),United Kingdom,85.237.89.70,bare-IP server re-sending many channels
+Sky Kids,United Kingdom,85.237.89.70,bare-IP server re-sending many channels
 Viasat Epic Drama Czechia,United Kingdom,88.212.7.14,bare-IP server re-sending many channels
-Viasat Epic Drama Poland,United Kingdom,92.114.85.87,bare-IP server re-sending many channels
 3ABN Latino,United States,138.59.177.78,bare-IP server re-sending many channels
 A&E Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
 A&E Latin America Brazil,United States,79.127.238.228,bare-IP server re-sending many channels
-AMC Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
-AMC Latin America Brazil,United States,170.83.49.66,bare-IP server re-sending many channels
+ACC Network,United States,23.237.104.106,bare-IP server re-sending many channels
+AMC Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
 AMC Series Latin America,United States,45.171.64.30,bare-IP server re-sending many channels
-American Heroes Channel,United States,23.237.104.106,bare-IP server re-sending many channels
 Animal Planet (United States),United States,23.237.104.106,bare-IP server re-sending many channels
 AVI,United States,190.60.41.52,bare-IP server re-sending many channels
 AVI Rewind,United States,45.70.201.81,bare-IP server re-sending many channels
@@ -1172,9 +1087,10 @@ AXN Latin America,United States,138.121.15.230,bare-IP server re-sending many ch
 AXN Latin America Andes,United States,181.78.8.199,bare-IP server re-sending many channels
 AXN Latin America South,United States,45.184.109.10,bare-IP server re-sending many channels
 AXN White (United States) Bulgaria,United States,85.14.32.26,bare-IP server re-sending many channels
-AXN White (United States) CzechRepublic,United States,88.212.15.50,bare-IP server re-sending many channels
+AXN White (United States) Czech Republic,United States,88.212.15.50,bare-IP server re-sending many channels
 AXN White (United States) Poland,United States,185.227.34.179,bare-IP server re-sending many channels
 BabyFirst Spanish,United States,168.196.127.137,bare-IP server re-sending many channels
+BBC America,United States,23.237.104.106,bare-IP server re-sending many channels
 Big Ten Network,United States,23.237.104.106,bare-IP server re-sending many channels
 Bloomberg TV,United States,23.237.104.106,bare-IP server re-sending many channels
 Boomerang (United States),United States,23.237.104.106,bare-IP server re-sending many channels
@@ -1190,32 +1106,34 @@ Cinemax Classics,United States,23.237.104.106,bare-IP server re-sending many cha
 Cinemax Hits,United States,23.237.104.106,bare-IP server re-sending many channels
 CMT,United States,23.237.104.106,bare-IP server re-sending many channels
 CNN International Latin America,United States,168.228.44.241,bare-IP server re-sending many channels
-CNN International South Asia,United States,103.253.74.210,bare-IP server re-sending many channels
+Comedy Central (United States),United States,23.237.104.27,bare-IP server re-sending many channels
 Comedy Central Latin America,United States,190.93.224.42,bare-IP server re-sending many channels
 Comercio TV,United States,45.70.201.81,bare-IP server re-sending many channels
 Concert Channel,United States,45.167.1.138,bare-IP server re-sending many channels
 Cooking Channel,United States,23.237.104.106,bare-IP server re-sending many channels
 Crime + Investigation (United States),United States,23.237.104.106,bare-IP server re-sending many channels
-Daystar TV Espanol,United States,167.249.23.102,bare-IP server re-sending many channels
 De Pelicula US,United States,138.121.15.230,bare-IP server re-sending many channels
 Destination America,United States,23.237.104.106,bare-IP server re-sending many channels
+Discovery Channel (United States),United States,23.237.104.27,bare-IP server re-sending many channels
 Discovery Channel Latin America,United States,45.171.64.30,bare-IP server re-sending many channels
 Discovery Channel Latin America South,United States,45.184.109.10,bare-IP server re-sending many channels
 Discovery Channel Middle East & Africa,United States,85.237.89.159,bare-IP server re-sending many channels
 Discovery Kids Latin America,United States,181.224.200.5,bare-IP server re-sending many channels
 Discovery Kids Latin America Colombia,United States,38.134.250.110,bare-IP server re-sending many channels
+Discovery Science (United States),United States,23.237.104.106,bare-IP server re-sending many channels
 Discovery Theater Latin America,United States,181.224.200.5,bare-IP server re-sending many channels
 Discovery Turbo (United States),United States,41.205.93.154,bare-IP server re-sending many channels
 Discovery Turbo Latin America,United States,38.134.250.110,bare-IP server re-sending many channels
 Discovery World,United States,168.196.127.137,bare-IP server re-sending many channels
-DSports 2,United States,45.134.141.161,bare-IP server re-sending many channels
 E! East,United States,23.237.104.106,bare-IP server re-sending many channels
 E! Latin America Colombia,United States,38.134.250.110,bare-IP server re-sending many channels
 ESNE TV,United States,168.196.127.137,bare-IP server re-sending many channels
+ESPN (United States),United States,23.237.104.27,bare-IP server re-sending many channels
 ESPN (United States) HD,United States,85.237.89.160,bare-IP server re-sending many channels
+ESPN 2,United States,23.237.104.27,bare-IP server re-sending many channels
 ESPN 2 HD,United States,85.237.89.160,bare-IP server re-sending many channels
 ESPN 5 Latin America,United States,181.78.12.119,bare-IP server re-sending many channels
-ESPN Deportes HD,United States,168.228.44.241,bare-IP server re-sending many channels
+ESPN 6 Latin America,United States,38.250.174.39,bare-IP server re-sending many channels
 ESPN Latin America Colombia,United States,181.78.211.244,bare-IP server re-sending many channels
 ESPNU HD,United States,85.237.89.160,bare-IP server re-sending many channels
 EWTN (United States) Latin America,United States,38.250.174.39,bare-IP server re-sending many channels
@@ -1223,15 +1141,18 @@ Fierro a Fondo TV,United States,45.70.201.81,bare-IP server re-sending many chan
 FMH Kids,United States,38.87.224.19,bare-IP server re-sending many channels
 Food Network (United States),United States,23.237.104.106,bare-IP server re-sending many channels
 Food Network Latin America,United States,168.196.127.137,bare-IP server re-sending many channels
-Fox News International,United States,103.253.74.210,bare-IP server re-sending many channels
+Fox,United States,23.237.104.27,bare-IP server re-sending many channels
 Fox Sports 1,United States,85.237.89.160,bare-IP server re-sending many channels
+Fox Sports 2,United States,23.237.104.27,bare-IP server re-sending many channels
 Fuse,United States,23.237.104.106,bare-IP server re-sending many channels
+FX (United States),United States,23.237.104.27,bare-IP server re-sending many channels
 FX Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
+FXX,United States,23.237.104.27,bare-IP server re-sending many channels
 Galavision West,United States,200.115.120.1,bare-IP server re-sending many channels
 Golf Channel Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
+Hallmark Channel,United States,23.237.104.27,bare-IP server re-sending many channels
 HBO 2 Latin America HD,United States,45.171.64.30,bare-IP server re-sending many channels
 HBO Family Latin America,United States,45.171.64.30,bare-IP server re-sending many channels
-HBO+ Latin America,United States,45.134.141.161,bare-IP server re-sending many channels
 HGTV Latin America,United States,38.87.224.19,bare-IP server re-sending many channels
 History (United States),United States,212.5.144.156,bare-IP server re-sending many channels
 History 2 Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
@@ -1245,6 +1166,7 @@ Investigation Discovery Latin America,United States,38.250.174.39,bare-IP server
 Investigation Discovery Latin America South,United States,45.184.109.10,bare-IP server re-sending many channels
 Lifetime Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
 Lifetime Latin America Brazil,United States,170.83.16.50,bare-IP server re-sending many channels
+Lifetime Movies,United States,23.237.104.27,bare-IP server re-sending many channels
 Mi Musica Popular,United States,45.226.205.96,bare-IP server re-sending many channels
 Mi Musica Reggaeton,United States,181.78.12.119,bare-IP server re-sending many channels
 Mi Musica Romantica,United States,168.228.44.241,bare-IP server re-sending many channels
@@ -1255,9 +1177,11 @@ MTV Latin America,United States,15.204.246.24,bare-IP server re-sending many cha
 MTV Live,United States,23.237.104.106,bare-IP server re-sending many channels
 National Geographic (United States),United States,212.5.144.156,bare-IP server re-sending many channels
 National Geographic Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
+National Geographic Wild (United States),United States,23.237.104.106,bare-IP server re-sending many channels
 NBA TV,United States,23.237.104.106,bare-IP server re-sending many channels
-Nick Jr. (United States),United States,212.5.144.156,bare-IP server re-sending many channels
-Nickelodeon Latin America,United States,181.78.79.131,bare-IP server re-sending many channels
+NESN,United States,23.237.104.106,bare-IP server re-sending many channels
+NFL Network,United States,23.237.104.27,bare-IP server re-sending many channels
+Nickelodeon (United States),United States,23.237.104.27,bare-IP server re-sending many channels
 Nicktoons (United States),United States,41.205.93.154,bare-IP server re-sending many channels
 Novelisima,United States,138.59.177.78,bare-IP server re-sending many channels
 One America News Network,United States,23.237.104.106,bare-IP server re-sending many channels
@@ -1273,11 +1197,12 @@ Sony Channel Andes,United States,15.204.246.24,bare-IP server re-sending many ch
 Star Action,United States,85.237.89.159,bare-IP server re-sending many channels
 Star Channel Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
 Star Channel Latin America South,United States,45.184.109.10,bare-IP server re-sending many channels
+Starz,United States,23.237.104.27,bare-IP server re-sending many channels
 Starz Comedy,United States,23.237.104.106,bare-IP server re-sending many channels
 Starz Encore Spanish,United States,168.228.44.241,bare-IP server re-sending many channels
 Starz Kids & Family,United States,23.237.104.106,bare-IP server re-sending many channels
 Starz West,United States,23.237.104.106,bare-IP server re-sending many channels
-Studio Universal Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
+Studio Universal Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
 Studio Universal Latin America Brazil,United States,187.102.210.46,bare-IP server re-sending many channels
 Studio Universal Latin America Colombia,United States,45.171.64.30,bare-IP server re-sending many channels
 Studio Universal Latin America South,United States,45.184.109.10,bare-IP server re-sending many channels
@@ -1288,15 +1213,14 @@ Telemundo Internacional,United States,138.121.15.230,bare-IP server re-sending m
 TLC Latin America,United States,38.134.250.110,bare-IP server re-sending many channels
 TLC Latin America Brazil,United States,79.127.238.228,bare-IP server re-sending many channels
 TNT Latin America,United States,45.171.64.30,bare-IP server re-sending many channels
-TNT Latin America Argentina,United States,45.134.141.161,bare-IP server re-sending many channels
 TNT Latin America Colombia,United States,181.78.211.244,bare-IP server re-sending many channels
-TNT Novelas,United States,158.172.155.130,bare-IP server re-sending many channels
+TNT Novelas,United States,190.93.224.42,bare-IP server re-sending many channels
 TNT Series Latin America,United States,168.196.127.137,bare-IP server re-sending many channels
 Tooncast,United States,45.184.109.10,bare-IP server re-sending many channels
 Tooncast Brazil,United States,170.83.16.50,bare-IP server re-sending many channels
 UniMas Mountain,United States,168.228.44.241,bare-IP server re-sending many channels
 Universal Cinema,United States,45.167.1.138,bare-IP server re-sending many channels
-Universal TV Latin America,United States,15.204.246.24,bare-IP server re-sending many channels
+Universal TV Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
 Universal TV Latin America Colombia,United States,38.134.250.110,bare-IP server re-sending many channels
 Univision WLTV-DT,United States,168.228.44.241,bare-IP server re-sending many channels
 USA Network Latin America,United States,138.121.15.230,bare-IP server re-sending many channels
@@ -1325,15 +1249,13 @@ TV FANB,Venezuela,200.59.191.177,bare-IP server re-sending many channels
 TVes,Venezuela,45.226.205.96,bare-IP server re-sending many channels
 Ve Plus,Venezuela,186.148.196.100,bare-IP server re-sending many channels
 Venevision,Venezuela,181.78.8.199,bare-IP server re-sending many channels
-Venezolana de Television,Venezuela,200.59.191.177,bare-IP server re-sending many channels
 Vive,Venezuela,200.59.191.177,bare-IP server re-sending many channels
 Hewad TV,Afghanistan,51.210.199.58,"bare-IP server, not the broadcaster's own site"
 Panorama TV,Albania,159.69.221.56,"bare-IP server, not the broadcaster's own site"
 Europa Europa,Argentina,38.252.238.18,"bare-IP server, not the broadcaster's own site"
 Plim Plim,Argentina,45.70.168.162,"bare-IP server, not the broadcaster's own site"
 Radiocanal,Argentina,204.199.3.2,"bare-IP server, not the broadcaster's own site"
-Telefe,Argentina,45.173.231.22,"bare-IP server, not the broadcaster's own site"
-Volver,Argentina,138.121.113.175,"bare-IP server, not the broadcaster's own site"
+Telefe,Argentina,181.224.255.210,"bare-IP server, not the broadcaster's own site"
 ATV (Austria) HD,Austria,212.186.45.34,"bare-IP server, not the broadcaster's own site"
 STV (Belarus),Belarus,86.57.147.236,"bare-IP server, not the broadcaster's own site"
 Sol TV (Bolivia),Bolivia,190.211.140.91,"bare-IP server, not the broadcaster's own site"
@@ -1358,7 +1280,7 @@ TV5 Quebec Canada,Canada,23.133.220.149,"bare-IP server, not the broadcaster's o
 TV5 Unis,Canada,23.133.220.149,"bare-IP server, not the broadcaster's own site"
 Telecanal,Chile,45.232.210.1,"bare-IP server, not the broadcaster's own site"
 Bingtuan Satellite TV,China,112.25.48.68,"bare-IP server, not the broadcaster's own site"
-BRTV Kaku Childrens Channel,China,223.111.191.105,"bare-IP server, not the broadcaster's own site"
+BRTV Kaku Childrens Channel,China,221.120.140.115,"bare-IP server, not the broadcaster's own site"
 CCTV-1 HD,China,69.30.245.50,"bare-IP server, not the broadcaster's own site"
 CCTV-4K HD,China,198.204.240.250,"bare-IP server, not the broadcaster's own site"
 CCTV-6 HD,China,69.30.245.50,"bare-IP server, not the broadcaster's own site"
@@ -1391,8 +1313,8 @@ You Man Cartoon Channel,China,183.207.249.15,"bare-IP server, not the broadcaste
 Canal 1 (Colombia),Colombia,190.109.2.92,"bare-IP server, not the broadcaster's own site"
 Canal 8 Sincelejo,Colombia,181.78.21.38,"bare-IP server, not the broadcaster's own site"
 Canal Dos,Colombia,131.221.41.94,"bare-IP server, not the broadcaster's own site"
+Canal Institucional,Colombia,190.109.2.92,"bare-IP server, not the broadcaster's own site"
 Canal TRO,Colombia,138.94.3.106,"bare-IP server, not the broadcaster's own site"
-Caracol Internacional,Colombia,45.5.117.57,"bare-IP server, not the broadcaster's own site"
 CNC Medellin,Colombia,138.94.3.106,"bare-IP server, not the broadcaster's own site"
 El Mundo del Campo,Colombia,181.78.21.38,"bare-IP server, not the broadcaster's own site"
 RCN Mas,Colombia,45.224.96.220,"bare-IP server, not the broadcaster's own site"
@@ -1403,7 +1325,6 @@ Win+ Futbol,Colombia,190.61.42.218,"bare-IP server, not the broadcaster's own si
 Canal 11 (Costa Rica),Costa Rica,45.5.117.188,"bare-IP server, not the broadcaster's own site"
 Canal 4 (Costa Rica),Costa Rica,45.186.106.207,"bare-IP server, not the broadcaster's own site"
 Canal 6 (Costa Rica),Costa Rica,45.5.118.188,"bare-IP server, not the broadcaster's own site"
-Enlace,Costa Rica,45.5.117.57,"bare-IP server, not the broadcaster's own site"
 Quince UCR,Costa Rica,163.178.170.127,"bare-IP server, not the broadcaster's own site"
 Super Cable,Costa Rica,191.102.39.254,"bare-IP server, not the broadcaster's own site"
 VM Latino,Costa Rica,45.163.139.42,"bare-IP server, not the broadcaster's own site"
@@ -1426,8 +1347,6 @@ Morazan TV,El Salvador,45.167.2.138,"bare-IP server, not the broadcaster's own s
 TVM El Salvador,El Salvador,201.247.102.189,"bare-IP server, not the broadcaster's own site"
 13eme Rue,France,92.5.166.217,"bare-IP server, not the broadcaster's own site"
 MCM Pop,France,176.65.153.78,"bare-IP server, not the broadcaster's own site"
-Mezzo,France,92.180.26.103,"bare-IP server, not the broadcaster's own site"
-Mezzo Live,France,45.84.187.172,"bare-IP server, not the broadcaster's own site"
 TV5Monde Africa,France,5.9.121.178,"bare-IP server, not the broadcaster's own site"
 TV5Monde Asia,France,54.37.19.157,"bare-IP server, not the broadcaster's own site"
 TV5Monde Info,France,91.235.255.32,"bare-IP server, not the broadcaster's own site"
@@ -1439,10 +1358,12 @@ DELTA TV,Greece,81.171.10.42,"bare-IP server, not the broadcaster's own site"
 Extra ProNews,Greece,62.1.176.18,"bare-IP server, not the broadcaster's own site"
 Canal 3 (Guatemala),Guatemala,181.119.177.253,"bare-IP server, not the broadcaster's own site"
 Canal 7,Guatemala,181.119.177.253,"bare-IP server, not the broadcaster's own site"
+Canal 9 Congreso de la Republica,Guatemala,200.115.96.61,"bare-IP server, not the broadcaster's own site"
 Jubilo TV,Guatemala,173.249.60.54,"bare-IP server, not the broadcaster's own site"
 Radio Tele Amen FM,Haiti,184.173.179.163,"bare-IP server, not the broadcaster's own site"
 Tele Haiti,Haiti,66.175.238.147,"bare-IP server, not the broadcaster's own site"
 CVA TV,Honduras,190.124.161.21,"bare-IP server, not the broadcaster's own site"
+HCH,Honduras,190.124.20.69,"bare-IP server, not the broadcaster's own site"
 Teleceiba,Honduras,45.238.141.222,"bare-IP server, not the broadcaster's own site"
 TSi,Honduras,181.114.57.246,"bare-IP server, not the broadcaster's own site"
 BSTV (Hong Kong),Hong Kong,202.69.67.66,"bare-IP server, not the broadcaster's own site"
@@ -1450,6 +1371,7 @@ Celestial Movies,Hong Kong,103.58.160.157,"bare-IP server, not the broadcaster's
 Phoenix Chinese Channel,Hong Kong,223.110.245.139,"bare-IP server, not the broadcaster's own site"
 Phoenix InfoNews Channel,Hong Kong,223.110.245.167,"bare-IP server, not the broadcaster's own site"
 Halom TV,Hungary,212.92.13.108,"bare-IP server, not the broadcaster's own site"
+Heti TV,Hungary,213.163.13.122,"bare-IP server, not the broadcaster's own site"
 Liceum TV,Hungary,193.225.32.62,"bare-IP server, not the broadcaster's own site"
 Loverseny kozvetites,Hungary,87.229.103.60,"bare-IP server, not the broadcaster's own site"
 Pax TV,Hungary,213.163.13.122,"bare-IP server, not the broadcaster's own site"
@@ -1463,12 +1385,13 @@ Semarang TV,Indonesia,116.254.112.74,"bare-IP server, not the broadcaster's own 
 TVR Parlemen,Indonesia,103.18.181.69,"bare-IP server, not the broadcaster's own site"
 Mohabat TV (Iran),Iran,204.11.235.251,"bare-IP server, not the broadcaster's own site"
 Al-Naeem TV,Iraq,37.238.136.61,"bare-IP server, not the broadcaster's own site"
+Boing Plus,Italy,95.141.36.9,"bare-IP server, not the broadcaster's own site"
 Canale Dieci,Italy,37.187.142.147,"bare-IP server, not the broadcaster's own site"
 Euro Indie Music Chart TV,Italy,178.33.224.197,"bare-IP server, not the broadcaster's own site"
 Le Cronache TV,Italy,77.68.40.210,"bare-IP server, not the broadcaster's own site"
 Passione Lotto,Italy,185.63.52.103,"bare-IP server, not the broadcaster's own site"
+Radio Monte Carlo TV,Italy,95.141.36.9,"bare-IP server, not the broadcaster's own site"
 Super TV Oristano,Italy,193.70.81.40,"bare-IP server, not the broadcaster's own site"
-SuperTennis,Italy,57.128.225.206,"bare-IP server, not the broadcaster's own site"
 Telemolise,Italy,185.202.128.1,"bare-IP server, not the broadcaster's own site"
 TV Sei,Italy,185.202.128.1,"bare-IP server, not the broadcaster's own site"
 Alerth Alnabawi Channel,Jordan,82.212.74.2,"bare-IP server, not the broadcaster's own site"
@@ -1497,6 +1420,7 @@ Sor TV,Moldova,188.237.212.16,"bare-IP server, not the broadcaster's own site"
 TV Teuta,Montenegro,143.244.204.5,"bare-IP server, not the broadcaster's own site"
 TVM (Mozambique),Mozambique,196.28.226.121,"bare-IP server, not the broadcaster's own site"
 Fortune TV,Myanmar,103.215.194.93,"bare-IP server, not the broadcaster's own site"
+FightBox Poland,Netherlands,205.237.104.26,"bare-IP server, not the broadcaster's own site"
 Canal 6 (Nicaragua),Nicaragua,138.117.4.70,"bare-IP server, not the broadcaster's own site"
 Advocate Broadcasting Network,Nigeria,102.89.119.176,"bare-IP server, not the broadcaster's own site"
 Sitel,North Macedonia,51.178.133.43,"bare-IP server, not the broadcaster's own site"
@@ -1520,8 +1444,6 @@ Traditional TV,Romania,83.103.149.75,"bare-IP server, not the broadcaster's own 
 TV Buzau,Romania,78.96.33.89,"bare-IP server, not the broadcaster's own site"
 TVPlus Suceava,Romania,85.186.22.140,"bare-IP server, not the broadcaster's own site"
 TVSat,Romania,89.38.8.130,"bare-IP server, not the broadcaster's own site"
-A1,Russia,58.147.140.106,"bare-IP server, not the broadcaster's own site"
-A2,Russia,58.147.140.106,"bare-IP server, not the broadcaster's own site"
 ART,Russia,89.104.114.24,"bare-IP server, not the broadcaster's own site"
 Carousel +4,Russia,185.37.150.46,"bare-IP server, not the broadcaster's own site"
 Cartoon Classics (Russia),Russia,88.218.242.237,"bare-IP server, not the broadcaster's own site"
@@ -1571,11 +1493,9 @@ Maya Channel,Thailand,146.88.62.69,"bare-IP server, not the broadcaster's own si
 R Channel,Thailand,180.180.243.239,"bare-IP server, not the broadcaster's own site"
 SBT TV,Thailand,122.155.12.107,"bare-IP server, not the broadcaster's own site"
 TVT (Togo),Togo,69.64.57.208,"bare-IP server, not the broadcaster's own site"
-Benguturk TV,Turkiye,185.234.111.229,"bare-IP server, not the broadcaster's own site"
 Bric ve Satranc TV,Turkiye,139.162.182.79,"bare-IP server, not the broadcaster's own site"
 Med Muzik,Turkiye,54.36.110.140,"bare-IP server, not the broadcaster's own site"
 Thaqalayn TV,Turkiye,62.60.207.173,"bare-IP server, not the broadcaster's own site"
-Ulke TV,Turkiye,217.174.229.138,"bare-IP server, not the broadcaster's own site"
 Balta TV,Ukraine,194.50.51.34,"bare-IP server, not the broadcaster's own site"
 Donbass Online,Ukraine,176.110.1.30,"bare-IP server, not the broadcaster's own site"
 Glas,Ukraine,85.238.112.69,"bare-IP server, not the broadcaster's own site"
@@ -1585,11 +1505,9 @@ Misto+,Ukraine,93.78.206.172,"bare-IP server, not the broadcaster's own site"
 Novyny.Live,Ukraine,95.67.11.153,"bare-IP server, not the broadcaster's own site"
 Pervyy gorodskoy. Odessa,Ukraine,91.194.79.46,"bare-IP server, not the broadcaster's own site"
 TRK Aleks,Ukraine,46.46.112.223,"bare-IP server, not the broadcaster's own site"
-BBC News UK HD,United Kingdom,45.153.96.44,"bare-IP server, not the broadcaster's own site"
 Eurochannel,United Kingdom,45.186.240.164,"bare-IP server, not the broadcaster's own site"
-European Racing Channel,United Kingdom,144.2.90.144,"bare-IP server, not the broadcaster's own site"
+PBC,United Kingdom,144.21.55.147,"bare-IP server, not the broadcaster's own site"
 PBS America,United Kingdom,185.19.191.2,"bare-IP server, not the broadcaster's own site"
-Planet Fun,United Kingdom,66.102.126.10,"bare-IP server, not the broadcaster's own site"
 American Horrors,United States,107.167.7.162,"bare-IP server, not the broadcaster's own site"
 Canal Infantil,United States,179.1.196.222,"bare-IP server, not the broadcaster's own site"
 Cine Sony,United States,186.148.196.82,"bare-IP server, not the broadcaster's own site"
@@ -1597,6 +1515,7 @@ FMH Movies,United States,45.186.254.75,"bare-IP server, not the broadcaster's ow
 Fubo Sports Network HD,United States,107.167.16.138,"bare-IP server, not the broadcaster's own site"
 Hope4Life TV,United States,144.217.14.88,"bare-IP server, not the broadcaster's own site"
 KBSV 23.1,United States,66.242.170.53,"bare-IP server, not the broadcaster's own site"
+La Rosa de Guadalupe,United States,192.168.1.36,"bare-IP server, not the broadcaster's own site"
 Mi Musica Hits,United States,38.188.186.47,"bare-IP server, not the broadcaster's own site"
 Roar KCWX,United States,65.36.6.216,"bare-IP server, not the broadcaster's own site"
 RTN (United States),United States,4.59.210.197,"bare-IP server, not the broadcaster's own site"
@@ -1616,13 +1535,10 @@ Rajdhani TV,Bangladesh,shariarsuvo.com,copy on a personal or anonymous site
 Diema Sport,Bulgaria,workers.dev,copy on a personal or anonymous site
 CCTV-9,China,github.io,copy on a personal or anonymous site
 CaliTV,Colombia,github.io,copy on a personal or anonymous site
-Hya TV,Egypt,freem3u.xyz,copy on a personal or anonymous site
 Canal J,France,workers.dev,copy on a personal or anonymous site
 Cine+ Classic,France,workers.dev,copy on a personal or anonymous site
 CNews,France,githubusercontent.com,copy on a personal or anonymous site
 CNEWS PRIME,France,githubusercontent.com,copy on a personal or anonymous site
-Comedie+,France,workers.dev,copy on a personal or anonymous site
-Disney Channel (France),France,workers.dev,copy on a personal or anonymous site
 Equidia,France,githubusercontent.com,copy on a personal or anonymous site
 Europe 1 TV,France,githubusercontent.com,copy on a personal or anonymous site
 France 24,France,freem3u.xyz,copy on a personal or anonymous site
@@ -1631,19 +1547,12 @@ T18,France,githubusercontent.com,copy on a personal or anonymous site
 TEN Canal 10,Honduras,githubusercontent.com,copy on a personal or anonymous site
 KIX,Hong Kong,freem3u.xyz,copy on a personal or anonymous site
 YOY International,Indonesia,githubusercontent.com,copy on a personal or anonymous site
-Sky Sport F1 (Italy),Italy,workers.dev,copy on a personal or anonymous site
 NHK World-Japan HD,Japan,freem3u.xyz,copy on a personal or anonymous site
 Raajje TV,Maldives,workers.dev,copy on a personal or anonymous site
-Canal+ Action Europe Austria,Netherlands,workers.dev,copy on a personal or anonymous site
-DocuBox Polska,Netherlands,workers.dev,copy on a personal or anonymous site
-Gametoon Polska,Netherlands,workers.dev,copy on a personal or anonymous site
-MTV (Netherlands),Netherlands,workers.dev,copy on a personal or anonymous site
 Nickelodeon (Netherlands) HD,Netherlands,workers.dev,copy on a personal or anonymous site
 Nouvelle Caledonie 1ere,New Caledonia,githubusercontent.com,copy on a personal or anonymous site
 LotPlus TV,Peru,workers.dev,copy on a personal or anonymous site
-Eurosport 3 Polska,Poland,workers.dev,copy on a personal or anonymous site
-Eurosport 4 Polska,Poland,workers.dev,copy on a personal or anonymous site
-FILMBOX+ Hits,Poland,workers.dev,copy on a personal or anonymous site
+CBeebies (Poland),Poland,githubusercontent.com,copy on a personal or anonymous site
 Polsat 1,Poland,github.io,copy on a personal or anonymous site
 Polsat X,Poland,workers.dev,copy on a personal or anonymous site
 TVI,Portugal,githubusercontent.com,copy on a personal or anonymous site
@@ -1663,7 +1572,6 @@ EuroStar,Turkiye,workers.dev,copy on a personal or anonymous site
 KRT,Turkiye,githubusercontent.com,copy on a personal or anonymous site
 Sozcu TV,Turkiye,githubusercontent.com,copy on a personal or anonymous site
 Tivibu Spor,Turkiye,githubusercontent.com,copy on a personal or anonymous site
-TRT 3,Turkiye,workers.dev,copy on a personal or anonymous site
 Star Bharat,United Kingdom,githubusercontent.com,copy on a personal or anonymous site
 Utsav Plus,United Kingdom,githubusercontent.com,copy on a personal or anonymous site
 HGTV Asia,United States,freem3u.xyz,copy on a personal or anonymous site
@@ -1678,6 +1586,7 @@ HTV2,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 HTV3,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 HTV4,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 HTV5,Vietnam,freem3u.xyz,copy on a personal or anonymous site
+HTV7,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 HTV9,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 HTVC Plus,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 HTVC Pure Vietnamese,Vietnam,freem3u.xyz,copy on a personal or anonymous site
@@ -1698,6 +1607,7 @@ ON Vie Giai Tri,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 Quang Nam TV,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 Vinh Long TV 5,Vietnam,freem3u.xyz,copy on a personal or anonymous site
 YouTV,Vietnam,freem3u.xyz,copy on a personal or anonymous site
+A24,Argentina,edge-access.net,needs a faked referring page (hotlink protection)
 Canal 20 Villa Maria,Argentina,livecastv.com,needs a faked referring page (hotlink protection)
 Canal 3 Arroyito,Argentina,cespalarroyito.coop,needs a faked referring page (hotlink protection)
 Canal 9 Rio Cuarto,Argentina,streamcasthd.com,needs a faked referring page (hotlink protection)
@@ -1730,6 +1640,7 @@ Canal Caribe,Cuba,teveo.cu,needs a faked referring page (hotlink protection)
 Cubavision,Cuba,teveo.cu,needs a faked referring page (hotlink protection)
 Televize Prerov,Czech Republic,173.212.247.21,needs a faked referring page (hotlink protection)
 Acento TV,Dominican Republic,streamprolive.com,needs a faked referring page (hotlink protection)
+Cutupu TV,Dominican Republic,hiesoft.net,needs a faked referring page (hotlink protection)
 Digital 15,Dominican Republic,telemicro.com.do,needs a faked referring page (hotlink protection)
 El Nuevo Diario TV,Dominican Republic,streamprolive.com,needs a faked referring page (hotlink protection)
 Global Social TV,Dominican Republic,castr.com,needs a faked referring page (hotlink protection)
@@ -1845,7 +1756,6 @@ TV Asahi,Japan,mov3.co,needs a faked referring page (hotlink protection)
 TV Tokyo,Japan,mov3.co,needs a faked referring page (hotlink protection)
 MuzzOne,Kazakhstan,adapto.kz,needs a faked referring page (hotlink protection)
 Qazaqstan,Kazakhstan,vcdn.biz,needs a faked referring page (hotlink protection)
-Semei,Kazakhstan,kaztrk.kz,needs a faked referring page (hotlink protection)
 Gribu visu zinat,Latvia,greenhosting.ru,needs a faked referring page (hotlink protection)
 Movify Kino,Latvia,greenhosting.ru,needs a faked referring page (hotlink protection)
 Wasat TV,Libya,hibridcdn.net,needs a faked referring page (hotlink protection)
@@ -1911,7 +1821,7 @@ Lux TV,Ukraine,tvstitch.com,needs a faked referring page (hotlink protection)
 Spacetoon Arabic,United Arab Emirates,spacetoongo.com,needs a faked referring page (hotlink protection)
 Foodxp,United Kingdom,techtraveleat.in,needs a faked referring page (hotlink protection)
 Sky Sports F1,United Kingdom,stmify.com,needs a faked referring page (hotlink protection)
-Sky Sports News (United Kingdom),United Kingdom,stmify.com,needs a faked referring page (hotlink protection)
+Sky Sports News,United Kingdom,stmify.com,needs a faked referring page (hotlink protection)
 Sky Sports NFL,United Kingdom,stmify.com,needs a faked referring page (hotlink protection)
 Trace UK,United Kingdom,trace.plus,needs a faked referring page (hotlink protection)
 ABC,United States,wonvt.st,needs a faked referring page (hotlink protection)
@@ -1919,13 +1829,13 @@ Aneflix Live,United States,vaughnsoft.net,needs a faked referring page (hotlink 
 FNX KVCR-DT,United States,amazonaws.com,needs a faked referring page (hotlink protection)
 Mega Extreno HD,United States,vaughnsoft.net,needs a faked referring page (hotlink protection)
 Military History,United States,workers.dev,needs a faked referring page (hotlink protection)
-Nickelodeon (United States),United States,wonvt.st,needs a faked referring page (hotlink protection)
 Univision WGBO-DT,United States,fastly.net,needs a faked referring page (hotlink protection)
 Zoom News,United States,zoomnews.info,needs a faked referring page (hotlink protection)
 Canal ALMA,Uruguay,voxtvhd.com.br,needs a faked referring page (hotlink protection)
 Canal Once Plus,Uruguay,streamlock.net,needs a faked referring page (hotlink protection)
 Canal C del Zulia,Venezuela,workers.dev,needs a faked referring page (hotlink protection)
 Teleguarico,Venezuela,globalhostla.com,needs a faked referring page (hotlink protection)
+UN24,Venezuela,streamlock.net,needs a faked referring page (hotlink protection)
 Peace TV Chinese,United Arab Emirates,erbvr.com,"not permitted in India (Peace TV, I&B Ministry 2016)"
 Peace TV English,United Arab Emirates,erbvr.com,"not permitted in India (Peace TV, I&B Ministry 2016)"
 JonmoBhumi TV,Australia,ncare.live,one site carrying 11 channels of different broadcasters; no licence found
@@ -1941,26 +1851,41 @@ Boishakhi TV,Bangladesh,sonarbanglatv.com,one site carrying several broadcasters
 Azan TV,Canada,sonarbanglatv.com,one site carrying several broadcasters' channels; no licence found
 DesheBideshe TV,Canada,sonarbanglatv.com,one site carrying several broadcasters' channels; no licence found
 Bravo TV,Argentina,rudo.video,pay channel outside a licensed platform
+Disney Channel Latin America,Argentina,45.185.163.75,pay channel outside a licensed platform
 Disney Channel Latin America South,Argentina,iptvperu.tv,pay channel outside a licensed platform
 Disney Jr. Latin America,Argentina,190.14.10.19,pay channel outside a licensed platform
 Disney Jr. Latin America South,Argentina,45.185.163.75,pay channel outside a licensed platform
 Disney Jr. Latin America South HD,Argentina,iptvperu.tv,pay channel outside a licensed platform
 Fox Sports News,Australia,akamaized.net,pay channel outside a licensed platform
-Canal+ Golf,Austria,alwaysdata.net,pay channel outside a licensed platform
 Disney Channel (Belgium),Belgium,93.92.17.139,pay channel outside a licensed platform
 Nickelodeon Flanders,Belgium,93.92.17.139,pay channel outside a licensed platform
+Animal Planet (Brazil) HD,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+Cinemax (Brazil),Brazil,sattvgo.com.br,pay channel outside a licensed platform
 CNN Brasil,Brazil,cloudfront.net,pay channel outside a licensed platform
 Combate,Brazil,143.14.134.107,pay channel outside a licensed platform
 Comedy Central Brasil,Brazil,srvif.com,pay channel outside a licensed platform
+Discovery Theater,Brazil,sattvgo.com.br,pay channel outside a licensed platform
 ESPN (Brazil),Brazil,181.78.197.59,pay channel outside a licensed platform
+ESPN (Brazil) HD,Brazil,sattvgo.com.br,pay channel outside a licensed platform
 ESPN 3,Brazil,190.83.2.182,pay channel outside a licensed platform
+ESPN 3 HD,Brazil,sattvgo.com.br,pay channel outside a licensed platform
 ESPN 4,Brazil,181.78.197.59,pay channel outside a licensed platform
+ESPN 4 HD,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO (Brazil) HD,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO 2 (Brazil),Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO Family,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO Mundi,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO Pop,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO Signature,Brazil,sattvgo.com.br,pay channel outside a licensed platform
+HBO+,Brazil,sattvgo.com.br,pay channel outside a licensed platform
 History (Brazil),Brazil,45.177.114.114,pay channel outside a licensed platform
+Investigation Discovery (Brazil),Brazil,sattvgo.com.br,pay channel outside a licensed platform
 Nickelodeon (Brazil),Brazil,srvif.com,pay channel outside a licensed platform
 NickOnline Bob Esponja,Brazil,x1co.com.br,pay channel outside a licensed platform
 NickOnline HD,Brazil,x1colegal.com,pay channel outside a licensed platform
 Telecine Action,Brazil,46.151.196.223,pay channel outside a licensed platform
 Disney Channel (Bulgaria),Bulgaria,87.120.179.187,pay channel outside a licensed platform
+Nick Jr. (Bulgaria),Bulgaria,omxx.net,pay channel outside a licensed platform
 Nickelodeon (Bulgaria),Bulgaria,87.120.179.187,pay channel outside a licensed platform
 Viasat Explore (Bulgaria),Bulgaria,isp.bg,pay channel outside a licensed platform
 Viasat History (Bulgaria),Bulgaria,isp.bg,pay channel outside a licensed platform
@@ -1968,7 +1893,8 @@ Viasat Nature (Bulgaria),Bulgaria,isp.bg,pay channel outside a licensed platform
 iTV HD,Cambodia,pdtvhd.com,pay channel outside a licensed platform
 TSN The Ocho,Canada,cloudfront.net,pay channel outside a licensed platform
 ITV Patagonia,Chile,dps.live,pay channel outside a licensed platform
-TNT Sports (Chile),Chile,205.235.6.29,pay channel outside a licensed platform
+TNT Sports,Chile,205.235.6.29,pay channel outside a licensed platform
+TNT Sports Premium ArgentinaHD,Chile,181.78.79.131,pay channel outside a licensed platform
 TNT Sports Premium HD,Chile,play-fulltv.com.ar,pay channel outside a licensed platform
 CND Film Discovery Channel,China,125.210.152.18,pay channel outside a licensed platform
 Guangxi Variety & Travel Channel,China,111.59.24.227,pay channel outside a licensed platform
@@ -1976,10 +1902,17 @@ Bravo! Kids TV,Croatia,radiohub.hr,pay channel outside a licensed platform
 Cinemax (Czech Republic) Romania,Czech Republic,rundle.tv,pay channel outside a licensed platform
 Cinemax 2 Romania,Czech Republic,rundle.tv,pay channel outside a licensed platform
 Golf Channel (Czech Republic),Czech Republic,antik.sk,pay channel outside a licensed platform
-Discovery Channel (Denmark),Denmark,alwaysdata.net,pay channel outside a licensed platform
+MTV Ava,Finland,tvkaista.net,pay channel outside a licensed platform
+MTV Sub,Finland,tvkaista.net,pay channel outside a licensed platform
 MTV Uutiset,Finland,a2d.tv,pay channel outside a licensed platform
+MTV3,Finland,tvkaista.net,pay channel outside a licensed platform
+Canal+,France,omxx.net,pay channel outside a licensed platform
+Canal+ Box Office,France,omxx.net,pay channel outside a licensed platform
+Canal+ Docs,France,omxx.net,pay channel outside a licensed platform
+Canal+ Foot,France,omxx.net,pay channel outside a licensed platform
 Comedy Central (France),France,cdn-redge.media,pay channel outside a licensed platform
 Comedy Central (France) HD,France,cdn-redge.media,pay channel outside a licensed platform
+Discovery Channel (France),France,omxx.net,pay channel outside a licensed platform
 Eurosport 1,France,cdn-redge.media,pay channel outside a licensed platform
 Eurosport 1 Italy,France,cdn-redge.media,pay channel outside a licensed platform
 Eurosport 1 Russia,France,iptv-24.net,pay channel outside a licensed platform
@@ -2001,6 +1934,7 @@ Sony One Blacklist,France,amazonaws.com,pay channel outside a licensed platform
 Sony One Favoris,France,amazonaws.com,pay channel outside a licensed platform
 Sony One Hits Action,France,amazonaws.com,pay channel outside a licensed platform
 Sony One Hits Comedie,France,amazonaws.com,pay channel outside a licensed platform
+Warner TV (France),France,omxx.net,pay channel outside a licensed platform
 Autentic History,Germany,amazonaws.com,pay channel outside a licensed platform
 Comedy Central (Germany),Germany,anixa.tv,pay channel outside a licensed platform
 Da Vinci Asia Vietnam,Germany,dpdns.org,pay channel outside a licensed platform
@@ -2015,34 +1949,57 @@ CNBC Indonesia,Indonesia,detik.com,pay channel outside a licensed platform
 CNN Indonesia,Indonesia,detik.com,pay channel outside a licensed platform
 FX 1,Iran,wns.live,pay channel outside a licensed platform
 FX 2,Iran,wns.live,pay channel outside a licensed platform
-Sky Sports News (Ireland),Ireland,92.118.39.47,pay channel outside a licensed platform
-Cartoonito HD,Italy,akamaized.net,pay channel outside a licensed platform
+Premier Sports 1,Ireland,omxx.net,pay channel outside a licensed platform
+Premier Sports 2 (Ireland),Ireland,omxx.net,pay channel outside a licensed platform
+Cartoon Network (Italy),Italy,185.227.34.104,pay channel outside a licensed platform
+Cartoonito (Italy) HD,Italy,akamaized.net,pay channel outside a licensed platform
 Class CNBC,Italy,dailymotion.com,pay channel outside a licensed platform
 Comedy Central (Italy),Italy,team-tv.co,pay channel outside a licensed platform
 Discovery Channel (Italy),Italy,enhanced.live,pay channel outside a licensed platform
 Discovery Turbo (Italy),Italy,enhanced.live,pay channel outside a licensed platform
 Food Network (Italy),Italy,enhanced.live,pay channel outside a licensed platform
 HGTV (Italy),Italy,enhanced.live,pay channel outside a licensed platform
+MTV (Italy),Italy,ranapkz.site,pay channel outside a licensed platform
+Nickelodeon (Italy),Italy,omxx.net,pay channel outside a licensed platform
+Sky Cinema Comedy,Italy,omxx.net,pay channel outside a licensed platform
+Sky Cinema Drama,Italy,omxx.net,pay channel outside a licensed platform
+Sky Crime,Italy,omxx.net,pay channel outside a licensed platform
+Sky Documentaries,Italy,omxx.net,pay channel outside a licensed platform
+Sky Sport Max,Italy,omxx.net,pay channel outside a licensed platform
+Sky Sport Moto GP,Italy,omxx.net,pay channel outside a licensed platform
+Sky Sport Tennis (Italy),Italy,omxx.net,pay channel outside a licensed platform
+Sky Sport Uno,Italy,omxx.net,pay channel outside a licensed platform
 TSN TeleSondrio News,Italy,streamlock.net,pay channel outside a licensed platform
+Zona DAZN,Italy,omxx.net,pay channel outside a licensed platform
 Jamaica Travel Channel,Jamaica,castr.net,pay channel outside a licensed platform
 KTV Ethraa,Kuwait,mangomolo.com,pay channel outside a licensed platform
 KTV News,Kuwait,mangomolo.com,pay channel outside a licensed platform
 KTV Sport,Kuwait,mangomolo.com,pay channel outside a licensed platform
 KTV Sport Plus,Kuwait,mangomolo.com,pay channel outside a licensed platform
-MTV Lebanon,Lebanon,edgenextcdn.net,pay channel outside a licensed platform
+MTV Lebanon,Lebanon,cdn-redge.media,pay channel outside a licensed platform
 Discovery Home & Health Latin America,Mexico,tvzamora.com,pay channel outside a licensed platform
+History (Mexico),Mexico,onnethn.com,pay channel outside a licensed platform
 ITV Deportes,Mexico,otteravision.com,pay channel outside a licensed platform
+Sony Channel (Mexico),Mexico,onnethn.com,pay channel outside a licensed platform
 CNBC Mongolia,Mongolia,skygo.mn,pay channel outside a licensed platform
 MN+,Mongolia,skygo.mn,pay channel outside a licensed platform
 Canal+ Action Europe Czechia,Netherlands,46.149.191.219,pay channel outside a licensed platform
 Nickelodeon (Netherlands),Netherlands,185.77.12.179,pay channel outside a licensed platform
+Nicktoons Scandinavia,Netherlands,omxx.net,pay channel outside a licensed platform
 Paramount Network (Netherlands),Netherlands,195.184.91.188,pay channel outside a licensed platform
+Ziggo Sport 2,Netherlands,omxx.net,pay channel outside a licensed platform
+Ziggo Sport 3,Netherlands,omxx.net,pay channel outside a licensed platform
+Ziggo Sport 4,Netherlands,omxx.net,pay channel outside a licensed platform
+Ziggo Sport 5,Netherlands,omxx.net,pay channel outside a licensed platform
+Ziggo Sport 6,Netherlands,omxx.net,pay channel outside a licensed platform
+Ziggo Sport SD,Netherlands,omxx.net,pay channel outside a licensed platform
 MTV Chontales,Nicaragua,hostingnica.net,pay channel outside a licensed platform
 Arena Sport Premium M1,North Macedonia,telekomsrbije.com,pay channel outside a licensed platform
 Arena Sport Premium M2,North Macedonia,telekomsrbije.com,pay channel outside a licensed platform
 Arena Sport Premium M3,North Macedonia,telekomsrbije.com,pay channel outside a licensed platform
 Star Plus Televizija,North Macedonia,muzickatv.mk,pay channel outside a licensed platform
-Eurosport (Norway),Norway,alwaysdata.net,pay channel outside a licensed platform
+Discovery Channel (Norway),Norway,omxx.net,pay channel outside a licensed platform
+Nickelodeon (Norway),Norway,omxx.net,pay channel outside a licensed platform
 Cartoon Network (Pakistan),Pakistan,mjunoon.tv,pay channel outside a licensed platform
 Minimax (Pakistan),Pakistan,mjunoon.tv,pay channel outside a licensed platform
 Movistar Plus,Peru,45.4.1.201,pay channel outside a licensed platform
@@ -2051,24 +2008,25 @@ FILMBOX+ Comedy Romania,Poland,antenaplay.ro,pay channel outside a licensed plat
 FILMBOX+ Emotion Adria,Poland,bhtelecom.ba,pay channel outside a licensed platform
 FILMBOX+ Festival,Poland,antik.sk,pay channel outside a licensed platform
 FILMBOX+ Festival HD,Poland,antenaplay.ro,pay channel outside a licensed platform
+FILMBOX+ Hits,Poland,omxx.net,pay channel outside a licensed platform
 FILMBOX+ Hits Adria,Poland,bhtelecom.ba,pay channel outside a licensed platform
 FILMBOX+ Hits Romania,Poland,antenaplay.ro,pay channel outside a licensed platform
 FILMBOX+ Love & Crime Adria,Poland,bhtelecom.ba,pay channel outside a licensed platform
 FILMBOX+ Love & Crime Romania,Poland,antenaplay.ro,pay channel outside a licensed platform
 FILMBOX+ One Nederland,Poland,46.149.191.219,pay channel outside a licensed platform
 FILMBOX+ One Romania,Poland,antenaplay.ro,pay channel outside a licensed platform
-Nickelodeon (Poland),Poland,onrender.com,pay channel outside a licensed platform
+Paramount Network (Poland),Poland,omxx.net,pay channel outside a licensed platform
 Viasat Explore Classic,Poland,wurl.com,pay channel outside a licensed platform
 AXN (Portugal),Portugal,188.115.15.121,pay channel outside a licensed platform
 AXN Movies,Portugal,50.7.120.34,pay channel outside a licensed platform
 CNN Portugal,Portugal,github.com,pay channel outside a licensed platform
-Nickelodeon (Portugal),Portugal,onrender.com,pay channel outside a licensed platform
 Sport TV1,Portugal,dyndns.org,pay channel outside a licensed platform
 Sport TV2,Portugal,dyndns.org,pay channel outside a licensed platform
 Sport TV5,Portugal,dyndns.org,pay channel outside a licensed platform
 Sport TV6,Portugal,dyndns.org,pay channel outside a licensed platform
 Sport TV7,Portugal,dyndns.org,pay channel outside a licensed platform
 Star Movies,Portugal,dyndns.org,pay channel outside a licensed platform
+beIN 4K,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Drama 1,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Gourmet,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Movies 1 Premiere,Qatar,omxx.net,pay channel outside a licensed platform
@@ -2081,6 +2039,7 @@ beIN Sports,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 1,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 1 France,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 2,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports 2 France,Qatar,ranapkz.site,pay channel outside a licensed platform
 beIN Sports 3,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 4,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 5,Qatar,omxx.net,pay channel outside a licensed platform
@@ -2089,9 +2048,17 @@ beIN Sports 7,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 8,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports 9,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports English 1,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports English 2,Qatar,ranapkz.site,pay channel outside a licensed platform
 beIN Sports News,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports Xtra 1,Qatar,omxx.net,pay channel outside a licensed platform
 beIN Sports Xtra 2,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 3,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 4,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 5,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 6,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 7,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 8,Qatar,omxx.net,pay channel outside a licensed platform
+beIN Sports Xtra 9,Qatar,omxx.net,pay channel outside a licensed platform
 Antena 3 CNN,Romania,antenaplay.ro,pay channel outside a licensed platform
 Antena 3 CNN HD,Romania,antenaplay.ro,pay channel outside a licensed platform
 Disney Channel (Romania),Romania,rundle.tv,pay channel outside a licensed platform
@@ -2118,6 +2085,7 @@ viju Explore,Russia,uplink.kz,pay channel outside a licensed platform
 viju Nature,Russia,uplink.kz,pay channel outside a licensed platform
 viju TV1000,Russia,uplink.kz,pay channel outside a licensed platform
 viju TV1000 action,Russia,uplink.kz,pay channel outside a licensed platform
+viju TV1000 action HD,Russia,omxx.net,pay channel outside a licensed platform
 viju TV1000 russkoe,Russia,uplink.kz,pay channel outside a licensed platform
 Asharq Discovery,Saudi Arabia,itworkscdn.net,pay channel outside a licensed platform
 AXN Asia Indonesia,Singapore,103.165.207.108,pay channel outside a licensed platform
@@ -2126,9 +2094,11 @@ Cartoon Network Asia HD,Singapore,skygo.mn,pay channel outside a licensed platfo
 Cartoon Network Asia Thailand,Singapore,103.148.210.190,pay channel outside a licensed platform
 Cartoon Network Asia Vietnam,Singapore,dynu.net,pay channel outside a licensed platform
 Cartoonito Asia HD,Singapore,skygo.mn,pay channel outside a licensed platform
+Cinemax Asia HD,Singapore,3bbtv.com,pay channel outside a licensed platform
 Cinemax Asia Vietnam,Singapore,dynu.net,pay channel outside a licensed platform
 Discovery Channel Southeast Asia,Singapore,dynu.net,pay channel outside a licensed platform
 HBO Asia,Singapore,dynu.net,pay channel outside a licensed platform
+HBO Asia HD,Singapore,3bbtv.com,pay channel outside a licensed platform
 HBO Asia SD,Singapore,103.148.210.190,pay channel outside a licensed platform
 Nickelodeon Asia HD,Singapore,217.131.2.164,pay channel outside a licensed platform
 Nickelodeon Asia Indonesia,Singapore,103.165.207.108,pay channel outside a licensed platform
@@ -2144,71 +2114,105 @@ ducktv HD,Slovakia,antik.sk,pay channel outside a licensed platform
 ducktv PLUS,Slovakia,antik.sk,pay channel outside a licensed platform
 Arena Sport 1 Premium,Slovenia,telekomsrbije.com,pay channel outside a licensed platform
 History (Slovenia),Slovenia,xploretv.si,pay channel outside a licensed platform
+AMC Break,Spain,omxx.net,pay channel outside a licensed platform
+AXN (Spain),Spain,omxx.net,pay channel outside a licensed platform
 AXN CEE Bulgary,Spain,85.11.144.9,pay channel outside a licensed platform
-Investigation Discovery (Sweden),Sweden,alwaysdata.net,pay channel outside a licensed platform
-V Sport Golf,Sweden,alwaysdata.net,pay channel outside a licensed platform
+Nickelodeon (Spain) HD,Spain,omxx.net,pay channel outside a licensed platform
+Syfy (Spain),Spain,omxx.net,pay channel outside a licensed platform
+National Geographic (Sweden),Sweden,omxx.net,pay channel outside a licensed platform
+Nickelodeon (Sweden),Sweden,omxx.net,pay channel outside a licensed platform
+V Film Premiere,Sweden,omxx.net,pay channel outside a licensed platform
+V Sport Golf,Sweden,omxx.net,pay channel outside a licensed platform
+V Sport Motor,Sweden,omxx.net,pay channel outside a licensed platform
+V Sport Vinter,Sweden,omxx.net,pay channel outside a licensed platform
 Nick Schweiz,Switzerland,s.gy,pay channel outside a licensed platform
+beIN Sports 1 Turk,Turkiye,omxx.net,pay channel outside a licensed platform
+beIN Sports 2 Turk,Turkiye,omxx.net,pay channel outside a licensed platform
+beIN Sports 3 Turk,Turkiye,omxx.net,pay channel outside a licensed platform
+beIN Sports 4 Turk,Turkiye,omxx.net,pay channel outside a licensed platform
 Cartoon Network (Turkiye),Turkiye,176.65.153.40,pay channel outside a licensed platform
 CNBC-e,Turkiye,ercdn.net,pay channel outside a licensed platform
-Viasat History (Turkiye),Turkiye,ayakkabiparti.lol,pay channel outside a licensed platform
 KTV (Uganda),Uganda,kingdommediaug.com,pay channel outside a licensed platform
 History Ukraine,Ukraine,vol.net.ua,pay channel outside a licensed platform
 ITV,Ukraine,od.ua,pay channel outside a licensed platform
 National Geographic Wild (Ukraine),Ukraine,vol.net.ua,pay channel outside a licensed platform
 Viasat Explore (Ukraine),Ukraine,vol.net.ua,pay channel outside a licensed platform
 Cartoon Network Arabic,United Arab Emirates,149.100.11.252,pay channel outside a licensed platform
-OSN Movies Action,United Arab Emirates,116.90.120.151,pay channel outside a licensed platform
+OSN Family,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Mezze,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Movies Action,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Movies Hollywood,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Series Prime,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Showcase,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Showcase Classics,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Yahala,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+OSN Yahala Bil Arabi,United Arab Emirates,omxx.net,pay channel outside a licensed platform
+Star Movies Middle East,United Arab Emirates,omxx.net,pay channel outside a licensed platform
 AMC Europe Bulgary,United Kingdom,212.70.131.37,pay channel outside a licensed platform
+AMC Europe Poland,United Kingdom,omxx.net,pay channel outside a licensed platform
+AMC Europe Spain,United Kingdom,omxx.net,pay channel outside a licensed platform
+Animal Planet Europe,United Kingdom,omxx.net,pay channel outside a licensed platform
 BabyTV Latin America,United Kingdom,38.44.109.41,pay channel outside a licensed platform
+BabyTV MENA,United Kingdom,omxx.net,pay channel outside a licensed platform
 BBC Alba,United Kingdom,stmify.com,pay channel outside a licensed platform
-BBC Earth Turkiye,United Kingdom,ayakkabiparti.lol,pay channel outside a licensed platform
+BBC Earth Middle East,United Kingdom,omxx.net,pay channel outside a licensed platform
 BBC First Romania,United Kingdom,rundle.tv,pay channel outside a licensed platform
 BBC Four,United Kingdom,stmify.com,pay channel outside a licensed platform
-BBC Four/CBeebies,United Kingdom,193.46.58.239,pay channel outside a licensed platform
 BBC One,United Kingdom,cdn-redge.media,pay channel outside a licensed platform
-BBC One London HD,United Kingdom,193.239.186.231,pay channel outside a licensed platform
 BBC Two HD,United Kingdom,cdn-redge.media,pay channel outside a licensed platform
-BBC UHD 4,United Kingdom,45.14.84.37,pay channel outside a licensed platform
 Cartoon Network CEE Ukraine,United Kingdom,45.132.87.69,pay channel outside a licensed platform
 Cartoon Network MENA,United Kingdom,omxx.net,pay channel outside a licensed platform
-Cartoon Network Western Europe Portugal,United Kingdom,onrender.com,pay channel outside a licensed platform
 Cartoonito CEE Romania,United Kingdom,rundle.tv,pay channel outside a licensed platform
+Cartoonito MENA,United Kingdom,omxx.net,pay channel outside a licensed platform
 CBBC HD,United Kingdom,stmify.com,pay channel outside a licensed platform
 CBeebies (United Kingdom) HD,United Kingdom,stmify.com,pay channel outside a licensed platform
 CBeebies Asia Vietnam,United Kingdom,dynu.net,pay channel outside a licensed platform
 Channel 4 (United Kingdom),United Kingdom,cdn-redge.media,pay channel outside a licensed platform
 CNBC Europe,United Kingdom,cdn-redge.media,pay channel outside a licensed platform
-DAZN 1 Germany,United Kingdom,45.142.104.86,pay channel outside a licensed platform
-DAZN 1 Portugal,United Kingdom,50.7.120.34,pay channel outside a licensed platform
-DAZN 2 Germany,United Kingdom,45.142.104.86,pay channel outside a licensed platform
+DAZN 1 Spain,United Kingdom,omxx.net,pay channel outside a licensed platform
+DAZN 3 Spain,United Kingdom,omxx.net,pay channel outside a licensed platform
+DAZN F1,United Kingdom,omxx.net,pay channel outside a licensed platform
 Disney Channel EMEA,United Kingdom,5.57.74.130,pay channel outside a licensed platform
+Disney Channel Scandinavia,United Kingdom,omxx.net,pay channel outside a licensed platform
 MUTV,United Kingdom,brightcove.com,pay channel outside a licensed platform
+National Geographic Middle East,United Kingdom,omxx.net,pay channel outside a licensed platform
+National Geographic Wild Middle East,United Kingdom,omxx.net,pay channel outside a licensed platform
+Nick Jr. (United Kingdom),United Kingdom,omxx.net,pay channel outside a licensed platform
+Nick Jr. Too,United Kingdom,omxx.net,pay channel outside a licensed platform
 Nickelodeon Global,United Kingdom,62.210.114.45,pay channel outside a licensed platform
-Sky Sports Football,United Kingdom,ddns.net,pay channel outside a licensed platform
+Travel Channel EMEA,United Kingdom,omxx.net,pay channel outside a licensed platform
 Viasat Epic Drama Romania,United Kingdom,rundle.tv,pay channel outside a licensed platform
 Viasat Epic Drama Ukraine,United Kingdom,195.189.60.253,pay channel outside a licensed platform
 Animal Planet Latin America HD,United States,tvzamora.com,pay channel outside a licensed platform
 AXN White (United States),United States,rundle.tv,pay channel outside a licensed platform
 AXN White (United States) Portugal,United States,188.115.15.121,pay channel outside a licensed platform
 beIN SPORTS XTRA en Espanol,United States,cloudfront.net,pay channel outside a licensed platform
-Cartoon Network (United States),United States,warnermediacdn.com,pay channel outside a licensed platform
-Cartoon Network (United States) HD East,United States,warnermediacdn.com,pay channel outside a licensed platform
+BET (United States),United States,omxx.net,pay channel outside a licensed platform
+Cartoon Network (United States),United States,omxx.net,pay channel outside a licensed platform
 Cartoon Network Latin America,United States,iptvperu.tv,pay channel outside a licensed platform
-Cartoon Network Latin America Brazil,United States,netplaygo.com.br,pay channel outside a licensed platform
+Cartoon Network Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
 Cartoon Network Latin America North Atlantic,United States,45.173.12.70,pay channel outside a licensed platform
 Cartoon Network Latin America South Pacific,United States,tvzamora.com,pay channel outside a licensed platform
 Cartoonito Latin America,United States,45.173.12.70,pay channel outside a licensed platform
+Cartoonito Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
+Cartoonito Latin America Mexico,United States,onnethn.com,pay channel outside a licensed platform
 Cinemax Latin America,United States,onnethn.com,pay channel outside a licensed platform
 Cinemax Latin America HD,United States,tvzamora.com,pay channel outside a licensed platform
 Classic Arts Showcase,United States,akamaized.net,pay channel outside a licensed platform
+CNBC World,United States,omxx.net,pay channel outside a licensed platform
 CNN International,United States,cloudfront.net,pay channel outside a licensed platform
+CNN International MENA,United States,omxx.net,pay channel outside a licensed platform
 CNN International North America,United States,cloudfront.net,pay channel outside a licensed platform
-Comedy Central (United States),United States,23.237.104.27,pay channel outside a licensed platform
-Discovery Channel (United States),United States,23.237.104.27,pay channel outside a licensed platform
+Discovery Channel Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
+Discovery Family Middle East,United States,omxx.net,pay channel outside a licensed platform
+Discovery Kids Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
 Discovery Kids Latin America Chile,United States,38.224.231.176,pay channel outside a licensed platform
 Discovery Science Latin America,United States,tvzamora.com,pay channel outside a licensed platform
-Disney Channel (United States),United States,4.30.180.36,pay channel outside a licensed platform
-Disney XD (United States),United States,tvnow247.today,pay channel outside a licensed platform
+Discovery Science Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
+Discovery Turbo Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
+Discovery World Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
+Disney Channel (United States),United States,omxx.net,pay channel outside a licensed platform
+Disney XD (United States),United States,omxx.net,pay channel outside a licensed platform
 DSports,United States,38.187.7.252,pay channel outside a licensed platform
 E! Keeping Up,United States,nbcuni.com,pay channel outside a licensed platform
 E! Latin America,United States,iptvperu.tv,pay channel outside a licensed platform
@@ -2218,14 +2222,17 @@ ESPN 2 Latin America Colombia,United States,38.211.118.56,pay channel outside a 
 ESPN 3 Latin America,United States,boldmss.com,pay channel outside a licensed platform
 ESPN 3 Latin America Argentina,United States,iptvperu.tv,pay channel outside a licensed platform
 ESPN 4 Latin America,United States,boldmss.com,pay channel outside a licensed platform
-ESPN 6 Latin America,United States,boldmss.com,pay channel outside a licensed platform
 ESPN 7 Latin America,United States,boldmss.com,pay channel outside a licensed platform
+ESPN Deportes,United States,168.228.194.242,pay channel outside a licensed platform
 ESPN Latin America,United States,boldmss.com,pay channel outside a licensed platform
 ESPN Latin America Argentina,United States,iptvperu.tv,pay channel outside a licensed platform
 ESPN Latin America Mexico,United States,pontiscloud.com,pay channel outside a licensed platform
 ESPN8: The Ocho,United States,cloudfront.net,pay channel outside a licensed platform
+Food Network EMEA,United States,omxx.net,pay channel outside a licensed platform
+Food Network Latin America Brazil,United States,nxplay.com.br,pay channel outside a licensed platform
 FX Latin America South,United States,iptvperu.tv,pay channel outside a licensed platform
 Hallmark Movies & More,United States,cloudfront.net,pay channel outside a licensed platform
+HBO Comedy,United States,omxx.net,pay channel outside a licensed platform
 HBO Family Latin America HD,United States,tvzamora.com,pay channel outside a licensed platform
 HBO Latin America,United States,tvzamora.com,pay channel outside a licensed platform
 HBO Latin America SD,United States,onnethn.com,pay channel outside a licensed platform
@@ -2233,20 +2240,38 @@ HBO Mundi Latin America,United States,iptvperu.tv,pay channel outside a licensed
 HBO Pop Latin America,United States,tvzamora.com,pay channel outside a licensed platform
 HBO Signature Latin America,United States,tvzamora.com,pay channel outside a licensed platform
 HBO Xtreme Latin America,United States,tvzamora.com,pay channel outside a licensed platform
+HBO+ Latin America,United States,tvzamora.com,pay channel outside a licensed platform
+HGTV Arabia,United States,omxx.net,pay channel outside a licensed platform
+HGTV Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
 History 2 Latin America Brazil,United States,45.177.114.114,pay channel outside a licensed platform
+Investigation Discovery Europe,United States,omxx.net,pay channel outside a licensed platform
 Lifetime Latin America Mexico,United States,onnethn.com,pay channel outside a licensed platform
-Lifetime Movies,United States,tvnow247.today,pay channel outside a licensed platform
+Nick Jr. (United States),United States,omxx.net,pay channel outside a licensed platform
 Nick Jr. Latin America,United States,onnethn.com,pay channel outside a licensed platform
+Nickelodeon Latin America,United States,181.78.79.131,pay channel outside a licensed platform
+Showtime 2,United States,omxx.net,pay channel outside a licensed platform
+Showtime Showcase,United States,omxx.net,pay channel outside a licensed platform
 Sony Canal Novelas,United States,amazonaws.com,pay channel outside a licensed platform
 Sony Channel Andes HD,United States,tvzamora.com,pay channel outside a licensed platform
 Sony Movies (United States),United States,klowdtv.com,pay channel outside a licensed platform
 Sony Movies Latin America,United States,tvzamora.com,pay channel outside a licensed platform
+Starz Edge,United States,omxx.net,pay channel outside a licensed platform
+Starz Encore,United States,omxx.net,pay channel outside a licensed platform
+Sundance TV,United States,omxx.net,pay channel outside a licensed platform
 Tennis Channel 2,United States,smartplaytv.in,pay channel outside a licensed platform
+TLC (United States),United States,omxx.net,pay channel outside a licensed platform
+TLC Arabia,United States,omxx.net,pay channel outside a licensed platform
+TLC Latin America Mexico,United States,onnethn.com,pay channel outside a licensed platform
+TNT Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
 TNT Latin America Pacific,United States,tvzamora.com,pay channel outside a licensed platform
 TNT Latin America South,United States,iptvperu.tv,pay channel outside a licensed platform
+TNT Novelas Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
+TNT Series Latin America Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
 TNT Series Latin America South,United States,iptvperu.tv,pay channel outside a licensed platform
+Universal TV Latin America Mexico,United States,onnethn.com,pay channel outside a licensed platform
 USA Network,United States,200.32.231.178,pay channel outside a licensed platform
 Warner Channel,United States,tvzamora.com,pay channel outside a licensed platform
+Warner Channel Brazil,United States,sattvgo.com.br,pay channel outside a licensed platform
 Warner TV Asia,United States,skygo.mn,pay channel outside a licensed platform
 Willow Sports,United States,cloudfront.net,pay channel outside a licensed platform
 Utsav Bharat,United Kingdom,cloudfront.net,pay channel outside a licensed platform: Disney Star's UK channel
@@ -2268,9 +2293,11 @@ NickToons,Australia,mjh.nz,plays only in its own country
 NickToons 90s,Australia,mjh.nz,plays only in its own country
 Sky Racing 2,Australia,akamaized.net,plays only in its own country
 Uppera Balkan,Austria,89.187.168.245,plays only in its own country
+CBC (Azerbaijan),Azerbaijan,185.118.50.218,plays only in its own country
 CBC Sport,Azerbaijan,mncdn.com,plays only in its own country
 +TV,Belarus,plustv.by,plays only in its own country
 Canal Zoom,Belgium,freecaster.com,plays only in its own country
+F10 HD,Bolivia,bitstreaming.net,plays only in its own country
 BHRT,Bosnia and Herzegovina,bhtelecom.ba,plays only in its own country
 SBT Kids,Brazil,amazonaws.com,plays only in its own country
 Show do Milhao,Brazil,cloudfront.net,plays only in its own country
@@ -2336,6 +2363,8 @@ HRT 3 HD,Croatia,ht.hr,plays only in its own country
 HRT 4 HD,Croatia,ht.hr,plays only in its own country
 TV Noe,Czech Republic,quickmedia.tv,plays only in its own country
 TV Noe+,Czech Republic,quickmedia.tv,plays only in its own country
+DR Ramasjang,Denmark,akamaized.net,plays only in its own country
+DR1,Denmark,akamaized.net,plays only in its own country
 DR2,Denmark,akamaized.net,plays only in its own country
 Carivision,Dominican Republic,tvrdomi.com,plays only in its own country
 CDN HD,Dominican Republic,wind.do,plays only in its own country
@@ -2345,7 +2374,6 @@ Digital Vision 63,Dominican Republic,tvrdomi.com,plays only in its own country
 Jimani TV,Dominican Republic,streaminglivehd.com,plays only in its own country
 La Descarga TV,Dominican Republic,udwn.net,plays only in its own country
 La Reina TV,Dominican Republic,streaminglivehd.com,plays only in its own country
-La Voz del Tropico,Dominican Republic,tvrdomi.com,plays only in its own country
 Montecristi Digital 8,Dominican Republic,soportedvb.click,plays only in its own country
 Peravia Vision,Dominican Republic,tvrdomi.com,plays only in its own country
 Punto TV Digital 40,Dominican Republic,tvrdomi.com,plays only in its own country
@@ -2359,11 +2387,9 @@ Vantage Music,Estonia,lulzy.eu,plays only in its own country
 Vantage Music UK,Estonia,vantagetv.co.uk,plays only in its own country
 Vantage Rock,Estonia,vantagetv.ee,plays only in its own country
 National Geographic (Finland),Finland,tvkaista.net,plays only in its own country
-Golf +,France,streambox.fr,plays only in its own country
 Museum TV French,France,amagi.tv,plays only in its own country
 RT France,France,rttv.com,plays only in its own country
 TiVi5 Monde,France,tv5monde.com,plays only in its own country
-TMC HD,France,streambox.fr,plays only in its own country
 arte (Germany),Germany,akamaized.net,plays only in its own country
 DMAX (Germany),Germany,5.180.164.197,plays only in its own country
 MDR Fernsehen,Germany,akamaized.net,plays only in its own country
@@ -2420,15 +2446,14 @@ Trimedio TV,Hungary,streaming4u.hu,plays only in its own country
 TV Szentendre,Hungary,streaming4u.hu,plays only in its own country
 MGI TV,Indonesia,rodja.live,plays only in its own country
 MahdawiounTV,Iraq,mahdawioun.tv,plays only in its own country
-20,Italy,akamaized.net,plays only in its own country
+F1 Channel,Ireland,amagi.tv,plays only in its own country
+20,Italy,mediaset.net,plays only in its own country
 51 Radio TV,Italy,streamshow.it,plays only in its own country
 Antenna Tre,Italy,streamlock.net,plays only in its own country
-Canale 5,Italy,akamaized.net,plays only in its own country
 Cine34,Italy,akamaized.net,plays only in its own country
 Iris,Italy,akamaized.net,plays only in its own country
-Italia 1,Italy,akamaized.net,plays only in its own country
-Italia 2,Italy,streamlock.net,plays only in its own country
 Italia2TV,Italy,streamshow.it,plays only in its own country
+La5,Italy,mediaset.net,plays only in its own country
 Paradise TV,Italy,streamingwebtv24.it,plays only in its own country
 Radio 51 TV,Italy,178.32.140.155,plays only in its own country
 Radio Iglesias,Italy,streamshow.it,plays only in its own country
@@ -2436,7 +2461,7 @@ Radio Iglesias Sardegna,Italy,streamlock.net,plays only in its own country
 Rai Scuola,Italy,rai.it,plays only in its own country
 Sportitalia 24,Italy,lswcdn.net,plays only in its own country
 Sportitalia Motori,Italy,lswcdn.net,plays only in its own country
-Top Crime,Italy,akamaized.net,plays only in its own country
+Top Crime,Italy,mediaset.net,plays only in its own country
 Twentyseven HD,Italy,mediaset.net,plays only in its own country
 Jordan Sport,Jordan,ercdn.net,plays only in its own country
 QazSport,Kazakhstan,qazcdn.com,plays only in its own country
@@ -2481,7 +2506,6 @@ TV Shenja,North Macedonia,vip.hr,plays only in its own country
 TV21,North Macedonia,vip.hr,plays only in its own country
 NRK Super,Norway,akamaized.net,plays only in its own country
 NRK Tegnsprak,Norway,akamaized.net,plays only in its own country
-NRK2,Norway,akamaized.net,plays only in its own country
 NRK3,Norway,akamaized.net,plays only in its own country
 Palestine Today,Palestine,paltodaytv.com,plays only in its own country
 Bicolor+ Premium,Peru,bitel.com.pe,plays only in its own country
@@ -2492,6 +2516,7 @@ Mango (Poland),Poland,pluscdn.pl,plays only in its own country
 Polsat News,Poland,pluscdn.pl,plays only in its own country
 Polsat News 2,Poland,pluscdn.pl,plays only in its own country
 Polsat News Polityka,Poland,pluscdn.pl,plays only in its own country
+TV Okazje,Poland,pluscdn.pl,plays only in its own country
 TV Trwam,Poland,insyscd.net,plays only in its own country
 FUEL TV US,Portugal,amagi.tv,plays only in its own country
 Radio Sines,Portugal,azotosolutions.com,plays only in its own country
@@ -2516,8 +2541,8 @@ Novorossiya TV,Russia,31.131.139.253,plays only in its own country
 NTK 21,Russia,ngenix.net,plays only in its own country
 NTV Sledstviye veli,Russia,iptv2022.com,plays only in its own country
 Oplot 2,Russia,91.224.16.9,plays only in its own country
-Oplot TV,Russia,31.131.141.195,plays only in its own country
-Oplot TV SD,Russia,31.131.139.253,plays only in its own country
+Oplot TV,Russia,31.131.139.253,plays only in its own country
+Oplot TV Khartsyzsk,Russia,31.131.141.195,plays only in its own country
 Radio 1 (Russia),Russia,radio1.ru,plays only in its own country
 RT Arabic,Russia,rttv.com,plays only in its own country
 RT Documentary,Russia,rttv.com,plays only in its own country
@@ -2528,7 +2553,6 @@ RZD TV,Russia,cdnvideo.ru,plays only in its own country
 Tsargrad TV,Russia,rutube.ru,plays only in its own country
 Verba,Russia,cdnvideo.ru,plays only in its own country
 SVG TV,Saint Vincent and the Grenadines,cloudflarestream.com,plays only in its own country
-Thikrayat TV,Saudi Arabia,edgenextcdn.net,plays only in its own country
 Diaspora 24,Senegal,pro-fhi.net,plays only in its own country
 Seneweb TV,Senegal,pro-fhi.net,plays only in its own country
 Aniplus Asia,Singapore,amagi.tv,plays only in its own country
@@ -2553,7 +2577,6 @@ El 33,Spain,3catdirectes.cat,plays only in its own country
 Esport3,Spain,3catdirectes.cat,plays only in its own country
 ETB 1,Spain,etbon.eus,plays only in its own country
 ETB 2,Spain,etbon.eus,plays only in its own country
-La 1,Spain,rtve.es,plays only in its own country
 La 1 Canarias,Spain,rtve.es,plays only in its own country
 La 1 Catalunya,Spain,rtve.es,plays only in its own country
 Love The Planet DE,Spain,amagi.tv,plays only in its own country
@@ -2574,6 +2597,7 @@ Sirasa TV,Sri Lanka,peotv.lk,plays only in its own country
 TNL TV,Sri Lanka,peotv.lk,plays only in its own country
 TV Derana,Sri Lanka,peotv.lk,plays only in its own country
 Kunskapskanalen HD,Sweden,akamaized.net,plays only in its own country
+SVT Barn/SVT24,Sweden,akamaized.net,plays only in its own country
 SVT1 HD,Sweden,akamaized.net,plays only in its own country
 SVT2 HD,Sweden,akamaized.net,plays only in its own country
 Rhone TV,Switzerland,infomaniak.com,plays only in its own country
@@ -2583,18 +2607,18 @@ SET News,Taiwan,sason.top,plays only in its own country
 TVBS News,Taiwan,sason.top,plays only in its own country
 Zee Nung,Thailand,amagi.tv,plays only in its own country
 BRTV (Turkiye),Turkiye,artidijitalmedya.com,plays only in its own country
-Cay TV,Turkiye,socialsmart.tv,plays only in its own country
+Cay TV,Turkiye,taksimbilisim.com,plays only in its own country
 Disney Jr. (Turkiye),Turkiye,ercdn.net,plays only in its own country
 ERTV,Turkiye,artidijitalmedya.com,plays only in its own country
 FX (Turkiye),Turkiye,ercdn.net,plays only in its own country
+Hunat TV,Turkiye,artidijitalmedya.com,plays only in its own country
 Kay TV,Turkiye,artidijitalmedya.com,plays only in its own country
-National Geographic Wild (Turkiye),Turkiye,ercdn.net,plays only in its own country
 OlayTurk TV,Turkiye,artidijitalmedya.com,plays only in its own country
 Show TV,Turkiye,ercdn.net,plays only in its own country
 TRT 2,Turkiye,trt.com.tr,plays only in its own country
 TRT Genc,Turkiye,trt.com.tr,plays only in its own country
+TRT Spor,Turkiye,trt.com.tr,plays only in its own country
 TRT Spor Yildiz,Turkiye,daioncdn.net,plays only in its own country
-Turksat Tanitim,Turkiye,176.65.153.26,plays only in its own country
 KBS TV,Uganda,kbstv.co.ug,plays only in its own country
 Simon,Ukraine,simon.ua,plays only in its own country
 Suspilne. Cherkasy,Ukraine,live-tv.cloud,plays only in its own country
@@ -2682,6 +2706,7 @@ CBBC,United Kingdom,akamaized.net,plays only in its own country
 CBeebies (United Kingdom),United Kingdom,akamaized.net,plays only in its own country
 Pop Up,United Kingdom,amagi.tv,plays only in its own country
 S4C,United Kingdom,s4c-cdn.co.uk,plays only in its own country
+Together TV,United Kingdom,cloudfront.net,plays only in its own country
 3TV,United States,amagi.tv,plays only in its own country
 ABC WBAY-TV,United States,amagi.tv,plays only in its own country
 ABC WFTV,United States,amagi.tv,plays only in its own country
@@ -2716,24 +2741,25 @@ City of Fairfield Channel 26,United States,cablecast.tv,plays only in its own co
 Clarity 4K,United States,akamaized.net,plays only in its own country
 CNN HD,United States,212.5.144.156,plays only in its own country
 CNN Headlines,United States,amagi.tv,plays only in its own country
+Cold Case Files,United States,akamaized.net,plays only in its own country
 CommunityTV Channel 189,United States,cablecast.tv,plays only in its own country
 Contra Costa TV,United States,cablecast.tv,plays only in its own country
 Designated Survivor,United States,amagi.tv,plays only in its own country
-Discovery Kids Latin America Brazil,United States,15.204.246.24,plays only in its own country
-Discovery World Brazil,United States,15.204.246.24,plays only in its own country
+Disney Junior (United States),United States,212.5.144.156,plays only in its own country
 Dog Whisperer,United States,akamaized.net,plays only in its own country
+Ebony TV by Lionsgate,United States,akamaized.net,plays only in its own country
 EWTN (United States),United States,wowza.com,plays only in its own country
 EWTN (United States) Spanish,United States,wowza.com,plays only in its own country
 FilmRise Forensic Files,United States,akamaized.net,plays only in its own country
-Fox (United States) KMSP-TV,United States,amagi.tv,plays only in its own country
-Fox (United States) KVVU-TV,United States,amagi.tv,plays only in its own country
-Fox (United States) WALA-TV,United States,amagi.tv,plays only in its own country
-Fox (United States) WBRC,United States,amagi.tv,plays only in its own country
-Fox (United States) WFXT,United States,doubleclick.net,plays only in its own country
-Fox (United States) WHNS,United States,amagi.tv,plays only in its own country
-Fox (United States) WVUE-DT,United States,amagi.tv,plays only in its own country
-Fox (United States) WXIX-TV,United States,amagi.tv,plays only in its own country
+Fox KMSP-TV,United States,amagi.tv,plays only in its own country
+Fox KVVU-TV,United States,amagi.tv,plays only in its own country
+Fox WALA-TV,United States,amagi.tv,plays only in its own country
+Fox WBRC,United States,amagi.tv,plays only in its own country
 Fox Weather WFLD,United States,amagi.tv,plays only in its own country
+Fox WFXT,United States,doubleclick.net,plays only in its own country
+Fox WHNS,United States,amagi.tv,plays only in its own country
+Fox WVUE-DT,United States,amagi.tv,plays only in its own country
+Fox WXIX-TV,United States,amagi.tv,plays only in its own country
 Galavision East HD,United States,univisionnow.com,plays only in its own country
 Galavision West HD,United States,univisionnow.com,plays only in its own country
 Glendale TV,United States,cablecast.tv,plays only in its own country
@@ -2747,7 +2773,6 @@ Investigation Discovery (United States),United States,212.5.144.156,plays only i
 Judge Faith,United States,amagi.tv,plays only in its own country
 Kevin Hart's LOL! Network,United States,amagi.tv,plays only in its own country
 KFON TV,United States,cablecast.tv,plays only in its own country
-KidOO,United States,15.204.246.24,plays only in its own country
 KRGV-TV 5.2,United States,cloudfront.net,plays only in its own country
 Laff More,United States,amagi.tv,plays only in its own country
 LATV,United States,amagi.tv,plays only in its own country
@@ -2787,14 +2812,12 @@ Space Science Now,United States,amagi.tv,plays only in its own country
 Tastemade en Espanol,United States,amagi.tv,plays only in its own country
 TBS,United States,warnermediacdn.com,plays only in its own country
 TBS West,United States,warnermediacdn.com,plays only in its own country
-TCM,United States,warnermediacdn.com,plays only in its own country
-TCM West,United States,warnermediacdn.com,plays only in its own country
+TCM (United States) West,United States,warnermediacdn.com,plays only in its own country
 The CW WWBT,United States,amagi.tv,plays only in its own country
 The Doctors,United States,vgcdn.net,plays only in its own country
 TMZ,United States,akamaized.net,plays only in its own country
 TNT (United States),United States,212.5.144.156,plays only in its own country
 TNT (United States) West,United States,warnermediacdn.com,plays only in its own country
-TNT Latin America Brazil,United States,15.204.246.24,plays only in its own country
 Tribeca Channel,United States,amagi.tv,plays only in its own country
 True Crime Network,United States,amagi.tv,plays only in its own country
 truTV,United States,warnermediacdn.com,plays only in its own country
@@ -2810,24 +2833,40 @@ Wired2FishTV,United States,amagi.tv,plays only in its own country
 WSOC Now,United States,amagi.tv,plays only in its own country
 Ca Mau TV,Vietnam,ctvcamau.vn,plays only in its own country
 Lang Son TV,Vietnam,langsontv.vn,plays only in its own country
-Cufo,Albania,onrender.com,server re-broadcasts pay channels
+Bang Bang,Albania,omxx.net,server re-broadcasts pay channels
+Cufo,Albania,omxx.net,server re-broadcasts pay channels
+Tring Tring,Albania,omxx.net,server re-broadcasts pay channels
 4Kids TV,Algeria,omxx.net,server re-broadcasts pay channels
 Bahia TV,Algeria,omxx.net,server re-broadcasts pay channels
 Echorouk News,Algeria,omxx.net,server re-broadcasts pay channels
 Echorouk TV,Algeria,omxx.net,server re-broadcasts pay channels
 El Bilad TV,Algeria,omxx.net,server re-broadcasts pay channels
+El Hayat TV,Algeria,omxx.net,server re-broadcasts pay channels
 Ennahar TV,Algeria,omxx.net,server re-broadcasts pay channels
 One TV (Algeria),Algeria,omxx.net,server re-broadcasts pay channels
+TV1 (Algeria),Algeria,omxx.net,server re-broadcasts pay channels
+TV3 (Algeria),Algeria,omxx.net,server re-broadcasts pay channels
 Cadena103.TV,Argentina,alsolnet.com,server re-broadcasts pay channels
 Canal 4 San Juan,Argentina,alsolnet.com,server re-broadcasts pay channels
 El Trece Internacional Latin America,Argentina,tvzamora.com,server re-broadcasts pay channels
+Space Alternate,Argentina,tvzamora.com,server re-broadcasts pay channels
+Space Brazil,Argentina,sattvgo.com.br,server re-broadcasts pay channels
 News24,Australia,akamaized.net,server re-broadcasts pay channels
 News24 Weather,Australia,akamaized.net,server re-broadcasts pay channels
 News24 World,Australia,akamaized.net,server re-broadcasts pay channels
 ServusTV,Austria,hopslan.com,server re-broadcasts pay channels
+Bahrain International,Bahrain,omxx.net,server re-broadcasts pay channels
+Bahrain TV,Bahrain,omxx.net,server re-broadcasts pay channels
 Radio Centro,Bolivia,alsolnet.com,server re-broadcasts pay channels
 BHT 1,Bosnia and Herzegovina,bhtelecom.ba,server re-broadcasts pay channels
+Band RS,Brazil,sattvgo.com.br,server re-broadcasts pay channels
+FashionTV (Brazil),Brazil,sattvgo.com.br,server re-broadcasts pay channels
+RecordTV Sao Paulo,Brazil,nxplay.com.br,server re-broadcasts pay channels
+Rede TV!,Brazil,sattvgo.com.br,server re-broadcasts pay channels
 Rede Vida,Brazil,46.151.196.223,server re-broadcasts pay channels
+TV Escola,Brazil,sattvgo.com.br,server re-broadcasts pay channels
+Urban Docs,Brazil,sattvgo.com.br,server re-broadcasts pay channels
+Urban Kids,Brazil,sattvgo.com.br,server re-broadcasts pay channels
 BNT 1,Bulgaria,isp.bg,server re-broadcasts pay channels
 BNT 2,Bulgaria,isp.bg,server re-broadcasts pay channels
 BNT 3,Bulgaria,isp.bg,server re-broadcasts pay channels
@@ -2840,6 +2879,7 @@ CTV8 HD,Cambodia,pdtvhd.com,server re-broadcasts pay channels
 TV5 Cambodia,Cambodia,pdtvhd.com,server re-broadcasts pay channels
 Game+,Canada,klowdtv.com,server re-broadcasts pay channels
 Love Nature HD,Canada,smartplaytv.in,server re-broadcasts pay channels
+Planete+ Canada,Canada,ranapkz.site,server re-broadcasts pay channels
 Stingray iConcerts HD,Canada,antik.sk,server re-broadcasts pay channels
 TVOKids,Canada,brightcove.com,server re-broadcasts pay channels
 ADN TV,Chile,rudo.video,server re-broadcasts pay channels
@@ -2865,34 +2905,37 @@ Sat 7 Kids,Cyprus,itworkscdn.net,server re-broadcasts pay channels
 Barrandov Krimi,Czech Republic,antik.sk,server re-broadcasts pay channels
 Ocko Star,Czech Republic,antik.sk,server re-broadcasts pay channels
 Prima Sport Czechia,Czech Republic,cra.cz,server re-broadcasts pay channels
-6'eren,Denmark,alwaysdata.net,server re-broadcasts pay channels
-Canal 9 (Denmark),Denmark,alwaysdata.net,server re-broadcasts pay channels
-DR Ramasjang,Denmark,alwaysdata.net,server re-broadcasts pay channels
-DR1,Denmark,alwaysdata.net,server re-broadcasts pay channels
-Kanal 4,Denmark,alwaysdata.net,server re-broadcasts pay channels
-Kanal 5 (Denmark),Denmark,alwaysdata.net,server re-broadcasts pay channels
-TV 2,Denmark,alwaysdata.net,server re-broadcasts pay channels
-TV 2 News,Denmark,alwaysdata.net,server re-broadcasts pay channels
-TV 2 Sport,Denmark,alwaysdata.net,server re-broadcasts pay channels
-TV3 (Denmark),Denmark,alwaysdata.net,server re-broadcasts pay channels
-TV3+,Denmark,alwaysdata.net,server re-broadcasts pay channels
 MakroDigital Television,Ecuador,205.235.6.29,server re-broadcasts pay channels
-MBC 1 Egypt,Egypt,edgenextcdn.net,server re-broadcasts pay channels
-MBC Masr,Egypt,edgenextcdn.net,server re-broadcasts pay channels
-MBC Masr 2,Egypt,edgenextcdn.net,server re-broadcasts pay channels
+Al Qahera News,Egypt,omxx.net,server re-broadcasts pay channels
+CBC (Egypt),Egypt,omxx.net,server re-broadcasts pay channels
+CBC Drama,Egypt,omxx.net,server re-broadcasts pay channels
+CBC Sofra,Egypt,omxx.net,server re-broadcasts pay channels
+DMC,Egypt,omxx.net,server re-broadcasts pay channels
+DMC Drama,Egypt,omxx.net,server re-broadcasts pay channels
+Extra Live,Egypt,omxx.net,server re-broadcasts pay channels
+Extra News,Egypt,omxx.net,server re-broadcasts pay channels
+Hya TV,Egypt,omxx.net,server re-broadcasts pay channels
+Mix Bel Araby,Egypt,omxx.net,server re-broadcasts pay channels
+Mix One,Egypt,omxx.net,server re-broadcasts pay channels
 Eveo,Finland,tvkaista.net,server re-broadcasts pay channels
 Hero,Finland,tvkaista.net,server re-broadcasts pay channels
 Jim,Finland,tvkaista.net,server re-broadcasts pay channels
 Liv,Finland,tvkaista.net,server re-broadcasts pay channels
 Nelonen,Finland,tvkaista.net,server re-broadcasts pay channels
 STAR Channel,Finland,tvkaista.net,server re-broadcasts pay channels
+Yle Teema & Fem,Finland,omxx.net,server re-broadcasts pay channels
+Yle TV1,Finland,omxx.net,server re-broadcasts pay channels
+Yle TV2,Finland,omxx.net,server re-broadcasts pay channels
 6ter,France,cdn-redge.media,server re-broadcasts pay channels
 AB1,France,cdn-redge.media,server re-broadcasts pay channels
 Action,France,cdn-redge.media,server re-broadcasts pay channels
 Animaux,France,cdn-redge.media,server re-broadcasts pay channels
 Automoto la chaine,France,cdn-redge.media,server re-broadcasts pay channels
-C Star,France,cdn-redge.media,server re-broadcasts pay channels
+Berbere TV,France,omxx.net,server re-broadcasts pay channels
+C Star,France,omxx.net,server re-broadcasts pay channels
 Chasse & Peche,France,cdn-redge.media,server re-broadcasts pay channels
+Cine+ Emotion,France,omxx.net,server re-broadcasts pay channels
+Cine+ Frisson,France,omxx.net,server re-broadcasts pay channels
 Crime District,France,cdn-redge.media,server re-broadcasts pay channels
 Euronews English HD,France,antik.sk,server re-broadcasts pay channels
 France 2,France,cdn-redge.media,server re-broadcasts pay channels
@@ -2903,23 +2946,36 @@ France 5,France,cdn-redge.media,server re-broadcasts pay channels
 Franceinfo,France,cdn-redge.media,server re-broadcasts pay channels
 Histoire TV,France,cdn-redge.media,server re-broadcasts pay channels
 LCI,France,cdn-redge.media,server re-broadcasts pay channels
+M6 International,France,ranapkz.site,server re-broadcasts pay channels
 M6 Music,France,cdn-redge.media,server re-broadcasts pay channels
 Mangas,France,cdn-redge.media,server re-broadcasts pay channels
 MCM Top (France),France,omxx.net,server re-broadcasts pay channels
 Melody,France,cdn-redge.media,server re-broadcasts pay channels
+Mezzo,France,omxx.net,server re-broadcasts pay channels
 MGG TV,France,cdn-redge.media,server re-broadcasts pay channels
 MyZen TV,France,cdn-redge.media,server re-broadcasts pay channels
+Novelas TV,France,omxx.net,server re-broadcasts pay channels
 NOVO19,France,cdn-redge.media,server re-broadcasts pay channels
+Piwi+,France,omxx.net,server re-broadcasts pay channels
+Planete+,France,omxx.net,server re-broadcasts pay channels
+Planete+ Aventure,France,omxx.net,server re-broadcasts pay channels
+Planete+ Crime,France,omxx.net,server re-broadcasts pay channels
+RFM TV,France,omxx.net,server re-broadcasts pay channels
+RMC Sport 1,France,omxx.net,server re-broadcasts pay channels
 Science & Vie TV,France,cdn-redge.media,server re-broadcasts pay channels
 SciFi,France,cdn-redge.media,server re-broadcasts pay channels
 Serie Club,France,cdn-redge.media,server re-broadcasts pay channels
+TCM Cinema,France,omxx.net,server re-broadcasts pay channels
+Teletoon+,France,omxx.net,server re-broadcasts pay channels
 Teva,France,cdn-redge.media,server re-broadcasts pay channels
 TF1,France,cdn-redge.media,server re-broadcasts pay channels
 TF1 Series Films,France,cdn-redge.media,server re-broadcasts pay channels
 TFX,France,cdn-redge.media,server re-broadcasts pay channels
+TiJi (France),France,omxx.net,server re-broadcasts pay channels
 TMC,France,cdn-redge.media,server re-broadcasts pay channels
 Toute l'Histoire,France,cdn-redge.media,server re-broadcasts pay channels
 TV Breizh,France,cdn-redge.media,server re-broadcasts pay channels
+TV5 Monde,France,omxx.net,server re-broadcasts pay channels
 Ushuaia TV,France,cdn-redge.media,server re-broadcasts pay channels
 W9,France,cdn-redge.media,server re-broadcasts pay channels
 3sat,Germany,antik.sk,server re-broadcasts pay channels
@@ -2957,8 +3013,9 @@ ZDFneo,Germany,cdn-redge.media,server re-broadcasts pay channels
 Canal 11 (Honduras),Honduras,rudo.video,server re-broadcasts pay channels
 Puringla TV,Honduras,srvif.com,server re-broadcasts pay channels
 RSV Honduras,Honduras,srvif.com,server re-broadcasts pay channels
+VTV (Honduras),Honduras,onnethn.com,server re-broadcasts pay channels
+Duna World HD,Hungary,omxx.net,server re-broadcasts pay channels
 Film Cafe Romania,Hungary,rundle.tv,server re-broadcasts pay channels
-Film Mania Poland,Hungary,alwaysdata.net,server re-broadcasts pay channels
 Ahsan TV,Indonesia,streamlock.net,server re-broadcasts pay channels
 Banten TV,Indonesia,streamlock.net,server re-broadcasts pay channels
 BMS TV,Indonesia,streamlock.net,server re-broadcasts pay channels
@@ -2969,35 +3026,60 @@ MQTV,Indonesia,streamlock.net,server re-broadcasts pay channels
 Online TV Nusantara,Indonesia,streamlock.net,server re-broadcasts pay channels
 TV 9 Nusantara,Indonesia,streamlock.net,server re-broadcasts pay channels
 TV Tabalong,Indonesia,streamlock.net,server re-broadcasts pay channels
-MBC Iraq,Iraq,edgenextcdn.net,server re-broadcasts pay channels
-F1 Channel,Ireland,ddns.net,server re-broadcasts pay channels
+IRIB 2,Iran,omxx.net,server re-broadcasts pay channels
+IRIB 3,Iran,omxx.net,server re-broadcasts pay channels
+IRIB 4,Iran,omxx.net,server re-broadcasts pay channels
+IRIB Omid,Iran,omxx.net,server re-broadcasts pay channels
+Tamasha,Iran,omxx.net,server re-broadcasts pay channels
 Sky News,Ireland,antik.sk,server re-broadcasts pay channels
 TG4,Ireland,brightcove.com,server re-broadcasts pay channels
+Baby,Israel,ranapkz.site,server re-broadcasts pay channels
 The Israeli Network,Israel,cdn-redge.media,server re-broadcasts pay channels
 Boing (Italy) HD,Italy,akamaized.net,server re-broadcasts pay channels
+Canale 5,Italy,omxx.net,server re-broadcasts pay channels
 Canale 5 HD,Italy,cdn-redge.media,server re-broadcasts pay channels
 Class TV Moda,Italy,dailymotion.com,server re-broadcasts pay channels
+DeA Kids,Italy,185.227.34.104,server re-broadcasts pay channels
 DMAX (Italy),Italy,enhanced.live,server re-broadcasts pay channels
 Giallo,Italy,enhanced.live,server re-broadcasts pay channels
 Horse TV,Italy,klowdtv.com,server re-broadcasts pay channels
+Italia 1,Italy,omxx.net,server re-broadcasts pay channels
 Italia 1 HD,Italy,cdn-redge.media,server re-broadcasts pay channels
+Italia 2,Italy,omxx.net,server re-broadcasts pay channels
+K2 (Italy),Italy,omxx.net,server re-broadcasts pay channels
 Mediaset Extra,Italy,cdn-redge.media,server re-broadcasts pay channels
 Milan TV,Italy,team-tv.co,server re-broadcasts pay channels
 Nautical Channel,Italy,klowdtv.com,server re-broadcasts pay channels
 Nove,Italy,enhanced.live,server re-broadcasts pay channels
+R101 TV,Italy,omxx.net,server re-broadcasts pay channels
 Radio TV Serie A,Italy,tinyurl.com,server re-broadcasts pay channels
 Rai 1,Italy,team-tv.co,server re-broadcasts pay channels
 Rai 1 HD,Italy,cdn-redge.media,server re-broadcasts pay channels
 Rai 2 HD,Italy,team-tv.co,server re-broadcasts pay channels
 Rai 3,Italy,team-tv.co,server re-broadcasts pay channels
 Rai 4 HD,Italy,team-tv.co,server re-broadcasts pay channels
-Rai 5,Italy,team-tv.co,server re-broadcasts pay channels
+Rai 5,Italy,omxx.net,server re-broadcasts pay channels
+Rai Movie,Italy,omxx.net,server re-broadcasts pay channels
 Rai Movie HD,Italy,team-tv.co,server re-broadcasts pay channels
+Rai News 24,Italy,omxx.net,server re-broadcasts pay channels
+Rai Premium,Italy,omxx.net,server re-broadcasts pay channels
+Rai Sport,Italy,omxx.net,server re-broadcasts pay channels
 Rai Storia,Italy,team-tv.co,server re-broadcasts pay channels
-Rai Yoyo,Italy,cdn-redge.media,server re-broadcasts pay channels
+Rai Yoyo,Italy,omxx.net,server re-broadcasts pay channels
 Real Time,Italy,enhanced.live,server re-broadcasts pay channels
 Rete 4 HD,Italy,cdn-redge.media,server re-broadcasts pay channels
+Sky Arte,Italy,omxx.net,server re-broadcasts pay channels
+Sky Investigation,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 1,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 10,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 16,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 18,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 2,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 4,Italy,omxx.net,server re-broadcasts pay channels
+Sky Primafila 5,Italy,omxx.net,server re-broadcasts pay channels
+Sky Serie,Italy,omxx.net,server re-broadcasts pay channels
 TeleVenezia,Italy,streamlock.net,server re-broadcasts pay channels
+Al Mamlaka TV,Jordan,omxx.net,server re-broadcasts pay channels
 24KZ,Kazakhstan,uplink.kz,server re-broadcasts pay channels
 31 Kanal,Kazakhstan,uplink.kz,server re-broadcasts pay channels
 Almaty TV,Kazakhstan,uplink.kz,server re-broadcasts pay channels
@@ -3014,6 +3096,11 @@ Mirovoe kino,Kazakhstan,uplink.kz,server re-broadcasts pay channels
 NTK,Kazakhstan,uplink.kz,server re-broadcasts pay channels
 Sport+ Qazaqstan,Kazakhstan,uplink.kz,server re-broadcasts pay channels
 Turan TV,Kazakhstan,uplink.kz,server re-broadcasts pay channels
+RTK 1,Kosovo,omxx.net,server re-broadcasts pay channels
+RTK 2,Kosovo,omxx.net,server re-broadcasts pay channels
+Al-Bawadi TV,Kuwait,omxx.net,server re-broadcasts pay channels
+Alrai TV,Kuwait,omxx.net,server re-broadcasts pay channels
+Alshahed TV,Kuwait,omxx.net,server re-broadcasts pay channels
 Sea TV,Latvia,vol.net.ua,server re-broadcasts pay channels
 Al-Iman TV (Lebanon),Lebanon,itworkscdn.net,server re-broadcasts pay channels
 Nour Al Koddass,Lebanon,itworkscdn.net,server re-broadcasts pay channels
@@ -3061,8 +3148,13 @@ TV8 (Mongolia),Mongolia,skygo.mn,server re-broadcasts pay channels
 TV9 (Mongolia),Mongolia,skygo.mn,server re-broadcasts pay channels
 UBS,Mongolia,skygo.mn,server re-broadcasts pay channels
 Ulzii TV,Mongolia,skygo.mn,server re-broadcasts pay channels
+2M MENA,Morocco,omxx.net,server re-broadcasts pay channels
 2M Monde HD,Morocco,cdn-redge.media,server re-broadcasts pay channels
+Aflam TV,Morocco,omxx.net,server re-broadcasts pay channels
 Arryadia,Morocco,149.100.11.252,server re-broadcasts pay channels
+Laayoune TV,Morocco,omxx.net,server re-broadcasts pay channels
+Tamazight TV,Morocco,omxx.net,server re-broadcasts pay channels
+Tele Maroc,Morocco,omxx.net,server re-broadcasts pay channels
 360TuneBox,Netherlands,antik.sk,server re-broadcasts pay channels
 DocuBox,Netherlands,antik.sk,server re-broadcasts pay channels
 DocuBox Russia,Netherlands,vol.net.ua,server re-broadcasts pay channels
@@ -3073,19 +3165,27 @@ FunBox UHD SD,Netherlands,bhtelecom.ba,server re-broadcasts pay channels
 Gametoon,Netherlands,bhtelecom.ba,server re-broadcasts pay channels
 Te Reo,New Zealand,mjh.nz,server re-broadcasts pay channels
 Whakaata Maori,New Zealand,mjh.nz,server re-broadcasts pay channels
+FEM,Norway,omxx.net,server re-broadcasts pay channels
+NRK2,Norway,omxx.net,server re-broadcasts pay channels
+TVNorge,Norway,omxx.net,server re-broadcasts pay channels
 Bol Entertainment HD,Pakistan,mjunoon.tv,server re-broadcasts pay channels
 KTN News,Pakistan,mjunoon.tv,server re-broadcasts pay channels
 News One,Pakistan,mjunoon.tv,server re-broadcasts pay channels
-Paighan TV,Pakistan,116.90.120.151,server re-broadcasts pay channels
 Planet 100.9 FM,Panama,alsolnet.com,server re-broadcasts pay channels
 Antena 1 (Peru),Peru,iptvperu.tv,server re-broadcasts pay channels
 FuegoTV,Peru,iptvperu.tv,server re-broadcasts pay channels
 Juntos TV (Peru),Peru,iptvperu.tv,server re-broadcasts pay channels
 L1,Peru,45.4.1.201,server re-broadcasts pay channels
+Latina Clasicos,Peru,rudo.video,server re-broadcasts pay channels
 Latina Podcast,Peru,rudo.video,server re-broadcasts pay channels
 Nacional Tv Peru,Peru,iptvperu.tv,server re-broadcasts pay channels
 Neo TV (Peru),Peru,iptvperu.tv,server re-broadcasts pay channels
 VivaTV,Peru,iptvperu.tv,server re-broadcasts pay channels
+Cinema One,Philippines,omxx.net,server re-broadcasts pay channels
+ITVN Europe,Poland,ranapkz.site,server re-broadcasts pay channels
+ITVN Extra,Poland,ranapkz.site,server re-broadcasts pay channels
+Music TV PL,Poland,omxx.net,server re-broadcasts pay channels
+Polonia 1,Poland,omxx.net,server re-broadcasts pay channels
 TVP Info,Poland,antik.sk,server re-broadcasts pay channels
 SIC Mulher,Portugal,dyndns.org,server re-broadcasts pay channels
 SIC Radical,Portugal,dyndns.org,server re-broadcasts pay channels
@@ -3094,6 +3194,19 @@ Star Channel (Portugal),Portugal,dyndns.org,server re-broadcasts pay channels
 Star Comedy,Portugal,dyndns.org,server re-broadcasts pay channels
 Star Crime (Portugal),Portugal,dyndns.org,server re-broadcasts pay channels
 Star Life (Portugal),Portugal,dyndns.org,server re-broadcasts pay channels
+Alkass Eight,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Five,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Four,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Nine,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass One,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Seven,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass SHOOF,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass SHOOF 2,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass SHOOF 3,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Six,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Ten,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Three,Qatar,omxx.net,server re-broadcasts pay channels
+Alkass Two,Qatar,omxx.net,server re-broadcasts pay channels
 Baraem,Qatar,omxx.net,server re-broadcasts pay channels
 JeemTV,Qatar,omxx.net,server re-broadcasts pay channels
 Acces Direct,Romania,antenaplay.ro,server re-broadcasts pay channels
@@ -3115,8 +3228,9 @@ iUmor,Romania,antenaplay.ro,server re-broadcasts pay channels
 MediCOOL TV,Romania,antenaplay.ro,server re-broadcasts pay channels
 Mireasa+,Romania,antenaplay.ro,server re-broadcasts pay channels
 Observator News,Romania,antenaplay.ro,server re-broadcasts pay channels
-Prima PPV 3,Romania,rundle.tv,server re-broadcasts pay channels
 Prima Sport 4 HD,Romania,rundle.tv,server re-broadcasts pay channels
+Prima Sport 5 HD,Romania,omxx.net,server re-broadcasts pay channels
+Pro Cinema,Romania,omxx.net,server re-broadcasts pay channels
 SkyShowtime 1,Romania,rundle.tv,server re-broadcasts pay channels
 SkyShowtime 2,Romania,rundle.tv,server re-broadcasts pay channels
 Timeless Dizi Channel,Romania,antenaplay.ro,server re-broadcasts pay channels
@@ -3180,6 +3294,7 @@ Multilandia,Russia,uplink.kz,server re-broadcasts pay channels
 Muzhskoe kino,Russia,uplink.kz,server re-broadcasts pay channels
 Pobeda,Russia,skygo.mn,server re-broadcasts pay channels
 RTVi,Russia,isp.bg,server re-broadcasts pay channels
+Russia-1,Russia,omxx.net,server re-broadcasts pay channels
 Rybalka i okhota,Russia,uplink.kz,server re-broadcasts pay channels
 START World,Russia,uplink.kz,server re-broadcasts pay channels
 STS Love,Russia,skygo.mn,server re-broadcasts pay channels
@@ -3190,27 +3305,17 @@ Tochka otryva,Russia,uplink.kz,server re-broadcasts pay channels
 V gostyakh u skazki,Russia,uplink.kz,server re-broadcasts pay channels
 Vremya,Russia,skygo.mn,server re-broadcasts pay channels
 Zoopark,Russia,uplink.kz,server re-broadcasts pay channels
-Al Ekhbariya,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
-Al Hadath,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
-Al Saudiya,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
-Al Saudiya Alaan,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
 Asharq Documentary,Saudi Arabia,itworkscdn.net,server re-broadcasts pay channels
 Asharq Radio,Saudi Arabia,itworkscdn.net,server re-broadcasts pay channels
-Big Time Plus,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
-MBC Masr Drama,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
 MBC Max,Saudi Arabia,omxx.net,server re-broadcasts pay channels
-MBC Mood,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
-MBC+ Drama,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
 Rotana Cinema KSA,Saudi Arabia,cdn-redge.media,server re-broadcasts pay channels
 Rotana Classic,Saudi Arabia,cdn-redge.media,server re-broadcasts pay channels
 Rotana Clip,Saudi Arabia,cdn-redge.media,server re-broadcasts pay channels
 Rotana Music,Saudi Arabia,cdn-redge.media,server re-broadcasts pay channels
-Saudi Thaqafiya TV,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
-SBC,Saudi Arabia,edgenextcdn.net,server re-broadcasts pay channels
 RTS 1 (Serbia),Serbia,bhtelecom.ba,server re-broadcasts pay channels
 RTS 2,Serbia,bhtelecom.ba,server re-broadcasts pay channels
 RTS Svet,Serbia,bhtelecom.ba,server re-broadcasts pay channels
-Sci Fi (Serbia),Serbia,bhtelecom.ba,server re-broadcasts pay channels
+Sci Fi,Serbia,bhtelecom.ba,server re-broadcasts pay channels
 Antik Info TV,Slovakia,antik.sk,server re-broadcasts pay channels
 HAHA TV,Slovakia,antik.sk,server re-broadcasts pay channels
 Markiza TN Live,Slovakia,cra.cz,server re-broadcasts pay channels
@@ -3224,16 +3329,55 @@ TV Povazie,Slovakia,antik.sk,server re-broadcasts pay channels
 TV Vita,Slovakia,antik.sk,server re-broadcasts pay channels
 TV9 (Slovakia),Slovakia,antik.sk,server re-broadcasts pay channels
 National Assembly TV,South Korea,github.com,server re-broadcasts pay channels
+SSBC TV,South Sudan,omxx.net,server re-broadcasts pay channels
 A Punt,Spain,brightcove.com,server re-broadcasts pay channels
+Boing (Spain),Spain,omxx.net,server re-broadcasts pay channels
+Calle 13 Universal,Spain,omxx.net,server re-broadcasts pay channels
+Canal Hollywood,Spain,omxx.net,server re-broadcasts pay channels
+Cuatro,Spain,omxx.net,server re-broadcasts pay channels
+Divinity,Spain,omxx.net,server re-broadcasts pay channels
+DKISS,Spain,omxx.net,server re-broadcasts pay channels
+La Sexta,Spain,omxx.net,server re-broadcasts pay channels
+Neox,Spain,omxx.net,server re-broadcasts pay channels
+Star Channel (Spain),Spain,omxx.net,server re-broadcasts pay channels
+TCM (Spain),Spain,omxx.net,server re-broadcasts pay channels
+Telecinco (Spain),Spain,omxx.net,server re-broadcasts pay channels
 TVE Internacional America,Spain,boldmss.com,server re-broadcasts pay channels
 TVE Internacional Europe,Spain,cdn-redge.media,server re-broadcasts pay channels
 Shakthi TV,Sri Lanka,smartplaytv.in,server re-broadcasts pay channels
-V Series,Sweden,alwaysdata.net,server re-broadcasts pay channels
+Sudan TV,Sudan,omxx.net,server re-broadcasts pay channels
+Tayba TV,Sudan,omxx.net,server re-broadcasts pay channels
+Kanal 5 (Sweden),Sweden,omxx.net,server re-broadcasts pay channels
+Kanal 9,Sweden,omxx.net,server re-broadcasts pay channels
+SF-kanalen,Sweden,omxx.net,server re-broadcasts pay channels
+Sjuan,Sweden,omxx.net,server re-broadcasts pay channels
+SVT1,Sweden,omxx.net,server re-broadcasts pay channels
+SVT2,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 (Sweden),Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Fakta,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Film,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Guld,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Hits,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Hockey,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Motor,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Sport Live 1,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Sport Live 2,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Sport Live 3,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Sport Live 4,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Sportkanalen,Sweden,omxx.net,server re-broadcasts pay channels
+TV4 Tennis,Sweden,omxx.net,server re-broadcasts pay channels
+V Film Hits,Sweden,omxx.net,server re-broadcasts pay channels
+V Series,Sweden,omxx.net,server re-broadcasts pay channels
 RTS 1 (Switzerland),Switzerland,cdn-redge.media,server re-broadcasts pay channels
 SRF info,Switzerland,cdn-redge.media,server re-broadcasts pay channels
 wedotv Cars,Switzerland,klowdtv.com,server re-broadcasts pay channels
-Al-Souriya TV,Syria,edgenextcdn.net,server re-broadcasts pay channels
+Syrian News Channel,Syria,omxx.net,server re-broadcasts pay channels
 Vipa TV,Thailand,brightcove.com,server re-broadcasts pay channels
+Attessia TV,Tunisia,omxx.net,server re-broadcasts pay channels
+Elhiwar Ettounsi TV,Tunisia,omxx.net,server re-broadcasts pay channels
+Hannibal TV,Tunisia,omxx.net,server re-broadcasts pay channels
+Telvza TV,Tunisia,omxx.net,server re-broadcasts pay channels
+Tunisna TV,Tunisia,omxx.net,server re-broadcasts pay channels
 TRT World,Turkiye,smartplaytv.in,server re-broadcasts pay channels
 Channel 7 Ukraine,Ukraine,od.ua,server re-broadcasts pay channels
 FREEDOM,Ukraine,antik.sk,server re-broadcasts pay channels
@@ -3246,16 +3390,17 @@ Prokino,Ukraine,vol.net.ua,server re-broadcasts pay channels
 Sfera-TV,Ukraine,od.ua,server re-broadcasts pay channels
 SK 1,Ukraine,od.ua,server re-broadcasts pay channels
 Super+,Ukraine,vol.net.ua,server re-broadcasts pay channels
+TET,Ukraine,omxx.net,server re-broadcasts pay channels
 UPL.TV,Ukraine,vol.net.ua,server re-broadcasts pay channels
+Al Safwa,United Arab Emirates,omxx.net,server re-broadcasts pay channels
 Al Sharqiya Min Kabla,United Arab Emirates,itworkscdn.net,server re-broadcasts pay channels
 Al Wousta TV,United Arab Emirates,itworkscdn.net,server re-broadcasts pay channels
+Al Yawm,United Arab Emirates,omxx.net,server re-broadcasts pay channels
+Cinema 1,United Arab Emirates,omxx.net,server re-broadcasts pay channels
+Cinema 2,United Arab Emirates,omxx.net,server re-broadcasts pay channels
+Fann,United Arab Emirates,omxx.net,server re-broadcasts pay channels
 Fatafeat,United Arab Emirates,omxx.net,server re-broadcasts pay channels
-MBC 1,United Arab Emirates,edgenextcdn.net,server re-broadcasts pay channels
 MBC 3,United Arab Emirates,omxx.net,server re-broadcasts pay channels
-MBC 4,United Arab Emirates,edgenextcdn.net,server re-broadcasts pay channels
-MBC 5,United Arab Emirates,edgenextcdn.net,server re-broadcasts pay channels
-MBC Drama (United Arab Emirates),United Arab Emirates,edgenextcdn.net,server re-broadcasts pay channels
-MBC Persia,United Arab Emirates,edgenextcdn.net,server re-broadcasts pay channels
 MBC+ Power,United Arab Emirates,omxx.net,server re-broadcasts pay channels
 MBC+ Variety,United Arab Emirates,omxx.net,server re-broadcasts pay channels
 Pulse95 Radio,United Arab Emirates,itworkscdn.net,server re-broadcasts pay channels
@@ -3263,11 +3408,15 @@ Sharjah 2,United Arab Emirates,itworkscdn.net,server re-broadcasts pay channels
 Sharjah Radio,United Arab Emirates,itworkscdn.net,server re-broadcasts pay channels
 Watar Radio,United Arab Emirates,itworkscdn.net,server re-broadcasts pay channels
 BBC News South Asia,United Kingdom,smartplaytv.in,server re-broadcasts pay channels
+BBC News UK HD,United Kingdom,cdn-redge.media,server re-broadcasts pay channels
+Blippi & Friends,United Kingdom,omxx.net,server re-broadcasts pay channels
 GOD TV Asia,United Kingdom,cloudfront.net,server re-broadcasts pay channels
+LuaLua TV,United Kingdom,omxx.net,server re-broadcasts pay channels
 Magnavision TV,United Kingdom,akamaized.net,server re-broadcasts pay channels
 StarPlus,United Kingdom,cloudfront.net,server re-broadcasts pay channels
 Adult Swim,United States,warnermediacdn.com,server re-broadcasts pay channels
 Adult Swim West,United States,warnermediacdn.com,server re-broadcasts pay channels
+American Heroes Channel,United States,omxx.net,server re-broadcasts pay channels
 AWE,United States,klowdtv.com,server re-broadcasts pay channels
 AWE International,United States,klowdtv.com,server re-broadcasts pay channels
 Cars.TV,United States,klowdtv.com,server re-broadcasts pay channels
@@ -3280,32 +3429,37 @@ Cine Premium,United States,iptvperu.tv,server re-broadcasts pay channels
 Clubbing TV UK,United States,klowdtv.com,server re-broadcasts pay channels
 Comedy.TV,United States,klowdtv.com,server re-broadcasts pay channels
 DreamWorks Channel Latin America,United States,boldmss.com,server re-broadcasts pay channels
+DreamWorks Channel Latin America Brazil,United States,nxplay.com.br,server re-broadcasts pay channels
 ES.TV,United States,klowdtv.com,server re-broadcasts pay channels
-Freeform,United States,tvnow247.today,server re-broadcasts pay channels
-FXX,United States,tvnow247.today,server re-broadcasts pay channels
-FYI,United States,tvnow247.today,server re-broadcasts pay channels
+ESPNU,United States,omxx.net,server re-broadcasts pay channels
+Freeform,United States,omxx.net,server re-broadcasts pay channels
 Game Show Network,United States,klowdtv.com,server re-broadcasts pay channels
 Global Buddhist Network,United States,github.com,server re-broadcasts pay channels
 Great Entertainment Television,United States,klowdtv.com,server re-broadcasts pay channels
 HBCU-GO Sports,United States,klowdtv.com,server re-broadcasts pay channels
+Hola! TV Latin America,United States,onnethn.com,server re-broadcasts pay channels
 INSP,United States,klowdtv.com,server re-broadcasts pay channels
 Justice Central.TV,United States,klowdtv.com,server re-broadcasts pay channels
 Lacrosse TV,United States,klowdtv.com,server re-broadcasts pay channels
 Law & Crime,United States,klowdtv.com,server re-broadcasts pay channels
 Love Nature en Espanol,United States,iptvperu.tv,server re-broadcasts pay channels
-MBC Drama USA,United States,edgenextcdn.net,server re-broadcasts pay channels
-MBC Masr USA,United States,edgenextcdn.net,server re-broadcasts pay channels
 MyDestination.TV,United States,klowdtv.com,server re-broadcasts pay channels
 NOST,United States,klowdtv.com,server re-broadcasts pay channels
+Oxygen True Crime,United States,omxx.net,server re-broadcasts pay channels
 Pasiones Latin America HD,United States,tvzamora.com,server re-broadcasts pay channels
 People Are Awesome,United States,smartplaytv.in,server re-broadcasts pay channels
 Pets.TV,United States,klowdtv.com,server re-broadcasts pay channels
 Pursuit Channel,United States,klowdtv.com,server re-broadcasts pay channels
 Recipe.TV,United States,klowdtv.com,server re-broadcasts pay channels
-Reelz,United States,klowdtv.com,server re-broadcasts pay channels
+Reelz,United States,omxx.net,server re-broadcasts pay channels
 Right Now TV,United States,klowdtv.com,server re-broadcasts pay channels
 Swerve Sports,United States,klowdtv.com,server re-broadcasts pay channels
+TCM (United States),United States,omxx.net,server re-broadcasts pay channels
+TCM Latin America Brazil,United States,sattvgo.com.br,server re-broadcasts pay channels
 TCM Latin America Chile,United States,onnethn.com,server re-broadcasts pay channels
+TCM Middle East,United States,omxx.net,server re-broadcasts pay channels
+The Filipino Channel Middle East,United States,omxx.net,server re-broadcasts pay channels
+The Movie Channel,United States,omxx.net,server re-broadcasts pay channels
 TheGrio TV,United States,klowdtv.com,server re-broadcasts pay channels
 Universal Comedy,United States,iptvperu.tv,server re-broadcasts pay channels
 Universal Crime,United States,iptvperu.tv,server re-broadcasts pay channels
@@ -3313,6 +3467,7 @@ Wu Tang Collection,United States,cloudfront.net,server re-broadcasts pay channel
 Canal 5 (Uruguay),Uruguay,tinyurl.com,server re-broadcasts pay channels
 Vatican Media,Vatican City,cdn-redge.media,server re-broadcasts pay channels
 ShowVen TV,Venezuela,tvzamora.com,server re-broadcasts pay channels
+Venezolana de Television,Venezuela,tvzamora.com,server re-broadcasts pay channels
 Box Hits,Vietnam,dynu.net,server re-broadcasts pay channels
 Music Box SD,Vietnam,dynu.net,server re-broadcasts pay channels
 ON Golf,Vietnam,dpdns.org,server re-broadcasts pay channels
@@ -3320,6 +3475,10 @@ ON Phim Viet,Vietnam,dpdns.org,server re-broadcasts pay channels
 ON Sports HD,Vietnam,dynu.net,server re-broadcasts pay channels
 ON Sports+,Vietnam,dynu.net,server re-broadcasts pay channels
 ON VFamily,Vietnam,dpdns.org,server re-broadcasts pay channels
+Aden TV,Yemen,omxx.net,server re-broadcasts pay channels
+AIC TV,Yemen,omxx.net,server re-broadcasts pay channels
+Al-Hawyah,Yemen,omxx.net,server re-broadcasts pay channels
+Yemen Shabab Channel,Yemen,omxx.net,server re-broadcasts pay channels
 Lemar TV,Afghanistan,bozztv.com,"streams of a paid US service (Boss TV), not free"
 Tolo TV,Afghanistan,bozztv.com,"streams of a paid US service (Boss TV), not free"
 TOLOnews,Afghanistan,bozztv.com,"streams of a paid US service (Boss TV), not free"
@@ -3349,7 +3508,6 @@ Telesangil,Colombia,bozztv.com,"streams of a paid US service (Boss TV), not free
 Canal 3 KMK TV,Costa Rica,bozztv.com,"streams of a paid US service (Boss TV), not free"
 Gex TV,Costa Rica,bozztv.com,"streams of a paid US service (Boss TV), not free"
 Retrox TV,Costa Rica,bozztv.com,"streams of a paid US service (Boss TV), not free"
-Nueva Vision 14,Dominican Republic,bozztv.com,"streams of a paid US service (Boss TV), not free"
 GSG TV,El Salvador,bozztv.com,"streams of a paid US service (Boss TV), not free"
 TVCa,El Salvador,bozztv.com,"streams of a paid US service (Boss TV), not free"
 TVGE Internacional,Equatorial Guinea,bozztv.com,"streams of a paid US service (Boss TV), not free"
@@ -3465,32 +3623,20 @@ WATC-DT 57.1,United States,bozztv.com,"streams of a paid US service (Boss TV), n
 WLMB,United States,bozztv.com,"streams of a paid US service (Boss TV), not free"
 Zarin TV,United States,bozztv.com,"streams of a paid US service (Boss TV), not free"
 Yadah TV,Zimbabwe,bozztv.com,"streams of a paid US service (Boss TV), not free"
-ATN Bangla,Bangladesh,aynascope.net,unlicensed redistributor
+ATN Bangla,Bangladesh,aynaott.com,unlicensed redistributor
 Bangla Vision,Bangladesh,aynaott.com,unlicensed redistributor
-Maasranga TV,Bangladesh,aynascope.net,unlicensed redistributor
+Maasranga TV,Bangladesh,aynaott.com,unlicensed redistributor
 Nexus TV,Bangladesh,aynaott.com,unlicensed redistributor
 NTV (Bangladesh),Bangladesh,aynaott.com,unlicensed redistributor
-RTV (Bangladesh),Bangladesh,aynascope.net,unlicensed redistributor
 T Sports,Bangladesh,aynaott.com,unlicensed redistributor
 CP24,Canada,aynaott.com,unlicensed redistributor
-Madani Channel English,Pakistan,aynascope.net,unlicensed redistributor
-Iqra Bangla,United Kingdom,aynaott.com,unlicensed redistributor
 AXS TV,United States,aynaott.com,unlicensed redistributor
 CNN,United States,aynaott.com,unlicensed redistributor
-Disney Junior (United States),United States,aynascope.net,unlicensed redistributor
-ESPN (United States),United States,aynascope.net,unlicensed redistributor
 Fox Business Network,United States,aynaott.com,unlicensed redistributor
 Fox News Channel,United States,aynaott.com,unlicensed redistributor
-Fox Sports 2,United States,aynascope.net,unlicensed redistributor
-FX (United States),United States,aynascope.net,unlicensed redistributor
 Giggle Mug,United States,aynaott.com,unlicensed redistributor
 Golf Channel (United States),United States,aynaott.com,unlicensed redistributor
-HBO (United States),United States,aynascope.net,unlicensed redistributor
-HBO Hits,United States,aynascope.net,unlicensed redistributor
-HGTV (United States),United States,aynascope.net,unlicensed redistributor
-Laff,United States,aynascope.net,unlicensed redistributor
-Lifetime,United States,aynascope.net,unlicensed redistributor
+Laff,United States,aynaott.com,unlicensed redistributor
 Marquee Sports Network,United States,aynaott.com,unlicensed redistributor
 MS NOW,United States,aynaott.com,unlicensed redistributor
-TeenNick (United States),United States,aynascope.net,unlicensed redistributor
-Willow,United States,aynascope.net,unlicensed redistributor
+Willow,United States,aynaott.com,unlicensed redistributor

@@ -391,15 +391,15 @@
 "sites": [
 {
 "lang": "el",
-"site": "digea.gr",
-"site_id": "5000",
-"site_name": "ACTION 24"
-},
-{
-"lang": "el",
 "site": "cosmotetv.gr",
 "site_id": "action24",
 "site_name": "Action 24"
+},
+{
+"lang": "el",
+"site": "digea.gr",
+"site_id": "5000",
+"site_name": "ACTION 24"
 }
 ]
 },
@@ -505,14 +505,14 @@
 "sites": [
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "TIKI:AMAZING-FACTS-TV",
+"site": "tvpassport.com",
+"site_id": "amazing-facts-tv/15187",
 "site_name": "Amazing Facts TV"
 },
 {
 "lang": "en",
-"site": "tvpassport.com",
-"site_id": "amazing-facts-tv/15187",
+"site": "streamingtvguides.com",
+"site_id": "TIKI:AMAZING-FACTS-TV",
 "site_name": "Amazing Facts TV"
 }
 ]
@@ -672,16 +672,6 @@
 "site": "mi.tv",
 "site_id": "hn#azteca-honduras",
 "site_name": "Azteca Honduras"
-}
-]
-},
-"baby.il~sd": {
-"sites": [
-{
-"lang": "he",
-"site": "yes.co.il",
-"site_id": "CH14",
-"site_name": "Baby (RUS)"
 }
 ]
 },
@@ -1252,26 +1242,10 @@
 "site_name": "plex.tv.Cindie.TV.plex"
 },
 {
-"lang": "pt",
+"lang": "es",
 "site": "plex.tv",
-"site_id": "6685ad945ffde3f71a3977d5",
+"site_id": "6685abbe59703916799193a7",
 "site_name": "Cindie TV"
-}
-]
-},
-"cinemaraton.ro~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "RO1#Cinemaraton.ro",
-"site_name": "Cinemaraton.ro"
-},
-{
-"lang": "ro",
-"site": "programetv.ro",
-"site_id": "cinemaraton",
-"site_name": "Cinemaraton"
 }
 ]
 },
@@ -1389,6 +1363,16 @@
 "cablecast": [
 "reflect-communitytv.cablecast.tv",
 2
+]
+},
+"daklaktv.vn~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "VN1#DakLak.TV.vn",
+"site_name": "DakLak.TV.vn"
+}
 ]
 },
 "dangal2.in~sd": {
@@ -1817,8 +1801,8 @@
 },
 {
 "lang": "cs",
-"site": "m.tv.sms.cz",
-"site_id": "DVTV+Extra",
+"site": "mujtvprogram.cz",
+"site_id": "1133",
 "site_name": "DVTV Extra"
 }
 ]
@@ -1915,15 +1899,15 @@
 "sites": [
 {
 "lang": "el",
-"site": "digea.gr",
-"site_id": "4040",
-"site_name": "ENA CHANNEL"
-},
-{
-"lang": "el",
 "site": "cosmotetv.gr",
 "site_id": "enachannel",
 "site_name": "ENA Channel"
+},
+{
+"lang": "el",
+"site": "digea.gr",
+"site_id": "4040",
+"site_name": "ENA CHANNEL"
 }
 ]
 },
@@ -1963,8 +1947,8 @@
 },
 {
 "lang": "en",
-"site": "plex.tv",
-"site_id": "60089d90f682a3002c348299",
+"site": "nzxmltv.com",
+"site_id": "iptv/plutotv#4010",
 "site_name": "Euronews"
 }
 ]
@@ -2044,6 +2028,12 @@
 "fcpublicmedia.us~sd": {
 "cablecast": [
 "reflect-fcpublicmedia.cablecast.tv",
+1
+]
+},
+"fctv.us~sd": {
+"cablecast": [
+"reflect-vod-fcgov.cablecast.tv",
 1
 ]
 },
@@ -2293,6 +2283,22 @@
 }
 ]
 },
+"freetvdrama.il~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "PLEX1#plex.tv.FreeTV.Drama.plex",
+"site_name": "plex.tv.FreeTV.Drama.plex"
+},
+{
+"lang": "es",
+"site": "plex.tv",
+"site_id": "60240f57676235002df19f47",
+"site_name": "FreeTV Drama"
+}
+]
+},
 "funroads.us~sd": {
 "sites": [
 {
@@ -2331,9 +2337,9 @@
 },
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "DTV:GEM:228",
-"site_name": "GEM Shopping Network"
+"site": "tvpassport.com",
+"site_id": "gem-shopping-network-hd/7056",
+"site_name": "Gem Shopping Network HD"
 }
 ]
 },
@@ -2609,22 +2615,6 @@
 }
 ]
 },
-"htv7.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#HTV7.HD.vn",
-"site_name": "HTV7.HD.vn"
-},
-{
-"lang": "vi",
-"site": "xem.kplus.vn",
-"site_id": "pPDPKS9_I8LucOy_DFvOqRuqqmsd7BGuWYsJHHhV",
-"site_name": "HTV7"
-}
-]
-},
 "huelvatv.es~sd": {
 "sites": [
 {
@@ -2718,32 +2708,6 @@
 "site": "epgshare01.online",
 "site_id": "GR1#Ionian.TV.gr",
 "site_name": "Ionian.TV.gr"
-}
-]
-},
-"iontv.uk~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "sky.com",
-"site_id": "GB#4461",
-"site_name": "iON TV"
-}
-]
-},
-"iqratv.uk~sd": {
-"sites": [
-{
-"lang": "fr",
-"site": "chaines-tv.orange.fr",
-"site_id": "90515",
-"site_name": "IQRAA"
-},
-{
-"lang": "en",
-"site": "sky.com",
-"site_id": "GB#6754",
-"site_name": "IQRA TV"
 }
 ]
 },
@@ -3299,9 +3263,9 @@
 },
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "MBCKOR",
-"site_name": "MBC America"
+"site": "tvpassport.com",
+"site_id": "mbc-america-korean/14771",
+"site_name": "MBC America (Korean)"
 }
 ]
 },
@@ -3481,22 +3445,6 @@
 "cablecast": [
 "reflect-montgomerycommunitymedia.cablecast.tv",
 2
-]
-},
-"moviemusicbystingray.ca~hd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "PLEX1#plex.tv.Movie.Music.by.Stingray.plex",
-"site_name": "plex.tv.Movie.Music.by.Stingray.plex"
-},
-{
-"lang": "en",
-"site": "plex.tv",
-"site_id": "62fbf197c67d52bddf74cc87",
-"site_name": "Movie Music by Stingray"
-}
 ]
 },
 "moviespheregold.us~wfxt": {
@@ -3789,6 +3737,16 @@
 }
 ]
 },
+"newmediatv.uk~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "freeview.co.uk",
+"site_id": "64257#16360",
+"site_name": "New Media TV"
+}
+]
+},
 "news18assamnortheast.in~sd": {
 "sites": [
 {
@@ -3923,8 +3881,8 @@
 },
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "TIKI:HTTPS://WWW.TIKILIVE.COM/CHANNEL/NRBTV",
+"site": "tvpassport.com",
+"site_id": "nrbtv/19846",
 "site_name": "NRBTV"
 }
 ]
@@ -3943,15 +3901,15 @@
 "sites": [
 {
 "lang": "pt",
-"site": "clarotvmais.com.br",
-"site_id": "329",
-"site_name": "Nsports HD"
-},
-{
-"lang": "pt",
 "site": "vivoplay.com.br",
 "site_id": "lch6995",
 "site_name": "NSports"
+},
+{
+"lang": "pt",
+"site": "clarotvmais.com.br",
+"site_id": "329",
+"site_name": "Nsports HD"
 }
 ]
 },
@@ -4207,6 +4165,16 @@
 }
 ]
 },
+"pbs.us~kcet": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "US_LOCALS1#KCET-DT.us_locals1",
+"site_name": "KCET-DT.us_locals1"
+}
+]
+},
 "pbs.us~wjxt": {
 "sites": [
 {
@@ -4266,16 +4234,6 @@
 "site": "epgshare01.online",
 "site_id": "LT1#Power.Hit.Radio.lt",
 "site_name": "Power.Hit.Radio.lt"
-}
-]
-},
-"primacomedy.ro~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "RO1#Prima.Comedy.ro",
-"site_name": "Prima.Comedy.ro"
 }
 ]
 },
@@ -4351,15 +4309,15 @@
 "sites": [
 {
 "lang": "de",
-"site": "sky.com",
-"site_id": "DE#5504",
-"site_name": "QVC ZWEI HD"
-},
-{
-"lang": "de",
 "site": "web.magentatv.de",
 "site_id": "6686",
 "site_name": "QVC ZWEI"
+},
+{
+"lang": "de",
+"site": "sky.com",
+"site_id": "DE#5504",
+"site_name": "QVC ZWEI HD"
 }
 ]
 },
@@ -4466,9 +4424,9 @@
 "rallytv.us~sd": {
 "sites": [
 {
-"lang": "en",
-"site": "dazn.com",
-"site_id": "us#zsree6bzeiaa1a8v4xo3j7bc4",
+"lang": "it",
+"site": "pluto.tv",
+"site_id": "696e0fe49ba4ac18057433ac",
 "site_name": "Rally TV"
 },
 {
@@ -4551,9 +4509,9 @@
 },
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "DTV:RFDTV:345",
-"site_name": "RFD-TV"
+"site": "tvpassport.com",
+"site_id": "rfd-tv-hd/6980",
+"site_name": "RFD-TV HD"
 }
 ]
 },
@@ -4607,8 +4565,8 @@
 },
 {
 "lang": "it",
-"site": "watch.whaletvplus.com",
-"site_id": "647962207393027704",
+"site": "i.mjh.nz",
+"site_id": "SamsungTVPlus/it#ITBC1100011RK",
 "site_name": "Rock TV"
 }
 ]
@@ -4652,10 +4610,10 @@
 "site_name": "RTVHB.HD.ba"
 },
 {
-"lang": "hr",
-"site": "epg.telemach.ba",
-"site_id": "469",
-"site_name": "RTVHB HD"
+"lang": "bs",
+"site": "mtel.ba",
+"site_id": "iptv#ch-rtv-hb-hd",
+"site_name": "RTV HB HD"
 }
 ]
 },
@@ -4668,9 +4626,9 @@
 "site_name": "RTV.Zenica.HD.ba"
 },
 {
-"lang": "hr",
-"site": "epg.telemach.ba",
-"site_id": "656",
+"lang": "bs",
+"site": "mtel.ba",
+"site_id": "iptv#ch-rtv-zenica-hd",
 "site_name": "RTV Zenica HD"
 }
 ]
@@ -4987,14 +4945,14 @@
 "sites": [
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "TIKI:SHALOM-WORLD",
+"site": "tvpassport.com",
+"site_id": "shalom-world/32663",
 "site_name": "Shalom World"
 },
 {
 "lang": "en",
-"site": "tvpassport.com",
-"site_id": "shalom-world/32663",
+"site": "streamingtvguides.com",
+"site_id": "TIKI:SHALOM-WORLD",
 "site_name": "Shalom World"
 }
 ]
@@ -5051,14 +5009,14 @@
 "sites": [
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "TIKI:SMART-LIFESTYLE-TV",
+"site": "tvpassport.com",
+"site_id": "smart-lifestyle-tv/33137",
 "site_name": "Smart Lifestyle TV"
 },
 {
 "lang": "en",
-"site": "tvpassport.com",
-"site_id": "smart-lifestyle-tv/33137",
+"site": "streamingtvguides.com",
+"site_id": "TIKI:SMART-LIFESTYLE-TV",
 "site_name": "Smart Lifestyle TV"
 }
 ]
@@ -5154,15 +5112,15 @@
 "startrektheoriginalseries.de~dach": {
 "sites": [
 {
-"lang": "da",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/dk#693add137e308621c051e733",
+"lang": "de",
+"site": "pluto.tv",
+"site_id": "69776b58036e883f39e5ab8a",
 "site_name": "Star Trek: The Original Series"
 },
 {
 "lang": "da",
-"site": "pluto.tv",
-"site_id": "693add137e308621c051e733",
+"site": "i.mjh.nz",
+"site_id": "PlutoTV/dk#693add137e308621c051e733",
 "site_name": "Star Trek: The Original Series"
 }
 ]
@@ -5171,14 +5129,14 @@
 "sites": [
 {
 "lang": "en",
-"site": "watch.whaletvplus.com",
-"site_id": "1004498718126777093",
+"site": "i.mjh.nz",
+"site_id": "Roku/all#73991aa61267bcc005a855c7b6303afc",
 "site_name": "Stingray Cityscapes"
 },
 {
 "lang": "en",
-"site": "i.mjh.nz",
-"site_id": "Roku/all#73991aa61267bcc005a855c7b6303afc",
+"site": "watch.whaletvplus.com",
+"site_id": "1004498718126777093",
 "site_name": "Stingray Cityscapes"
 }
 ]
@@ -5190,6 +5148,22 @@
 "site": "i.mjh.nz",
 "site_id": "Roku/all#f8f717f72440fb688192f83faa71a8ab",
 "site_name": "Stingray Cozy Cafe"
+}
+]
+},
+"stingraystargaze.ca~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "i.mjh.nz",
+"site_id": "Roku/all#8b564fb868f8f1d49a1986123724ef18",
+"site_name": "Stingray Stargaze"
+},
+{
+"lang": "en",
+"site": "watch.whaletvplus.com",
+"site_id": "1004498718126777087",
+"site_name": "Stingray Stargaze"
 }
 ]
 },
@@ -5383,15 +5357,15 @@
 "sites": [
 {
 "lang": "en",
-"site": "streamingtvguides.com",
-"site_id": "CLIKIA:THE-COUNTRY-NETWORK",
-"site_name": "THE COUNTRY NETWORK"
-},
-{
-"lang": "en",
 "site": "tvpassport.com",
 "site_id": "the-country-network-kzak-ld6/35604",
 "site_name": "The Country Network (KZAK-LD6)"
+},
+{
+"lang": "en",
+"site": "streamingtvguides.com",
+"site_id": "CLIKIA:THE-COUNTRY-NETWORK",
+"site_name": "THE COUNTRY NETWORK"
 }
 ]
 },
@@ -5497,9 +5471,9 @@
 },
 {
 "lang": "id",
-"site": "tivie.id",
-"site_id": "trans7",
-"site_name": "Trans7"
+"site": "visionplus.id",
+"site_id": "00000000000000000007",
+"site_name": "Trans 7"
 }
 ]
 },
@@ -5507,14 +5481,14 @@
 "sites": [
 {
 "lang": "id",
-"site": "tivie.id",
-"site_id": "transtv",
+"site": "visionplus.id",
+"site_id": "00000000000000000006",
 "site_name": "Trans TV"
 },
 {
 "lang": "id",
-"site": "mncvision.id",
-"site_id": "87",
+"site": "tivie.id",
+"site_id": "transtv",
 "site_name": "Trans TV"
 }
 ]
@@ -5543,15 +5517,15 @@
 "sites": [
 {
 "lang": "tr",
-"site": "turksatkablo.com.tr",
-"site_id": "1103",
+"site": "digiturk.com.tr",
+"site_id": "19",
 "site_name": "TRT 1"
 },
 {
 "lang": "tr",
-"site": "dsmart.com.tr",
-"site_id": "58d29bb0eefad3db9c606274",
-"site_name": "TRT 1"
+"site": "tvplus.com.tr",
+"site_id": "144",
+"site_name": "TRT1"
 }
 ]
 },
@@ -5559,14 +5533,14 @@
 "sites": [
 {
 "lang": "fr",
-"site": "i.mjh.nz",
-"site_id": "PlutoTV/fr#66f55c3955567d0008ef9b68",
+"site": "pluto.tv",
+"site_id": "66f55c3955567d0008ef9b68",
 "site_name": "Turbo"
 },
 {
 "lang": "fr",
-"site": "pluto.tv",
-"site_id": "66f55c3955567d0008ef9b68",
+"site": "i.mjh.nz",
+"site_id": "PlutoTV/fr#66f55c3955567d0008ef9b68",
 "site_name": "Turbo"
 }
 ]
@@ -6274,16 +6248,16 @@
 "wedotvbigstories.ch~int": {
 "sites": [
 {
-"lang": "en",
-"site": "watch.whaletvplus.com",
-"site_id": "878879391420518436",
-"site_name": "wedotv Big Stories (DACH)"
-},
-{
 "lang": "de",
 "site": "i.mjh.nz",
 "site_id": "SamsungTVPlus/ch#CHBC40000040J",
 "site_name": "wedotv Big Stories [IT]"
+},
+{
+"lang": "en",
+"site": "watch.whaletvplus.com",
+"site_id": "878879391420518436",
+"site_name": "wedotv Big Stories (DACH)"
 }
 ]
 },
