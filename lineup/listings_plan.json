@@ -121,6 +121,16 @@
 }
 ]
 },
+"abantenewstv.ph~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "PH2#Abante.News.TV.ph",
+"site_name": "Abante.News.TV.ph"
+}
+]
+},
 "abc.us~kaal": {
 "sites": [
 {
@@ -779,6 +789,16 @@
 }
 ]
 },
+"biptv.fr~sd": {
+"sites": [
+{
+"lang": "fr",
+"site": "chaines-tv.orange.fr",
+"site_id": "90364",
+"site_name": "BIPTV"
+}
+]
+},
 "biztv.us~sd": {
 "sites": [
 {
@@ -1204,16 +1224,6 @@
 "site": "tataplay.com",
 "site_id": "775",
 "site_name": "DIVYA"
-}
-]
-},
-"chinemerveille.cn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "WHALETVPLUS1#Chine.Merveille.us",
-"site_name": "Chine.Merveille.us"
 }
 ]
 },
@@ -1820,16 +1830,6 @@
 "site": "skylife.co.kr",
 "site_id": "4012#777",
 "site_name": "EBS English"
-}
-]
-},
-"ecclesiatv.ci~sd": {
-"sites": [
-{
-"lang": "fr",
-"site": "canalplus.com",
-"site_id": "ci#180974",
-"site_name": "ECCLESIA TV"
 }
 ]
 },
@@ -2595,16 +2595,6 @@
 }
 ]
 },
-"historia.es~hd": {
-"sites": [
-{
-"lang": "en",
-"site": "i.mjh.nz",
-"site_id": "SamsungTVPlus/us#US2600019IC",
-"site_name": "Historia"
-}
-]
-},
 "hmongtvnetwork.us~sd": {
 "sites": [
 {
@@ -3175,6 +3165,22 @@
 }
 ]
 },
+"localnow.us~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "US2#Local.Now.us2",
+"site_name": "Local.Now.us2"
+},
+{
+"lang": "en",
+"site": "xumo.tv",
+"site_id": "0#99991282",
+"site_name": "Local Now"
+}
+]
+},
 "magictv.bg~sd": {
 "sites": [
 {
@@ -3445,6 +3451,22 @@
 "cablecast": [
 "reflect-montgomerycommunitymedia.cablecast.tv",
 2
+]
+},
+"moviemusicbystingray.ca~hd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "PLEX1#plex.tv.Movie.Music.by.Stingray.plex",
+"site_name": "plex.tv.Movie.Music.by.Stingray.plex"
+},
+{
+"lang": "en",
+"site": "plex.tv",
+"site_id": "62fbf197c67d52bddf74cc87",
+"site_name": "Movie Music by Stingray"
+}
 ]
 },
 "moviespheregold.us~wfxt": {
@@ -3897,22 +3919,6 @@
 }
 ]
 },
-"nsports.br~sd": {
-"sites": [
-{
-"lang": "pt",
-"site": "vivoplay.com.br",
-"site_id": "lch6995",
-"site_name": "NSports"
-},
-{
-"lang": "pt",
-"site": "clarotvmais.com.br",
-"site_id": "329",
-"site_name": "Nsports HD"
-}
-]
-},
 "ntvtelugu.in~sd": {
 "sites": [
 {
@@ -4019,6 +4025,22 @@
 }
 ]
 },
+"onbibi.vn~sd": {
+"sites": [
+{
+"lang": "en",
+"site": "epgshare01.online",
+"site_id": "VN1#ON.Bibi.HD.vn",
+"site_name": "ON.Bibi.HD.vn"
+},
+{
+"lang": "vi",
+"site": "xem.kplus.vn",
+"site_id": "NwwR2PqSPYCc01B1dLOOdV0ZlKXGioDLYC84O-H6",
+"site_name": "ON BIBI"
+}
+]
+},
 "one2.il~sd": {
 "sites": [
 {
@@ -4037,12 +4059,6 @@
 },
 "one31.th~sd": {
 "sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "TH1#ONE31.HD.th",
-"site_name": "ONE31.HD.th"
-},
 {
 "lang": "th",
 "site": "gigatv.3bbtv.co.th",
@@ -4581,16 +4597,6 @@
 }
 ]
 },
-"rrinet.id~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "ID1#RRI.NET.id",
-"site_name": "RRI.NET.id"
-}
-]
-},
 "rtb3.bf~sd": {
 "sites": [
 {
@@ -4767,76 +4773,6 @@
 }
 ]
 },
-"sctv11.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV11.vn",
-"site_name": "SCTV11.vn"
-}
-]
-},
-"sctv12.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV12.vn",
-"site_name": "SCTV12.vn"
-}
-]
-},
-"sctv13.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV13.vn",
-"site_name": "SCTV13.vn"
-}
-]
-},
-"sctv14.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV14.vn",
-"site_name": "SCTV14.vn"
-}
-]
-},
-"sctv16.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV16.vn",
-"site_name": "SCTV16.vn"
-}
-]
-},
-"sctv18.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV18.vn",
-"site_name": "SCTV18.vn"
-}
-]
-},
-"sctv19.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV19.vn",
-"site_name": "SCTV19.vn"
-}
-]
-},
 "sctv20.vn~sd": {
 "sites": [
 {
@@ -4844,62 +4780,6 @@
 "site": "epgshare01.online",
 "site_id": "VN1#SCTV20.vn",
 "site_name": "SCTV20.vn"
-}
-]
-},
-"sctv3.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV3.vn",
-"site_name": "SCTV3.vn"
-}
-]
-},
-"sctv4.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV4.vn",
-"site_name": "SCTV4.vn"
-}
-]
-},
-"sctv6.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV6.vn",
-"site_name": "SCTV6.vn"
-}
-]
-},
-"sctv7.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV7.vn",
-"site_name": "SCTV7.vn"
-}
-]
-},
-"sctv9.vn~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "VN1#SCTV9.vn",
-"site_name": "SCTV9.vn"
-},
-{
-"lang": "vi",
-"site": "xem.kplus.vn",
-"site_id": "He1HcrKA62AEEmNQyFy8dFa2zEY4JOuHe4JhwDcl",
-"site_name": "SCTV9"
 }
 ]
 },
@@ -5080,22 +4960,6 @@
 "site": "i.mjh.nz",
 "site_id": "Roku/all#eb1dbd690001553eacdf32d7b155b933",
 "site_name": "SPARK TV"
-}
-]
-},
-"sportytv.cz~sd": {
-"sites": [
-{
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "CZ1#Sporty.TV.cz",
-"site_name": "Sporty.TV.cz"
-},
-{
-"lang": "cs",
-"site": "m.tv.sms.cz",
-"site_id": "Sporty+TV",
-"site_name": "Sporty TV"
 }
 ]
 },
@@ -5464,16 +5328,16 @@
 "trans7.id~hd": {
 "sites": [
 {
-"lang": "en",
-"site": "epgshare01.online",
-"site_id": "ID1#Trans7.id",
-"site_name": "Trans7.id"
-},
-{
 "lang": "id",
 "site": "visionplus.id",
 "site_id": "00000000000000000007",
 "site_name": "Trans 7"
+},
+{
+"lang": "id",
+"site": "tivie.id",
+"site_id": "trans7",
+"site_name": "Trans7"
 }
 ]
 },
@@ -5623,6 +5487,22 @@
 }
 ]
 },
+"tv5mondechefs.fr~sd": {
+"sites": [
+{
+"lang": "fr",
+"site": "plex.tv",
+"site_id": "68b74890b5b437bf872b6b72",
+"site_name": "TV5MONDE Chefs"
+},
+{
+"lang": "en",
+"site": "i.mjh.nz",
+"site_id": "Plex/au#697140a85d851f5e69414688-68b74890b5b437bf872b6b72",
+"site_name": "TV5MONDE Chefs"
+}
+]
+},
 "tv5news.in~sd": {
 "sites": [
 {
@@ -5698,16 +5578,6 @@
 "site": "digea.gr",
 "site_id": "5610",
 "site_name": "TV CRETA"
-}
-]
-},
-"tvfronteira.br~sd": {
-"sites": [
-{
-"lang": "pt",
-"site": "mi.tv",
-"site_id": "br#tv-fronteira",
-"site_name": "TV Fronteira"
 }
 ]
 },
@@ -5805,16 +5675,6 @@
 }
 ]
 },
-"tvpuls.pl~hd": {
-"sites": [
-{
-"lang": "pl",
-"site": "programtv.onet.pl",
-"site_id": "tv-puls-332",
-"site_name": "TV Puls"
-}
-]
-},
 "tvquisqueya.us~sd": {
 "sites": [
 {
@@ -5868,16 +5728,6 @@
 "site": "epgshare01.online",
 "site_id": "RO1#TVR.Sport.HD.ro",
 "site_name": "TVR.Sport.HD.ro"
-}
-]
-},
-"tvthathi.br~sd": {
-"sites": [
-{
-"lang": "pt",
-"site": "vivoplay.com.br",
-"site_id": "lch1316",
-"site_name": "TV Thathi"
 }
 ]
 },
