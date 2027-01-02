@@ -1,0 +1,614 @@
+{
+ "countries": {
+  "ae": {
+   "listed": 11,
+   "planned": 13,
+   "programmes": 418
+  },
+  "al": {
+   "listed": 6,
+   "planned": 6,
+   "programmes": 248
+  },
+  "ao": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "ar": {
+   "listed": 14,
+   "planned": 16,
+   "programmes": 637
+  },
+  "at": {
+   "listed": 7,
+   "planned": 7,
+   "programmes": 503
+  },
+  "au": {
+   "listed": 1,
+   "planned": 3,
+   "programmes": 52
+  },
+  "az": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "ba": {
+   "listed": 4,
+   "planned": 7,
+   "programmes": 174
+  },
+  "be": {
+   "listed": 17,
+   "planned": 18,
+   "programmes": 664
+  },
+  "bf": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 176
+  },
+  "bg": {
+   "listed": 6,
+   "planned": 7,
+   "programmes": 257
+  },
+  "bh": {
+   "listed": 1,
+   "planned": 2,
+   "programmes": 110
+  },
+  "bi": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 14
+  },
+  "bj": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 27
+  },
+  "br": {
+   "listed": 33,
+   "planned": 38,
+   "programmes": 1815
+  },
+  "by": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "ca": {
+   "listed": 10,
+   "planned": 11,
+   "programmes": 522
+  },
+  "cd": {
+   "listed": 1,
+   "planned": 2,
+   "programmes": 16
+  },
+  "ch": {
+   "listed": 14,
+   "planned": 19,
+   "programmes": 1023
+  },
+  "ci": {
+   "listed": 5,
+   "planned": 5,
+   "programmes": 88
+  },
+  "cl": {
+   "listed": 5,
+   "planned": 5,
+   "programmes": 276
+  },
+  "cm": {
+   "listed": 2,
+   "planned": 3,
+   "programmes": 75
+  },
+  "cn": {
+   "listed": 17,
+   "planned": 22,
+   "programmes": 715
+  },
+  "co": {
+   "listed": 6,
+   "planned": 8,
+   "programmes": 352
+  },
+  "cr": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 151
+  },
+  "cy": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 113
+  },
+  "cz": {
+   "listed": 13,
+   "planned": 13,
+   "programmes": 659
+  },
+  "de": {
+   "listed": 70,
+   "planned": 80,
+   "programmes": 4667
+  },
+  "dk": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 227
+  },
+  "do": {
+   "listed": 5,
+   "planned": 5,
+   "programmes": 144
+  },
+  "ec": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 87
+  },
+  "ee": {
+   "listed": 6,
+   "planned": 7,
+   "programmes": 265
+  },
+  "eg": {
+   "listed": 0,
+   "planned": 4,
+   "programmes": 0
+  },
+  "es": {
+   "listed": 29,
+   "planned": 29,
+   "programmes": 1345
+  },
+  "fi": {
+   "listed": 7,
+   "planned": 7,
+   "programmes": 499
+  },
+  "fr": {
+   "listed": 32,
+   "planned": 38,
+   "programmes": 1427
+  },
+  "ge": {
+   "listed": 0,
+   "planned": 10,
+   "programmes": 0
+  },
+  "gn": {
+   "listed": 4,
+   "planned": 5,
+   "programmes": 60
+  },
+  "gp": {
+   "listed": 1,
+   "planned": 2,
+   "programmes": 15
+  },
+  "gr": {
+   "listed": 18,
+   "planned": 19,
+   "programmes": 530
+  },
+  "gt": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 23
+  },
+  "hk": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 109
+  },
+  "hn": {
+   "listed": 5,
+   "planned": 6,
+   "programmes": 212
+  },
+  "hr": {
+   "listed": 8,
+   "planned": 9,
+   "programmes": 454
+  },
+  "hu": {
+   "listed": 4,
+   "planned": 15,
+   "programmes": 202
+  },
+  "id": {
+   "listed": 15,
+   "planned": 17,
+   "programmes": 585
+  },
+  "ie": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 32
+  },
+  "il": {
+   "listed": 14,
+   "planned": 31,
+   "programmes": 743
+  },
+  "in": {
+   "listed": 88,
+   "planned": 96,
+   "programmes": 4984
+  },
+  "iq": {
+   "listed": 5,
+   "planned": 16,
+   "programmes": 137
+  },
+  "ir": {
+   "listed": 2,
+   "planned": 3,
+   "programmes": 128
+  },
+  "is": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 83
+  },
+  "it": {
+   "listed": 47,
+   "planned": 51,
+   "programmes": 1814
+  },
+  "jo": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 163
+  },
+  "jp": {
+   "listed": 4,
+   "planned": 4,
+   "programmes": 190
+  },
+  "ke": {
+   "listed": 4,
+   "planned": 4,
+   "programmes": 36
+  },
+  "kr": {
+   "listed": 3,
+   "planned": 17,
+   "programmes": 266
+  },
+  "kw": {
+   "listed": 0,
+   "planned": 2,
+   "programmes": 0
+  },
+  "kz": {
+   "listed": 1,
+   "planned": 5,
+   "programmes": 35
+  },
+  "lb": {
+   "listed": 2,
+   "planned": 4,
+   "programmes": 48
+  },
+  "lt": {
+   "listed": 6,
+   "planned": 6,
+   "programmes": 234
+  },
+  "lu": {
+   "listed": 2,
+   "planned": 6,
+   "programmes": 68
+  },
+  "lv": {
+   "listed": 1,
+   "planned": 4,
+   "programmes": 34
+  },
+  "ma": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 71
+  },
+  "mc": {
+   "listed": 1,
+   "planned": 2,
+   "programmes": 83
+  },
+  "md": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 55
+  },
+  "me": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 13
+  },
+  "mk": {
+   "listed": 5,
+   "planned": 5,
+   "programmes": 213
+  },
+  "ml": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 56
+  },
+  "mm": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 35
+  },
+  "mn": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 23
+  },
+  "mo": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 83
+  },
+  "mq": {
+   "listed": 0,
+   "planned": 2,
+   "programmes": 0
+  },
+  "mt": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 86
+  },
+  "mx": {
+   "listed": 10,
+   "planned": 11,
+   "programmes": 475
+  },
+  "my": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 48
+  },
+  "mz": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 52
+  },
+  "ne": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 36
+  },
+  "ng": {
+   "listed": 1,
+   "planned": 2,
+   "programmes": 52
+  },
+  "ni": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 28
+  },
+  "nl": {
+   "listed": 51,
+   "planned": 56,
+   "programmes": 3699
+  },
+  "no": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "nz": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 83
+  },
+  "om": {
+   "listed": 4,
+   "planned": 5,
+   "programmes": 251
+  },
+  "pe": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 110
+  },
+  "ph": {
+   "listed": 0,
+   "planned": 3,
+   "programmes": 0
+  },
+  "pk": {
+   "listed": 2,
+   "planned": 3,
+   "programmes": 150
+  },
+  "pl": {
+   "listed": 27,
+   "planned": 29,
+   "programmes": 1883
+  },
+  "pr": {
+   "listed": 5,
+   "planned": 6,
+   "programmes": 284
+  },
+  "ps": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "pt": {
+   "listed": 10,
+   "planned": 11,
+   "programmes": 488
+  },
+  "py": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 74
+  },
+  "qa": {
+   "listed": 1,
+   "planned": 7,
+   "programmes": 43
+  },
+  "ro": {
+   "listed": 32,
+   "planned": 33,
+   "programmes": 1472
+  },
+  "rs": {
+   "listed": 13,
+   "planned": 15,
+   "programmes": 647
+  },
+  "ru": {
+   "listed": 1,
+   "planned": 54,
+   "programmes": 38
+  },
+  "rw": {
+   "listed": 3,
+   "planned": 3,
+   "programmes": 42
+  },
+  "sa": {
+   "listed": 25,
+   "planned": 28,
+   "programmes": 1623
+  },
+  "sd": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "se": {
+   "listed": 1,
+   "planned": 2,
+   "programmes": 48
+  },
+  "sg": {
+   "listed": 3,
+   "planned": 4,
+   "programmes": 121
+  },
+  "si": {
+   "listed": 5,
+   "planned": 5,
+   "programmes": 289
+  },
+  "sk": {
+   "listed": 5,
+   "planned": 10,
+   "programmes": 1112
+  },
+  "sm": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 54
+  },
+  "sn": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 50
+  },
+  "sv": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 43
+  },
+  "sy": {
+   "listed": 2,
+   "planned": 4,
+   "programmes": 44
+  },
+  "tg": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 114
+  },
+  "th": {
+   "listed": 11,
+   "planned": 34,
+   "programmes": 159
+  },
+  "tn": {
+   "listed": 2,
+   "planned": 2,
+   "programmes": 75
+  },
+  "tr": {
+   "listed": 56,
+   "planned": 63,
+   "programmes": 3056
+  },
+  "tw": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  },
+  "ua": {
+   "listed": 3,
+   "planned": 6,
+   "programmes": 125
+  },
+  "ug": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 29
+  },
+  "uk": {
+   "listed": 24,
+   "planned": 28,
+   "programmes": 1412
+  },
+  "us": {
+   "listed": 235,
+   "planned": 265,
+   "programmes": 19611
+  },
+  "uy": {
+   "listed": 1,
+   "planned": 1,
+   "programmes": 63
+  },
+  "ve": {
+   "listed": 5,
+   "planned": 5,
+   "programmes": 299
+  },
+  "vn": {
+   "listed": 28,
+   "planned": 29,
+   "programmes": 1370
+  },
+  "xk": {
+   "listed": 6,
+   "planned": 6,
+   "programmes": 276
+  },
+  "ye": {
+   "listed": 0,
+   "planned": 1,
+   "programmes": 0
+  }
+ },
+ "from_second_site": 71,
+ "generated": "2027-01-02T07:19Z",
+ "kept_from_yesterday": 7,
+ "listed": 1189,
+ "planned": 1509
+}
