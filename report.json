@@ -1,0 +1,24 @@
+{
+ "built": 1798914855,
+ "files": 163,
+ "failed": [
+  "https://i.mjh.nz/Plex/es.xml.gz",
+  "https://i.mjh.nz/PlutoTV/se.xml.gz",
+  "https://i.mjh.nz/PlutoTV/no.xml.gz",
+  "https://i.mjh.nz/Foxtel/epg.xml.gz",
+  "https://i.mjh.nz/PlutoTV/mx.xml.gz",
+  "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
+  "https://i.mjh.nz/SamsungTVPlus/ca.xml.gz",
+  "https://i.mjh.nz/au/Sydney/epg.xml.gz"
+ ],
+ "main": {
+  "channels": 221,
+  "programmes": 8874,
+  "bytes": 102073
+ },
+ "world": {
+  "channels": 2535,
+  "programmes": 78706,
+  "bytes": 892930
+ }
+}
